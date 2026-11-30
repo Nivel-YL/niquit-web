@@ -30,7 +30,7 @@ Y hay un tercer punto, más psicológico: reducir el "esto no es nada" de usar a
 
 Aquí está la parte que de verdad conviene entender antes de hacerte ilusiones. La cafeína no actúa sobre los mismos receptores que la nicotina. La nicotina se engancha a los receptores nicotínicos de acetilcolina y dispara una cascada de dopamina muy específica, muy rápida y muy intensa. La cafeína bloquea receptores de adenosina, un mecanismo completamente distinto, con un efecto mucho más tenue sobre el sistema de recompensa.
 
-Esto significa que la cafeína no calma el craving físico de nicotina. Si tu cuerpo lleva años acostumbrado a recibir nicotina cada hora y de repente deja de recibirla, la ansiedad, la irritabilidad y esa sensación de "necesito algo ya" no desaparecen porque pongas cafeína en su lugar. Si quieres entender exactamente qué pasa en esos primeros días, en [ZYN and Velo withdrawal timeline, what actually happens day by day](/es/blog/zyn-and-velo-withdrawal-timeline-what-actually-happens-day-by-day) lo explicamos paso a paso, y ahí verás que el pico de malestar físico no tiene nada que ver con falta de ritual.
+Esto significa que la cafeína no calma el craving físico de nicotina. Si tu cuerpo lleva años acostumbrado a recibir nicotina cada hora y de repente deja de recibirla, la ansiedad, la irritabilidad y esa sensación de "necesito algo ya" no desaparecen porque pongas cafeína en su lugar. Si quieres entender exactamente qué pasa en esos primeros días, según la Cleveland Clinic los síntomas de abstinencia alcanzan su punto máximo el segundo o tercer día, cuando las ganas de fumar son más intensas.
 
 Tampoco hay que subestimar un riesgo práctico: la cafeína en exceso tiene sus propios efectos secundarios. Si ya tomas café, té o bebidas energéticas durante el día y además añades varias bolsitas de cafeína pensando que son "gratis" porque no tienen nicotina, puedes terminar con taquicardia, insomnio o nerviosismo, que se parecen sospechosamente a los síntomas de abstinencia y hacen que confundas una cosa con la otra.
 
@@ -38,8 +38,8 @@ Y hay algo más sutil: si usas la bolsita de cafeína exactamente en los mismos 
 
 ## ¿Entonces sirven o no para dejar ZYN?
 
-Depende de para qué las uses. Como puente de transición durante los primeros días, para sustituir el gesto mientras el cuerpo se adapta a no recibir nicotina, pueden ser una herramienta razonable, sobre todo combinadas con una reducción gradual de las dosis reales de nicotina. Si quieres ver si ese enfoque de ir bajando poco a poco te funciona antes de cortar del todo, el artículo [Tapering off nicotine pouches, does cutting down actually work?](/es/blog/tapering-off-nicotine-pouches-does-cutting-down-actually-work) analiza justo eso.
+Depende de para qué las uses. Como puente de transición durante los primeros días, para sustituir el gesto mientras el cuerpo se adapta a no recibir nicotina, pueden ser una herramienta razonable, sobre todo combinadas con una reducción gradual de las dosis reales de nicotina. 
 
-Lo que no puedes esperar es que resuelvan la parte química de la adicción. Esa parte, la que te hace sentir que "necesitas" la bolsita a cierta hora del día, es un asunto de receptores de nicotina, y ahí la cafeína simplemente no llega. Si lo que buscas es una guía completa sobre cómo dejar las bolsas de nicotina de forma realista, con pasos concretos más allá de sustituir un producto por otro, [How to quit nicotine pouches (ZYN, On!, Velo)](/es/blog/how-to-quit-nicotine-pouches-zyn-on-velo) va directo a eso.
+Lo que no puedes esperar es que resuelvan la parte química de la adicción. Esa parte, la que te hace sentir que "necesitas" la bolsita a cierta hora del día, es un asunto de receptores de nicotina, y ahí la cafeína simplemente no llega. 
 
 La cafeína puede acompañarte en el camino. No es el camino.
