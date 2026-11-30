@@ -507,8 +507,10 @@ topics:
   title_en: Caffeine pouches as a swap when quitting Zyn, what they do and do not
     do
   cluster: A
-  status: pending
+  status: in_progress
   published: {}
+  completed_langs:
+  - es
 - id: C-08
   title_en: How much nicotine you actually absorb from one cigarette
   cluster: C
