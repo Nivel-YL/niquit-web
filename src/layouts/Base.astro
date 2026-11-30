@@ -156,13 +156,36 @@ const pageBg =
     <link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
-    <!-- Google Fonts -->
+    <!-- Google Fonts. Normal visitors get an ordinary render-blocking stylesheet
+         (document.write keeps it in the parser, same as the static tag did).
+         Embedded (the app's WebView): the stylesheet is added only after the
+         window load event, so a slow or unreachable fonts.googleapis.com
+         (a Russian iOS user hit an endless spinner on 2026-11-28) can neither
+         hold back rendering nor delay the load event the app's spinner waits
+         on. display=swap plus the sans-serif fallbacks cover the gap. -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@700;800&family=Inter:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
+    <script is:inline>
+      (function () {
+        var href = 'https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@700;800&family=Inter:wght@400;500;600&display=swap';
+        if (window.__niquitEmbedded) {
+          window.addEventListener('load', function () {
+            var l = document.createElement('link');
+            l.rel = 'stylesheet';
+            l.href = href;
+            document.head.appendChild(l);
+          });
+        } else {
+          document.write('<link rel="stylesheet" href="' + href + '">');
+        }
+      })();
+    </script>
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
   </head>
   <body class="min-h-screen flex flex-col" style={`background:${pageBg}; color:#F5F7FA;`}>
     <a href="#main" class="skip-link">Skip to content</a>
