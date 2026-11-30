@@ -512,6 +512,7 @@ topics:
   completed_langs:
   - en
   - es
+  - fr
 - id: C-08
   title_en: How much nicotine you actually absorb from one cigarette
   cluster: C
