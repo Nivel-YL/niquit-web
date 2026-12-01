@@ -512,16 +512,41 @@ topics:
 - id: C-08
   title_en: How much nicotine you actually absorb from one cigarette
   cluster: C
-  status: pending
+  status: skipped
   published: {}
 - id: F-07
-  title_en: How long nicotine stays in your body, and how long one pouch keeps working
+  title_en: How long nicotine stays in your body (blood, urine, drug tests), and how long one pouch keeps working
   cluster: F
   status: pending
   published: {}
 - id: H-04
   title_en: Smoke-free alternatives to cigarettes ranked by real risk
   cluster: H
+  status: pending
+  published: {}
+- id: H-05
+  title_en: Is nicotine itself bad for you? What the research says
+  cluster: H
+  status: pending
+  published: {}
+- id: G-06
+  title_en: Patch, gum or lozenge, which nicotine replacement actually works
+  cluster: G
+  status: pending
+  published: {}
+- id: D-05
+  title_en: Is hookah bad for you? Nicotine in hookah versus cigarettes, and how to quit
+  cluster: D
+  status: pending
+  published: {}
+- id: B-07
+  title_en: How much nicotine is in a vape compared to a cigarette
+  cluster: B
+  status: pending
+  published: {}
+- id: B-06
+  title_en: Vaping withdrawal symptoms and timeline, what to expect
+  cluster: B
   status: pending
   published: {}
 BACKLOG-->
