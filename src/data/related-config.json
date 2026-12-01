@@ -1,0 +1,20 @@
+{
+  "ringSize": 3,
+  "priority": {
+    "A": "how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette",
+    "B": "how-to-quit-vaping-a-realistic-step-by-step-guide",
+    "C": "nicotine-withdrawal-symptoms-day-by-day-timeline",
+    "F": "what-happens-to-your-body-when-you-quit-nicotine-week-by-week"
+  },
+  "neighbors": {
+    "A": "B",
+    "B": "A",
+    "C": "G",
+    "D": "C",
+    "E": "C",
+    "F": "C",
+    "G": "C",
+    "H": "C",
+    "S": "C"
+  }
+}

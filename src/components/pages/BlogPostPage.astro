@@ -3,6 +3,7 @@ import { type Lang } from '../../i18n/ui';
 import { getCollection, type CollectionEntry, render } from 'astro:content';
 import BlogPost from '../../layouts/BlogPost.astro';
 import seoTitles from '../../data/seo-titles.json';
+import relatedConfig from '../../data/related-config.json';
 
 interface Props {
   lang: Lang;
@@ -45,30 +46,52 @@ for (const e of siblingEntries) {
   translations[e.data.lang] = `blog/${e.id.split('/').pop()}`;
 }
 
-// Related-articles pool: same cluster first (true topical closeness, not a
-// slug-substring guess), topped up with the most recent other-cluster posts
-// so smaller clusters still get a decent-sized pool. Wider than 3 on purpose,
-// BlogPost.astro picks a random 3 from this pool client-side on each visit,
-// this list is not what gets shown as-is.
-const RELATED_POOL_SIZE = 8;
+// "Read next" block. Deterministic and balanced on purpose: articles of the
+// same cluster form a ring ordered by publish date and each article links to
+// the next ringSize ones, so every article of a cluster receives the same
+// number of internal links (the old "newest three of the cluster" rule fed
+// only the newest posts and left older ones with none). A cluster's priority
+// article (src/data/related-config.json, chosen from search demand) is added
+// on top. Clusters too small for a full ring borrow from a neighbour cluster.
+type RelatedConfig = {
+  ringSize: number;
+  priority: Record<string, string>;
+  neighbors: Record<string, string>;
+};
+const cfg = relatedConfig as RelatedConfig;
 
-const allPosts = await getCollection('blog', (e) =>
-  e.data.lang === lang && !e.data.draft && e.id !== entry.id
-);
-const sameCluster = allPosts
-  .filter((e) => clusterOf(e) === cluster)
-  .sort((a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf());
-const otherCluster = allPosts
-  .filter((e) => clusterOf(e) !== cluster)
-  .sort((a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf());
+const slugOf = (e: CollectionEntry<'blog'>): string => e.id.split('/').pop() ?? e.id;
+const byDate = (a: CollectionEntry<'blog'>, b: CollectionEntry<'blog'>): number =>
+  a.data.publishDate.valueOf() - b.data.publishDate.valueOf() || slugOf(a).localeCompare(slugOf(b));
 
-const related = [...sameCluster, ...otherCluster]
-  .slice(0, RELATED_POOL_SIZE)
-  .map((e) => ({
-    title: e.data.title,
-    description: e.data.description,
-    slug: e.id.split('/').pop() ?? e.id,
-  }));
+const published = await getCollection('blog', (e) => e.data.lang === lang && !e.data.draft);
+const ring = published.filter((e) => clusterOf(e) === cluster).sort(byDate);
+const position = ring.findIndex((e) => e.id === entry.id);
+
+const picked: CollectionEntry<'blog'>[] = [];
+const add = (e: CollectionEntry<'blog'> | undefined) => {
+  if (e && e.id !== entry.id && !picked.some((p) => p.id === e.id)) picked.push(e);
+};
+
+for (let k = 1; k < ring.length && picked.length < cfg.ringSize; k++) {
+  add(ring[(position + k) % ring.length]);
+}
+if (picked.length < cfg.ringSize) {
+  const neighbour = cfg.neighbors[cluster];
+  published
+    .filter((e) => clusterOf(e) === neighbour)
+    .sort((a, b) => byDate(b, a))
+    .forEach((e) => {
+      if (picked.length < cfg.ringSize) add(e);
+    });
+}
+add(published.find((e) => slugOf(e) === cfg.priority[cluster]));
+
+const related = picked.map((e) => ({
+  title: e.data.title,
+  description: e.data.description,
+  slug: slugOf(e),
+}));
 ---
 
 <BlogPost
