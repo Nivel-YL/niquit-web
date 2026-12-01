@@ -1,50 +1,45 @@
 ---
 title: "Nikotinbeutel-Stärken erklärt: Was die mg-Zahlen bedeuten und wie viele am Tag zu viel sind"
-description: "Nikotinbeutel-Stärken in mg erklärt: was Regular und Strong wirklich bedeuten, wie viel Nikotin ankommt und ab wann es zu viel wird."
+description: "Ein 6-mg-Beutel gibt nicht 6 mg Nikotin ab. Was die Zahl auf der Dose bedeutet, was eine Studie gemessen hat und warum es kein offizielles Tageslimit gibt."
 publishDate: 2026-11-16
 lang: de
 draft: true
 heroImage: /images/blog/nicotine-pouch-strengths-explained-what-the-mg-numbers-mean-and-how-many-a-day-is-too-many.svg
 cluster: A
-style_check: "failed, banned phrase: \"in diesem artikel\""
 ---
 
-> Nikotinbeutel-Stärken in mg erklärt: was Regular und Strong wirklich bedeuten, wie viel Nikotin ankommt und ab wann es zu viel wird.
+Du greifst zur Dose. Darauf steht 6 mg. Auf der daneben 9 mg. Keine der beiden Zahlen beantwortet, was dich eigentlich interessiert: Wie viel Nikotin kommt im Körper an, und ab wann ist deine Tagesmenge ein Problem? Die Angabe auf der Dose ist ein Ausgangspunkt, keine Antwort.
 
-Du stehst am Kiosk, zwei Dosen vor dir, eine mit der Aufschrift "6mg", eine mit "11mg". Beide sehen gleich aus, kosten das Gleiche, schmecken ähnlich. Trotzdem ist der Unterschied zwischen den beiden Nikotinbeutel-Stärken größer, als die Verpackung vermuten lässt. Genau diese mg-Zahl entscheidet, wie stark der Kick ausfällt und wie schnell du dich an eine bestimmte Dosis gewöhnst.
+## Was bedeutet die mg-Zahl auf einem Nikotinbeutel?
 
-## Was bedeutet die mg-Zahl auf der Dose überhaupt?
+Die Zahl auf der Dose ist die Nikotinmenge in einem Beutel. Eine Dosis ist das nicht. Stärke und Kennzeichnung unterscheiden sich je nach Marke und Land, ein 6-mg-Beutel des einen Herstellers fühlt sich nicht automatisch an wie der eines anderen.
 
-Die Zahl auf der Dose gibt an, wie viel Nikotin in Milligramm ein einzelner Beutel enthält. In manchen Ländern steht stattdessen mg pro Gramm oder ein Punktesystem auf der Verpackung, aber das Prinzip bleibt gleich: mehr Punkte oder mehr mg heißt mehr Nikotin pro Beutel.
+In den USA hat die FDA am 16. Januar 2025 den Verkauf von 20 ZYN-Produkten erlaubt, in zwei Stärken: 3 und 6 mg. Die Erlaubnis gilt nur für diese Produkte, nicht für andere ZYN-Produkte und nicht für Nikotinbeutel anderer Marken (FDA).
 
-In der Praxis hat sich eine grobe Einteilung durchgesetzt. Reguläre Beutel liegen bei 4 bis 6 mg und sind die mit Abstand am häufigsten gekaufte Kategorie unter bestehenden Nutzern. Starke Beutel liegen bei 7 bis 9 mg, bei manchen Marken geht es noch weiter nach oben. Wer neu einsteigt, landet fast automatisch bei Regular, aber mit der Zeit wandern viele Nutzer nach oben, weil die gewohnte Stärke irgendwann nicht mehr reicht. Was genau in so einem Beutel steckt und warum "tabakfrei" nicht "nikotinfrei" bedeutet, haben wir im Artikel [Was ist eigentlich in einem Nikotinbeutel drin, und warum tabakfrei nicht nikotinfrei bedeutet](/de/blog/what-is-actually-inside-a-nicotine-pouch-and-why-tobacco-free-is-not-nicotine-free) genauer aufgeschlüsselt.
+## Gibt ein 6-mg-Beutel 6 mg Nikotin ab?
 
-## Wie viel von der mg-Zahl kommt wirklich bei dir an?
+Nein. In einer randomisierten Crossover-Studie wurde gemessen, wie viel Nikotin beim Gebrauch tatsächlich aus ZYN-Beuteln herausgelöst wird. Aus einem 3-mg-Beutel kamen 1,5 mg, aus einem 6-mg-Beutel 3,5 mg und aus einem 8-mg-Beutel 3,8 mg (Lunell et al., Nicotine & Tobacco Research, 2020). Der herausgelöste Anteil lag zwischen 50 und 59 Prozent: grob die Hälfte bis sechs Zehntel dessen, was auf der Dose steht.
 
-Hier liegt der Punkt, den die meisten Dosen verschweigen: Die aufgedruckte mg-Zahl ist nicht die Menge, die tatsächlich in deinem Blut landet. Laut einer in Nature veröffentlichten Studie aus dem Jahr 2022 liefern Nikotinbeutel eine Bioverfügbarkeit, die mit der von Nikotinlutschtabletten vergleichbar ist, werden dabei aber besser vertragen.
+Dieselbe Studie zeigte, dass ZYN 6 und 8 mg Nikotin so schnell und in ähnlichem Umfang abgeben wie bestehende rauchlose Tabakprodukte. Eine Einschränkung: Getestet wurde nur eine Marke, die Ergebnisse sagen also nichts über jeden Beutel im Regal.
 
-Laut Pouchspot (2026) liegt die systemische Bioverfügbarkeit von tabakfreien Beuteln über eine typische Sitzung von 30 bis 60 Minuten bei etwa 30 bis 50 Prozent des aufgedruckten Wertes. Das Nikotin wird dabei über die Mundschleimhaut aufgenommen, mit einem Absorptionshöhepunkt nach 22 bis 26 Minuten, wie die Nature-Studie von 2022 zeigt.
+Auch mit der Zigarette lässt sich die Zahl auf der Dose nicht vergleichen. Eine Zigarette enthält etwa 10 bis 14 mg Nikotin, aufgenommen werden davon nur rund 1 bis 1,5 mg (Benowitz et al., NIH). Die beiden Zahlen messen Verschiedenes. Den ganzen Vergleich findest du in [Wie viel Nikotin hat eine Zigarette? Vergleich mit dem Nikotinbeutel](/de/blog/how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette).
 
-Das heißt in der Praxis: Ein 8-mg-Beutel liefert dir nicht 8 mg Nikotin in den Körper, sondern eher 2,5 bis 4 mg. Trotzdem summiert sich das über den Tag, besonders wenn ein Beutel den nächsten jagt.
+## Wie viele Nikotinbeutel am Tag sind zu viele?
 
-## Wie viele Nikotinbeutel pro Tag sind zu viel?
+Eine offizielle Zahl gibt es nicht, und man sollte nicht so tun, als gäbe es sie.
 
-Laut dem Haypp Nicotine Pouch Report 2024 nutzt der durchschnittliche Konsument von Nikotinbeuteln etwa drei Dosen pro Woche, was ungefähr 8 bis 10 Beuteln pro Tag entspricht. Rechnet man das bei typischen Stärken von 4 bis 8 mg pro Beutel hoch, kommt man laut Pouchspot (2026) auf eine aufgenommene Gesamtmenge von grob 32 bis 96 mg Nikotin, wobei die tatsächliche Absorption realistisch bei 30 bis 50 Prozent des Aufdrucks liegt.
+In der FDA-Erlaubnis für ZYN steht kein Tageslimit. Außerdem betont die FDA, dass die Erlaubnis weder bedeutet, dass die Produkte sicher sind, noch dass sie von der FDA zugelassen wären (FDA).
 
-Nikotinbeutel wirken dabei langsamer und anhaltender als eine Zigarette oder eine Vape, so Pouchspot (2026) zeigt.  Laut August AI ist der allgemeine Konsens unter Forschern, dass eine Gesamtmenge unter 30 bis 40 mg Nikotin pro Tag für die meisten Erwachsenen ein vertretbarer oberer Richtwert ist.
+Bei Medikamenten gibt es Obergrenzen, und sie zeigen, wie vorsichtig dosiert wird. Nikotin-Lutschtabletten: höchstens 5 in 6 Stunden und höchstens 20 am Tag. Nikotinkaugummi: höchstens 24 Stück am Tag (MedlinePlus). Diese Grenzen gehören aber zu einem Plan, denn die Packungsbeilage sagt: nach 12 Wochen aufhören. Beim Beutel gibt es keinen solchen Plan, und die Grenzen der Medikamente lassen sich nicht übertragen, weil Stärke und Aufnahme anders sind. Eine sichere Tagesmenge zum Abschreiben gibt es nicht.
 
-Wer regelmäßig bei 8 bis 10 Beutel am Tag landet und dabei zu stärkeren Dosen greift, bewegt sich damit schnell über diesen Richtwert hinaus, auch wenn die tatsächlich aufgenommene Menge niedriger ist als die Summe der aufgedruckten mg-Zahlen.
+Was dein Körper dir stattdessen sagt: Zu viel Nikotin kann Übelkeit, Erbrechen, Schwindel, Durchfall, Schwäche und Herzrasen auslösen (MedlinePlus). Wenn das nach Beuteln passiert, war es mehr, als dein Körper verkraftet hat. Bei starken Beschwerden hol dir ärztliche Hilfe oder ruf den Giftnotruf deiner Region an.
 
-## Gibt es eine offizielle sichere Tageshöchstmenge?
+Das zweite Signal ist, wie es dir zwischen den Beuteln geht. Entzugssymptome beginnen meist 4 bis 24 Stunden nach der letzten Dosis (Cleveland Clinic). Tauchen Gereiztheit, Unruhe oder starkes Verlangen schon Stunden nach dem letzten Beutel auf, zählt weniger die Menge als die Abhängigkeit dahinter. Mehr dazu in [Nebenwirkungen von Nikotinbeuteln, über die niemand spricht](/de/blog/nicotine-pouch-side-effects-what-no-one-tells-you).
 
-Nein, und das ist vielleicht die wichtigste Information in diesem Artikel. Laut Pouchspot (2026) gibt es keine offizielle sichere Tagesgrenze für Nikotinbeutel, weder von der FDA noch von den Herstellern selbst veröffentlicht. Als die FDA im Januar 2025 ZYN offiziell zuließ, wurde dabei kein Tageshöchstwert festgelegt.
+## Wenn dir die Tagesmenge entglitten ist
 
-Das bedeutet: Niemand sagt dir von offizieller Seite, wo die Grenze liegt. Die Zahlen von 30 bis 40 mg, die weiter oben genannt wurden, sind ein Konsenswert aus der Forschung, keine behördliche Vorgabe. Oft kursieren im Netz angebliche Grenzwerte von Gesundheitsbehörden, die bei genauerem Hinsehen nicht belegbar sind. Verlass dich lieber auf dein eigenes Körpergefühl und auf die Beobachtung, wie oft du wirklich zur Dose greifst, als auf eine Zahl, die irgendjemand ohne Quelle ins Internet geschrieben hat.
+Von einer Dose am Tag auf null über Nacht ist für die meisten hart, und es muss nicht der erste Schritt sein. Ob schrittweises Reduzieren wirklich funktioniert, steht in [Nikotinbeutel ausschleichen](/de/blog/tapering-off-nicotine-pouches-does-cutting-down-actually-work).
 
-## Was heißt das für dich konkret?
+Wenn du nicht mehr zählen willst und ganz raus möchtest, stehen die praktischen Schritte in [Wie man mit Nicotine Pouches (ZYN, On!, Velo) aufhört](/de/blog/how-to-quit-nicotine-pouches-zyn-on-velo). Und wenn du noch überlegst, ob Beutel je die sicherere Wahl waren, fang mit [Was sind Nikotinbeutel und sind sie sicherer als Zigaretten?](/de/blog/what-are-nicotine-pouches-and-are-they-safer-than-cigarettes) an.
 
-Wenn du selbst nicht mehr genau weißt, wie viele Beutel du an einem normalen Tag verbrauchst, ist das schon ein Hinweis. Die Dosis, die vor drei Monaten gereicht hat, reicht jetzt vielleicht nicht mehr, und du greifst zu mehr Beuteln oder zu einer stärkeren Sorte. Das ist ein klassisches Zeichen von Toleranz, nicht von Gewohnheit.
-
-Typische körperliche Warnsignale, die oft übersehen werden, haben wir im Artikel [Nikotinbeutel Nebenwirkungen, worüber niemand spricht](/de/blog/nicotine-pouch-side-effects-what-no-one-tells-you) gesammelt. Und wenn du merkst, dass die Zahl auf der Dose für dich inzwischen wichtiger geworden ist, als sie sein sollte, lohnt sich ein Blick auf [Nikotinbeutel reduzieren: Funktioniert das wirklich?](/de/blog/tapering-off-nicotine-pouches-does-cutting-down-actually-work) oder direkt auf [Wie man mit Nikotinbeuteln aufhört (ZYN, On!, Velo)](/de/blog/how-to-quit-nicotine-pouches-zyn-on-velo).
-
-Die mg-Zahl auf der Dose ist kein Zufall und auch kein reines Marketing. Sie sagt dir etwas Wichtiges, nur eben nicht alles. Wie viele Beutel am Tag für dich zu viel sind, hängt weniger von einer fixen Grenze ab als davon, ob du noch kontrollierst, wann und warum du zur Dose greifst, oder ob die Dose inzwischen kontrolliert, wann du greifst.
+Die mg-Zahl auf der Dose war nie dafür gedacht, dir zu sagen, wann Schluss ist. Dieses Signal kommt aus dem Blick auf die eigene Menge, das eigene Verlangen und darauf, wie schnell du zum nächsten greifst.

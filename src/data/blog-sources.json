@@ -47,6 +47,23 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/41001885/"
     }
   ],
+  "caffeine-pouches-as-a-swap-when-quitting-zyn-what-they-do-and-do-not-do": [
+    {
+      "name": "U.S. FDA",
+      "title": "Spilling the Beans: How Much Caffeine Is Too Much?",
+      "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+    },
+    {
+      "name": "National Cancer Institute",
+      "title": "Tips for Coping with Nicotine Withdrawal and Triggers",
+      "url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/tobacco/withdrawal-fact-sheet"
+    },
+    {
+      "name": "Cochrane",
+      "title": "Can nicotine replacement therapy (NRT) help people quit smoking?",
+      "url": "https://www.cochrane.org/evidence/CD000146_can-nicotine-replacement-therapy-nrt-help-people-quit-smoking"
+    }
+  ],
   "can-you-quit-smoking-by-switching-to-nicotine-pouches": [
     {
       "name": "Addiction",
@@ -179,6 +196,13 @@
       "name": "Tobacco Control",
       "title": "Global economic cost of smoking-attributable diseases (Goodchild et al., 2018)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/28138063/"
+    }
+  ],
+  "how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette": [
+    {
+      "name": "NIH / PubMed Central",
+      "title": "Nicotine Chemistry, Metabolism, Kinetics and Biomarkers (Benowitz et al., 2009)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2953858/"
     }
   ],
   "how-nicotine-rewires-your-brain-and-how-long-recovery-takes": [
@@ -325,6 +349,38 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/16782142/"
     }
   ],
+  "nicotine-pouch-strengths-explained-what-the-mg-numbers-mean-and-how-many-a-day-is-too-many": [
+    {
+      "name": "U.S. FDA",
+      "title": "FDA Authorizes Marketing of 20 ZYN Nicotine Pouch Products after Extensive Scientific Review",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-authorizes-marketing-20-zyn-nicotine-pouch-products-after-extensive-scientific-review"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "Pharmacokinetic Comparison of a Novel Non-tobacco-Based Nicotine Pouch (ZYN) With Conventional, Tobacco-Based Swedish Snus and American Moist Snuff (Lunell et al., 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32319528/"
+    },
+    {
+      "name": "NIH / PubMed Central",
+      "title": "Nicotine Chemistry, Metabolism, Kinetics and Biomarkers (Benowitz et al., 2009)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2953858/"
+    },
+    {
+      "name": "MedlinePlus",
+      "title": "Nicotine Lozenges: MedlinePlus Drug Information",
+      "url": "https://medlineplus.gov/druginfo/meds/a606019.html"
+    },
+    {
+      "name": "MedlinePlus",
+      "title": "Nicotine Gum: MedlinePlus Drug Information",
+      "url": "https://medlineplus.gov/druginfo/meds/a684056.html"
+    },
+    {
+      "name": "Cleveland Clinic",
+      "title": "Nicotine Withdrawal: Symptoms, Treatment & Side Effects",
+      "url": "https://my.clevelandclinic.org/health/diseases/21587-nicotine-withdrawal"
+    }
+  ],
   "nicotine-withdrawal-symptoms-day-by-day-timeline": [
     {
       "name": "Cleveland Clinic",
@@ -427,6 +483,13 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/17365764/"
     }
   ],
+  "the-worst-days-of-nicotine-withdrawal-and-why-day-three-is-different": [
+    {
+      "name": "Cleveland Clinic",
+      "title": "Nicotine Withdrawal: Symptoms, Timeline and Coping",
+      "url": "https://my.clevelandclinic.org/health/diseases/21587-nicotine-withdrawal"
+    }
+  ],
   "vaping-vs-smoking-which-is-harder-to-quit": [
     {
       "name": "Cochrane",
@@ -515,6 +578,13 @@
       "name": "Nicotine & Tobacco Research",
       "title": "Artificial Sweeteners in US-Marketed Oral Nicotine Pouch Products (2026)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/39656927/"
+    }
+  ],
+  "what-recovers-in-your-mouth-and-gums-after-you-stop-using-nicotine-pouches": [
+    {
+      "name": "Journal of Clinical Periodontology",
+      "title": "Gingival bleeding on probing increases after quitting smoking (Nair et al., 2003)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12716336/"
     }
   ],
   "what-to-do-instead-of-smoking-6-replacements-that-work": [
@@ -676,27 +746,6 @@
       "name": "NIH / PubMed Central",
       "title": "Nicotine Chemistry, Metabolism, Kinetics and Biomarkers (Benowitz et al., 2009)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2953858/"
-    }
-  ],
-  "how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette": [
-    {
-      "name": "NIH / PubMed Central",
-      "title": "Nicotine Chemistry, Metabolism, Kinetics and Biomarkers (Benowitz et al., 2009)",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2953858/"
-    }
-  ],
-  "the-worst-days-of-nicotine-withdrawal-and-why-day-three-is-different": [
-    {
-      "name": "Cleveland Clinic",
-      "title": "Nicotine Withdrawal: Symptoms, Timeline and Coping",
-      "url": "https://my.clevelandclinic.org/health/diseases/21587-nicotine-withdrawal"
-    }
-  ],
-  "what-recovers-in-your-mouth-and-gums-after-you-stop-using-nicotine-pouches": [
-    {
-      "name": "Journal of Clinical Periodontology",
-      "title": "Gingival bleeding on probing increases after quitting smoking (Nair et al., 2003)",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/12716336/"
     }
   ]
 }
