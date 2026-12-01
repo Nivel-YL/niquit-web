@@ -2,7 +2,7 @@
 title: "Nikotinbeutel aufhören: So schaffst du den Ausstieg von ZYN, On! und Velo"
 description: "Nikotinbeutel aufhören: Warum ZYN, On! und Velo so schwer loszulassen sind und was beim Entzug wirklich hilft. Fakten, Timeline, Strategie."
 publishDate: 2026-07-08
-updatedDate: 2026-07-31
+updatedDate: 2026-12-01
 lang: de
 draft: false
 heroImage: /images/blog/how-to-quit-nicotine-pouches-zyn-on-velo.svg
@@ -33,7 +33,7 @@ Falls du in Deutschland wohnst und dich fragst, warum du ZYN nicht mehr im Laden
 
 In Österreich sieht die Lage anders aus. Dort sind Nikotinbeutel mit Altersbeschränkung noch erhältlich, das Gesundheitsministerium arbeitet aber daran, sie unter das Tabak- und Nichtraucherschutzgesetz zu stellen. Die Richtung in ganz Europa ist eindeutig: strengere Regeln, weniger Verfügbarkeit.
 
-Das erklärt auch, warum viele Nutzer aktuell über Grenzhandel oder Online-Bestellungen aus dem Ausland an ihre gewohnten Marken kommen, was den Ausstieg zusätzlich erschwert: Der Nachschub ist nur einen Klick entfernt.
+Das erklärt auch, warum viele Nutzer aktuell über Grenzhandel oder Online-Bestellungen aus dem Ausland an ihre gewohnten Marken kommen, was den Ausstieg zusätzlich erschwert: Der Nachschub ist nur einen Klick entfernt. Und falls du mit dem Gedanken spielst, die Marke zu wechseln: Im Artikel [Pouch-Marken im Vergleich: Was ZYN, Velo, Pablo & Co. wirklich unterscheidet](/de/blog/pouch-brands-compared-what-actually-differs-between-zyn-velo-pablo-and-the-rest) steht, wie wenig sich die Marken unterscheiden.
 
 ## Wie schaffe ich den Ausstieg, ohne zur Zigarette zu greifen?
 

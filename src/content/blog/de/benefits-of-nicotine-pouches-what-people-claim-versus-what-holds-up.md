@@ -2,7 +2,7 @@
 title: "Nicotine Pouches: Diese Vorteile stimmen, diese nicht"
 description: "Weniger Schadstoffe als Zigaretten: Das stimmt. Was die Forschung zum Rauchstopp, zum Zahnfleisch und zu Jugendlichen sagt, klingt weniger beruhigend."
 publishDate: 2026-10-20
-updatedDate: 2026-10-21
+updatedDate: 2026-12-01
 lang: de
 draft: false
 heroImage: /images/blog/benefits-of-nicotine-pouches-what-people-claim-versus-what-holds-up.svg
@@ -17,7 +17,7 @@ Der Kernvorteil, den Hersteller anpreisen, stimmt tatsächlich in einem wichtige
 
 Aber "weniger schädlich als Zigaretten" ist nicht dasselbe wie "unbedenklich". Frontiers in Public Health fand 2025 in einigen Pouch-Produkten Formaldehyd, Chrom und tabakspezifische Nitrosamine. Bei einer Analyse von 44 Produkten wurden in mehr als der Hälfte TSNAs nachgewiesen, mit Spitzenwerten von 12,9 ng NNN und 5,4 ng NNK pro Pouch, so PubMed/PMC (2024). Diese Stoffe stehen im Verdacht, krebserregend zu sein, auch wenn die Konzentrationen niedriger liegen als bei Tabakprodukten.
 
-Was oft untergeht: Der Nikotingehalt variiert enorm, zwischen 1 und 47 mg pro Pouch, bei einem mittleren pH-Wert von 8,8, der die Aufnahme über die Mundschleimhaut noch beschleunigt, wie Frontiers in Public Health (2025) zeigt. Wer denkt, er nimmt "nur ein bisschen Nikotin", weiß oft gar nicht, in welcher Liga er spielt. Mehr dazu, was wirklich in so einem Beutel steckt, findest du im Artikel [Was ist eigentlich in einem Nicotine Pouch drin, und warum tabakfrei nicht nikotinfrei bedeutet](/de/blog/what-are-nicotine-pouches-and-are-they-safer-than-cigarettes).
+Was oft untergeht: Der Nikotingehalt variiert enorm, zwischen 1 und 47 mg pro Pouch, bei einem mittleren pH-Wert von 8,8, der die Aufnahme über die Mundschleimhaut noch beschleunigt, wie Frontiers in Public Health (2025) zeigt. Wer denkt, er nimmt "nur ein bisschen Nikotin", weiß oft gar nicht, in welcher Liga er spielt. Wie das im Vergleich zur Zigarette aussieht, steht in [Wie viel Nikotin hat eine Zigarette? Vergleich mit dem Nikotinbeutel](/de/blog/how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette). Mehr dazu, was wirklich in so einem Beutel steckt, findest du im Artikel [Was ist eigentlich in einem Nicotine Pouch drin, und warum tabakfrei nicht nikotinfrei bedeutet](/de/blog/what-are-nicotine-pouches-and-are-they-safer-than-cigarettes).
 
 ## Helfen Nicotine Pouches beim Aufhören mit dem Rauchen?
 

@@ -2,7 +2,7 @@
 title: "Reduziert Rauchen wirklich Stress? Was die Wissenschaft wirklich sagt"
 description: "Du stehst vor einer wichtigen Präsentation, Hände zittern leicht, die Zigarette fühlt sich an wie Rettung. Reduziert Rauchen wirklich Stress?"
 publishDate: 2026-08-14
-updatedDate: 2026-08-29
+updatedDate: 2026-12-01
 lang: de
 draft: false
 heroImage: /images/blog/does-smoking-actually-reduce-stress-the-real-science.svg
@@ -35,7 +35,7 @@ Genau das zeigen mehrere unabhängige Untersuchungen. Eine Oxford-Studie (Nuffie
 
 Das CDC bestätigt: Rauchstopp geht mit weniger Depression, weniger Angst und weniger Stress einher, dazu mit einer besseren Lebensqualität. Nach einigen rauchfreien Monaten liegen Angst- und Depressionswerte häufig niedriger als während der Rauchphase (CDC, zitiert 2026). Der britische NHS geht sogar noch weiter: Rauchstopp kann bei manchen Menschen genauso wirksam sein wie Antidepressiva, wenn es darum geht, Traurigkeit, Hoffnungslosigkeit und das Gefühl der Isolation zu reduzieren.
 
-Wer sich fragt, was in den ersten Tagen und Wochen ohne Nikotin im Körper passiert, findet konkrete Antworten im [Nikotin-Entzug Tag für Tag Zeitplan](/de/blog/nicotine-withdrawal-symptoms-day-by-day-timeline).
+Wer sich fragt, was in den ersten Tagen und Wochen ohne Nikotin im Körper passiert, findet konkrete Antworten im [Nikotin-Entzug Tag für Tag Zeitplan](/de/blog/nicotine-withdrawal-symptoms-day-by-day-timeline). Wie sich der Körper danach über Monate und Jahre erholt, steht in [Was passiert im Körper, wenn du aufhörst zu rauchen? Woche für Woche](/de/blog/what-happens-to-your-body-when-you-quit-nicotine-week-by-week).
 
 ## Ist der Rauchstopp für Menschen mit Angststörungen schwerer?
 

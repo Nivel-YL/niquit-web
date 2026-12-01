@@ -2,7 +2,7 @@
 title: "Warum Nicotine Pouches dein Zahnfleisch angreifen, und was das wirklich bedeutet"
 description: "Warum Nicotine Pouches das Zahnfleisch genau dort reizen, wo sie liegen, was das Bluten bedeutet und ob sich das Zahnfleisch nach dem Aufhören erholt."
 publishDate: 2026-10-13
-updatedDate: 2026-10-21
+updatedDate: 2026-12-01
 lang: de
 draft: false
 heroImage: /images/blog/why-nicotine-pouches-hurt-your-gums-and-what-that-tells-you.svg
@@ -21,7 +21,7 @@ Nikotin ist ein Vasokonstriktor. Es verengt die Blutgefäße, wodurch weniger Bl
 
 Das erklärt, warum die Reizung so lokal auftritt. Es ist nicht dein ganzer Mund, der leidet, sondern genau die eine Stelle, die stundenlang direkten Kontakt mit dem Wirkstoff hat. Eine Untersuchung im BMC Oral Health (2025) bestätigt genau dieses Muster: Zahnfleischrückgang und Schleimhautveränderungen treten ortsspezifisch auf, genau dort, wo der Pouch platziert wird, was auf eine Kombination aus chemischer und mechanischer Belastung hindeutet. Der Pouch reibt, drückt und gibt gleichzeitig kontinuierlich Nikotin ab. Das Zahnfleisch bekommt keine Pause.
 
-Wie viel Nikotin dabei tatsächlich freigesetzt wird, ist auch keine Nebensache. Der Nikotingehalt einzelner Produkte reicht von nicht nachweisbar bis zu 47,5 mg pro Pouch, ein Wert, der laut einer Untersuchung des German Federal Institute for Risk Assessment (Mallock et al., 2024) durchaus mit klassischen Tabakprodukten vergleichbar ist. Wer glaubt, ein "leichtes" Pouch sei automatisch harmlos für das Zahnfleisch, unterschätzt oft, wie stark die Konzentration je nach Marke schwankt. Mehr zur genauen Dosierung findest du in unserem Artikel darüber, [was tatsächlich in einem Nicotine Pouch steckt](/de/blog/what-are-nicotine-pouches-and-are-they-safer-than-cigarettes).
+Wie viel Nikotin dabei tatsächlich freigesetzt wird, ist auch keine Nebensache. Der Nikotingehalt einzelner Produkte reicht von nicht nachweisbar bis zu 47,5 mg pro Pouch, ein Wert, der laut einer Untersuchung des German Federal Institute for Risk Assessment (Mallock et al., 2024) durchaus mit klassischen Tabakprodukten vergleichbar ist. Wer glaubt, ein "leichtes" Pouch sei automatisch harmlos für das Zahnfleisch, unterschätzt oft, wie stark die Konzentration je nach Marke schwankt. Mehr zur genauen Dosierung findest du in unserem Artikel darüber, [was tatsächlich in einem Nicotine Pouch steckt](/de/blog/what-are-nicotine-pouches-and-are-they-safer-than-cigarettes). Wie viel Nikotin eine Zigarette im Vergleich dazu enthält, zeigt [Wie viel Nikotin hat eine Zigarette? Vergleich mit dem Nikotinbeutel](/de/blog/how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette).
 
 ## Ist Zahnfleischbluten bei Nicotine Pouches ein gutes oder ein schlechtes Zeichen?
 

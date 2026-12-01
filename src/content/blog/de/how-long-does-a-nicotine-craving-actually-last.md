@@ -2,7 +2,7 @@
 title: "Wie lange dauert ein Nikotin-Craving wirklich?"
 description: "Ein Craving fühlt sich endlos an, dauert aber nur Minuten. Hier erfährst du, wie lange Nikotin-Entzug wirklich dauert und warum er wiederkommt."
 publishDate: 2026-09-08
-updatedDate: 2026-10-10
+updatedDate: 2026-12-01
 lang: de
 draft: false
 heroImage: /images/blog/how-long-does-a-nicotine-craving-actually-last.svg
@@ -23,7 +23,7 @@ Das eigentliche Problem ist nicht die Länge eines einzelnen Cravings, sondern d
 
 Nach Angaben der Cleveland Clinic (2026) beginnen Entzugssymptome vier bis 24 Stunden nach der letzten Nikotinaufnahme, erreichen ihren Höhepunkt am zweiten oder dritten Tag und klingen dann über mehrere Tage bis drei bis vier Wochen ab. Sie erreichen ihren Höhepunkt am zweiten oder dritten Tag und klingen dann über mehrere Tage bis drei bis vier Wochen ab. : Symptome zeigen sich meist zwei bis drei Stunden nach der letzten Zigarette und erreichen nach zwei bis drei Tagen ihren Höhepunkt.
 
-Das erklärt, warum Tag zwei und drei für viele härter sind als der erste Tag selbst. Der Körper merkt gerade erst richtig, dass kein Nikotin mehr nachkommt, und das Gehirn reagiert entsprechend heftig. Eine detaillierte Übersicht über die einzelnen Tage findest du im [Nikotinentzug Tag für Tag Zeitplan](/de/blog/nicotine-withdrawal-symptoms-day-by-day-timeline).
+Das erklärt, warum Tag zwei und drei für viele härter sind als der erste Tag selbst. Der Körper merkt gerade erst richtig, dass kein Nikotin mehr nachkommt, und das Gehirn reagiert entsprechend heftig. Eine detaillierte Übersicht über die einzelnen Tage findest du im [Nikotinentzug Tag für Tag Zeitplan](/de/blog/nicotine-withdrawal-symptoms-day-by-day-timeline). Und was darüber hinaus im Körper passiert, vom Puls nach 20 Minuten bis zur Lunge nach mehreren Monaten, steht in [Was passiert im Körper, wenn du aufhörst zu rauchen? Woche für Woche](/de/blog/what-happens-to-your-body-when-you-quit-nicotine-week-by-week).
 
 ## Warum kommt das Verlangen immer wieder zurück?
 
