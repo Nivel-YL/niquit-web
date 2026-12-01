@@ -1,15 +1,17 @@
 ---
-title: "Wie viel Nikotin steckt wirklich in einem Pouch im Vergleich zu einer Zigarette?"
-description: "Ein 4-mg-Pouch liefert fast so viel Nikotin wie eine Zigarette, nur viel langsamer. Die genauen Zahlen und was sie für dich bedeuten."
+title: "Wie viel Nikotin hat eine Zigarette? Vergleich mit dem Nikotinbeutel"
+description: "Eine Zigarette enthält 10 bis 14 mg Nikotin, aufgenommen werden davon etwa 1 bis 1,5 mg. So schneidet der Nikotinbeutel im Vergleich ab."
 publishDate: 2026-10-06
-updatedDate: 2026-10-10
+updatedDate: 2026-12-01
 lang: de
 draft: false
 heroImage: /images/blog/how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette.svg
 cluster: A
 ---
 
-> Ein 4-mg-Pouch liefert fast so viel Nikotin wie eine Zigarette, nur viel langsamer. Die genauen Zahlen und was sie für dich bedeuten.
+> Eine Zigarette enthält 10 bis 14 mg Nikotin, aufgenommen werden davon etwa 1 bis 1,5 mg. So schneidet der Nikotinbeutel im Vergleich ab.
+
+Kurz gesagt: Eine Zigarette enthält im Schnitt 10 bis 14 Milligramm Nikotin, aufgenommen werden davon etwa 1 bis 1,5 Milligramm. Bei einer Packung mit 20 Zigaretten sind das rund 20 bis 30 Milligramm am Tag.
 
 Du hast dir gerade einen Pouch unter die Lippe gelegt und fragst dich, ob das jetzt so viel Nikotin ist wie eine Zigarette oder weniger. Die ehrliche Antwort: kommt drauf an, welcher Pouch und welche Zigarette. Es gibt aber handfeste Zahlen dazu, wie viel Nikotin in einem Pouch im Vergleich zu einer Zigarette tatsächlich steckt, und die überraschen die meisten Leute.
 

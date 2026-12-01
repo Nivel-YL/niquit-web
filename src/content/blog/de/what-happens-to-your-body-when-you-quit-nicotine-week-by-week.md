@@ -1,17 +1,31 @@
 ---
-title: "Was mit deinem Körper passiert, wenn du mit Nikotin aufhörst: Woche für Woche"
-description: "Nicotinentzug Woche für Woche: Was in deinem Körper passiert, von den ersten 20 Minuten bis zum ersten Jahr rauchfrei."
+title: "Was passiert im Körper, wenn du aufhörst zu rauchen? Woche für Woche"
+description: "Was nach dem Rauchstopp im Körper passiert: Puls, Lunge und Verlangen, von den ersten 20 Minuten bis zum ersten Jahr."
 publishDate: 2026-08-25
-updatedDate: 2026-10-10
+updatedDate: 2026-12-01
 lang: de
 draft: false
 heroImage: /images/blog/what-happens-to-your-body-when-you-quit-nicotine-week-by-week.svg
 cluster: F
 ---
 
-> Nicotinentzug Woche für Woche: Was in deinem Körper passiert, von den ersten 20 Minuten bis zum ersten Jahr rauchfrei.
+> Was nach dem Rauchstopp im Körper passiert: Puls, Lunge und Verlangen, von den ersten 20 Minuten bis zum ersten Jahr.
 
 Nach 20 Minuten ohne Zigarette sinkt dein Puls bereits auf einen normalen Wert (Medical News Today, 2025). Das ist der erste messbare Beweis dafür, dass sich dein Körper sofort erholt, sobald du mit Nikotin aufhörst. Was danach passiert, läuft nicht linear ab. Es gibt gute Tage, miese Tage und Phasen, in denen du dich fragst, ob sich überhaupt etwas tut. Hier ist der reale Ablauf, Woche für Woche.
+
+**Auf einen Blick**
+
+- **20 Minuten:** Der Puls sinkt auf einen normalen Wert.
+- **8 bis 12 Stunden:** Der Kohlenmonoxid-Spiegel im Blut sinkt deutlich.
+- **24 Stunden:** Das überschüssige Kohlenmonoxid ist abgebaut, der Blutdruck normalisiert sich.
+- **48 Stunden:** Beschädigte Nervenenden beginnen sich zu regenerieren, Geruchs- und Geschmackssinn werden schärfer.
+- **Tag 2 bis 3:** Der Entzug erreicht seinen Höhepunkt.
+- **1 Woche:** Die Bronchien entspannen sich, das Atmen fällt leichter.
+- **Woche 2 bis 4:** Die körperlichen Symptome ebben ab, das Verlangen im Kopf bleibt.
+- **1 Monat:** Husten und Kurzatmigkeit gehen spürbar zurück.
+- **Monat 3 bis 9:** Die Lungenfunktion steigt um etwa 10%.
+- **1 Jahr:** Das Risiko für Herzinfarkt und koronare Herzkrankheit halbiert sich im Vergleich zu Menschen, die weiter rauchen.
+- **10 bis 15 Jahre:** Das zusätzliche Lungenkrebsrisiko sinkt um die Hälfte.
 
 ## Was passiert in den ersten 24 Stunden nach dem Rauchstopp?
 

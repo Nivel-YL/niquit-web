@@ -1,17 +1,21 @@
 ---
-title: "Nikotinentzug: Symptome Tag für Tag im Überblick"
-description: "Kopfschmerzen an Tag 3, Heißhunger an Tag 5, miese Laune bis Woche 2: So verläuft der Nikotinentzug Tag für Tag laut aktueller Forschung."
+title: "Nikotinentzug: Symptome und Dauer Tag für Tag im Überblick"
+description: "Der Nikotinentzug beginnt nach 4 bis 24 Stunden, ist an Tag 2 bis 3 am stärksten und klingt meist innerhalb von 3 bis 4 Wochen ab. Alle Symptome Tag für Tag."
 publishDate: 2026-07-21
-updatedDate: 2026-10-10
+updatedDate: 2026-12-01
 lang: de
 draft: false
 heroImage: /images/blog/nicotine-withdrawal-symptoms-day-by-day-timeline.svg
 cluster: C
 ---
 
-> Kopfschmerzen an Tag 3, Heißhunger an Tag 5, miese Laune bis Woche 2: So verläuft der Nikotinentzug Tag für Tag laut aktueller Forschung.
+> Der Nikotinentzug beginnt nach 4 bis 24 Stunden, ist an Tag 2 bis 3 am stärksten und klingt meist innerhalb von 3 bis 4 Wochen ab. Alle Symptome Tag für Tag.
 
 Vier bis 24 Stunden nach der letzten Zigarette, dem letzten Zug an der Vape oder dem letzten Pouch beginnt der Körper zu reagieren. Das ist keine Schätzung, sondern eine Zahl der Cleveland Clinic aus dem Jahr 2021. Wer schon mal versucht hat aufzuhören, kennt das Gefühl: Der Kopf fühlt sich komisch an, die Nerven liegen blank, und irgendwas fehlt. Der Nikotinentzug läuft nicht zufällig ab, sondern folgt einem ziemlich klaren Muster, das sich in Tagen und Wochen beschreiben lässt.
+
+**Wie lange dauert der Nikotinentzug?** Laut Cleveland Clinic beginnen die Symptome meist 4 bis 24 Stunden nach der letzten Dosis, sind am zweiten oder dritten Tag am stärksten und klingen in der Regel innerhalb von 3 bis 4 Wochen ab. Verlangen und gedrückte Stimmung können auch danach noch in Wellen zurückkommen.
+
+Häufige Symptome: Reizbarkeit, Kopfschmerzen, Konzentrationsprobleme, Schlafstörungen, gesteigerter Appetit und starkes Verlangen.
 
 ## Wann fängt der Nikotinentzug wirklich an?
 
