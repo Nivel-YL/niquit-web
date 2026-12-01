@@ -1,6 +1,6 @@
 ---
 title: "Quitting Snus: The Withdrawal Timeline and How It Differs From Pouches"
-description: "Quitting snus often hits harder than quitting nicotine pouches. Here's the real withdrawal timeline, the science behind the difference, and what to expect."
+description: "Quitting snus follows the same withdrawal curve as other nicotine products, but the dose can be higher. Here's the timeline and how it differs from pouches."
 publishDate: 2026-11-16
 lang: en
 draft: true
@@ -8,7 +8,7 @@ heroImage: /images/blog/quitting-snus-the-withdrawal-timeline-and-how-it-differs
 cluster: A
 ---
 
-> Quitting snus often hits harder than quitting nicotine pouches. Here's the real withdrawal timeline, the science behind the difference, and what to expect.
+> Quitting snus follows the same withdrawal curve as other nicotine products, but the dose can be higher. Here's the timeline and how it differs from pouches.
 
 You've had a can of snus in your pocket for years. One morning you decide this is the last one. By lunchtime your jaw aches for something that isn't there, and your focus is shot. Quitting snus tends to produce a withdrawal that many long-term users describe as sharper and slower to fade than what nicotine pouch users report, and the reason has to do with how differently the two products actually move nicotine into your bloodstream.
 

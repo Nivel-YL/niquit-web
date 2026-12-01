@@ -475,7 +475,7 @@ topics:
 - id: A-12
   title_en: How fast do nicotine pouches become an addiction?
   cluster: A
-  status: drafted
+  status: approved
   published: {}
 - id: A-13
   title_en: Nicotine pouch strengths explained, what the mg numbers mean and how many
@@ -486,22 +486,22 @@ topics:
 - id: A-14
   title_en: Quitting snus, the withdrawal timeline and how it differs from pouches
   cluster: A
-  status: drafted
+  status: approved
   published: {}
 - id: A-15
   title_en: Velo pouches, strength, effects and side effects
   cluster: A
-  status: drafted
+  status: approved
   published: {}
 - id: A-16
   title_en: Nicotine gum versus pouches, which one actually helps you quit
   cluster: A
-  status: drafted
+  status: approved
   published: {}
 - id: A-17
   title_en: Nicotine pouches versus vaping, which is harder to quit
   cluster: A
-  status: drafted
+  status: approved
   published: {}
 - id: A-18
   title_en: Caffeine pouches as a swap when quitting Zyn, what they do and do not

@@ -19,7 +19,7 @@ La gomme à la nicotine existe depuis des décennies et a été passée au cribl
 
 Une analyse systématique Cochrane (Hartmann-Boyce et al., 2018) a analysé 56 essais cliniques regroupant 22 581 fumeurs. Résultat : la gomme à la nicotine augmente le taux de réussite au sevrage avec un risque relatif de 1,49, autrement dit presque une fois et demie plus de chances d'arrêter par rapport à un groupe sans substitut.
 
-Plus largement,  Un chiffre confirmé par une synthèse systématique de Cochrane (Hartmann-Boyce et al., 2018).
+Plus largement, les traitements de substitution nicotinique augmentent de 50 à 60 % les chances d'arrêter de fumer, selon une revue systématique Cochrane (Hartmann-Boyce et al., 2018).
 
 Et ce n'est pas qu'une question de molécule qu'on absorbe. Un essai clinique publié dans BMC Pharmacology and Toxicology a montré que la gomme à 6 mg réduit les envies de fumer de moitié pendant une durée médiane de 111 minutes, contre 74 minutes pour la gomme à 4 mg. Plus intéressant encore : une étude parue dans le BMJ en 1996 a établi que chez les fumeurs les plus dépendants, ceux qui allument une cigarette dès le réveil, la gomme à 4 mg permettait à un tiers d'entre eux d'arrêter. C'est la seule forme de substitut nicotinique qui dispose d'un tel historique de preuves sur ce profil précis.
 
@@ -35,7 +35,7 @@ Une revue systématique de Heshmati et al. (2025) publiée dans Addiction conclu
 
 
 
-Une revue systématique de Heshmati et al. (2025) publiée dans Addiction conclut que les sachets peuvent aider certaines personnes à réduire leur consommation, mais rien ne prouve qu'ils fassent mieux que les substituts nicotiniques déjà validés depuis des décennies en pratique clinique. Cette même revue note que la réduction du nombre de cigarettes fumées grâce aux sachets est similaire à celle obtenue avec d'autres produits nicotiniques, sans gain supplémentaire sur le taux de sevrage complet.
+Cette même revue conclut que les sachets peuvent aider certaines personnes à réduire leur consommation, mais rien ne prouve qu'ils fassent mieux que les substituts nicotiniques déjà validés depuis des décennies en pratique clinique. Elle note aussi que la réduction du nombre de cigarettes fumées grâce aux sachets est similaire à celle obtenue avec d'autres produits nicotiniques, sans gain supplémentaire sur le taux de sevrage complet.
 
 Selon la source officielle de l'Ordre des pharmaciens du Canada, un sachet de nicotine contient une poudre composée de nicotine (naturelle ou de synthèse), de saveurs et d'autres ingrédients tels que des édulcorants et des stabilisants.
 
@@ -51,6 +51,6 @@ Medscape le résume bien dans un article de 2026 : la FDA positionne les sachets
 
 Si ton objectif est d'arrêter complètement la nicotine, la gomme a des décennies de preuves cliniques derrière elle, un protocole de sevrage éprouvé, et une reconnaissance officielle comme traitement médical. Le sachet, lui, peut aider à tenir le coup sur le moment, à réduire le nombre de cigarettes, mais rien ne prouve qu'il t'amène jusqu'au bout du sevrage.
 
-Certains passent du tabac aux sachets en pensant avoir résolu le problème. Selon la revue systématique de Heshmati et al. (2025) publiée dans Addiction, il n'existe aucune preuve statistiquement significative que les sachets de nicotine augmentent le taux réel de sevrage comparé au snus, à la gomme ou à un contrôle.
+Certains passent du tabac aux sachets en pensant avoir résolu le problème. Or, comme le montre la revue citée plus haut, rien ne prouve que les sachets de nicotine augmentent le taux réel de sevrage par rapport au snus, à la gomme ou à un placebo.
 
 Le bon choix dépend de ta situation réelle, pas de ce qui paraît le plus pratique ou le plus discret. Si tu hésites entre plusieurs méthodes ou plusieurs outils pour t'accompagner, [](/fr/blog/how-to-choose-a-quit-nicotine-app-an-honest-comparison) peut t'aider à y voir plus clair.

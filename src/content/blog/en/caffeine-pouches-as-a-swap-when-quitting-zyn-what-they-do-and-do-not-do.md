@@ -1,6 +1,6 @@
 ---
 title: "Caffeine pouches as a swap when quitting Zyn: what they do and don't do"
-description: "You've seen them at the gas station counter next to the Zyn display."
+description: "Caffeine pouches copy the ritual of a nicotine pouch without the nicotine. What they can and can't do for you when you're quitting Zyn."
 publishDate: 2026-11-30
 lang: en
 draft: true

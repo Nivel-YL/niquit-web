@@ -20,7 +20,7 @@ Here's the uncomfortable answer: nobody really knows yet.
 
 A 2025 systematic review published in the journal Addiction by Ottawa Heart Institute researchers on tobacco-free nicotine pouches found that while they appear well tolerated and may reduce how many cigarettes people smoke, there's currently no statistically significant evidence that they increase actual quit rates compared to gum, snus, or even placebo. 
 
-Research published in the journal Addiction by Ottawa Heart Institute researchers found that nicotine pouches may help some people reduce cigarette consumption, but there is no evidence they work better than nicotine replacement therapies that have been proven in large clinical trials and used in clinical care for decades. The same research group found the reduction in cigarettes per day from pouches is similar to what you'd get from other nicotine products, not better.
+The same review found that pouches may help some people cut down on cigarettes, but there is no evidence they work better than nicotine replacement therapies that have been proven in large clinical trials and used in clinical care for decades. The reduction in cigarettes per day from pouches is similar to what you'd get from other nicotine products, not better.
 
 If you're curious how pouches compare to cigarettes in raw nicotine terms, that's covered in more detail in [how much nicotine is actually in a pouch compared to a cigarette](/blog/how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette).
 
