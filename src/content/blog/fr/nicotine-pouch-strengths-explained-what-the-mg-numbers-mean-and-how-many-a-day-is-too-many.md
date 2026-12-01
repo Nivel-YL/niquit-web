@@ -1,6 +1,6 @@
 ---
 title: "Force des sachets de nicotine : que signifient les mg et combien par jour est trop ?"
-description: "Les sachets de nicotine affichent des mg sur la boîte, mais personne ne t'explique ce que ça veut vraiment dire. Voici comment lire ces chiffres et où se situe la limite."
+description: "Les sachets de nicotine affichent des mg sur la boîte, mais personne ne t'explique ce que ça veut dire. Voici comment lire ces chiffres et où est la limite."
 publishDate: 2026-11-16
 lang: fr
 draft: true
@@ -8,7 +8,7 @@ heroImage: /images/blog/nicotine-pouch-strengths-explained-what-the-mg-numbers-m
 cluster: A
 ---
 
-> Les sachets de nicotine affichent des mg sur la boîte, mais personne ne t'explique ce que ça veut vraiment dire. Voici comment lire ces chiffres et où se situe la limite.
+> Les sachets de nicotine affichent des mg sur la boîte, mais personne ne t'explique ce que ça veut dire. Voici comment lire ces chiffres et où est la limite.
 
 Tu regardes la boîte de ZYN ou de Velo dans ta poche et tu vois "6 mg" ou "9 mg" écrit en petit. Mais concrètement, ça correspond à quoi dans ton corps ? La force des sachets de nicotine, exprimée en mg, indique la quantité de nicotine contenue dans chaque sachet individuel, pas forcément celle que ton organisme absorbe réellement. Et c'est là que la confusion commence pour la plupart des gens qui essaient de comprendre combien ils en consomment vraiment chaque jour.
 

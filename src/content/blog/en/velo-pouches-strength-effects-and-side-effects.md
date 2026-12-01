@@ -1,6 +1,6 @@
 ---
 title: "Velo Pouches: Strength, Effects, and Side Effects"
-description: "Velo pouches promise a smoke-free nicotine hit, but what's actually happening in your mouth and brain? Here's what the research says about strength, effects, and risks."
+description: "Velo pouches promise a smoke-free nicotine hit, but what's happening in your mouth and brain? What the research says about strength, effects and risks."
 publishDate: 2026-11-23
 lang: en
 draft: true
@@ -8,7 +8,7 @@ heroImage: /images/blog/velo-pouches-strength-effects-and-side-effects.svg
 cluster: A
 ---
 
-> Velo pouches promise a smoke-free nicotine hit, but what's actually happening in your mouth and brain? Here's what the research says about strength, effects, and risks.
+> Velo pouches promise a smoke-free nicotine hit, but what's happening in your mouth and brain? What the research says about strength, effects and risks.
 
 You tuck a Velo pouch under your lip, and within minutes your heart rate ticks up. No smoke, no vapor, nothing to see. That's exactly why so many people assume Velo pouches are the "clean" option. But nicotine doesn't care how it gets into your bloodstream. Once it's there, it does the same things it's always done, and Velo pouches are no exception.
 

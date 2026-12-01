@@ -1,6 +1,6 @@
 ---
 title: "Fuerza de las bolsitas de nicotina: qué significan los mg y cuántas al día son demasiadas"
-description: "Las bolsitas de nicotina marcan la fuerza en mg, pero esa cifra no es lo que realmente absorbes. Te explicamos qué significan los números y dónde está el límite."
+description: "Las bolsitas de nicotina marcan la fuerza en mg, pero esa cifra no es lo que absorbes. Te explicamos qué significan los números y dónde está el límite."
 publishDate: 2026-11-16
 lang: es
 draft: true
@@ -8,7 +8,7 @@ heroImage: /images/blog/nicotine-pouch-strengths-explained-what-the-mg-numbers-m
 cluster: A
 ---
 
-> Las bolsitas de nicotina marcan la fuerza en mg, pero esa cifra no es lo que realmente absorbes. Te explicamos qué significan los números y dónde está el límite.
+> Las bolsitas de nicotina marcan la fuerza en mg, pero esa cifra no es lo que absorbes. Te explicamos qué significan los números y dónde está el límite.
 
 Coges una lata nueva y el número cambia: 3mg, 6mg, 9mg. Parece información clara, como las calorías de un paquete de galletas. Pero la fuerza de las bolsitas de nicotina en mg no funciona así de simple, y entender qué significa realmente esa cifra es la diferencia entre controlar tu consumo o ir subiendo de nivel sin darte cuenta.
 
