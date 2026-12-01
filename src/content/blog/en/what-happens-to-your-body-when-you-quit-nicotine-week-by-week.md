@@ -1,17 +1,30 @@
 ---
-title: "What Happens to Your Body When You Quit Nicotine Week by Week"
-description: "Quitting nicotine week by week: what really happens to your heart, lungs, and brain from hour one to year one, backed by research."
+title: "What Happens When You Quit Smoking: A Week-by-Week Timeline"
+description: "Quit smoking timeline from 20 minutes to one year: what happens to your heart, lungs and cravings. The physical timeline is similar if you vape or use pouches."
 publishDate: 2026-08-25
-updatedDate: 2026-10-10
+updatedDate: 2026-12-01
 lang: en
 draft: false
 heroImage: /images/blog/what-happens-to-your-body-when-you-quit-nicotine-week-by-week.svg
 cluster: F
 ---
 
-> Quitting nicotine week by week: what really happens to your heart, lungs, and brain from hour one to year one, backed by research.
+> Quit smoking timeline from 20 minutes to one year: what happens to your heart, lungs and cravings. The physical timeline is similar if you vape or use pouches.
 
 Twenty minutes. That's how long it takes for your heart rate to drop back to normal after your last cigarette or vape, according to Medical News Today. Most people quitting nicotine expect the hard part to start immediately and never end. It doesn't work like that. Your body runs on its own timeline, and knowing what that timeline looks like week by week can make the difference between white-knuckling it and actually understanding what you're going through.
+
+**At a glance**
+
+- **20 minutes:** your heart rate drops back to normal.
+- **12 hours:** the carbon monoxide level in your blood returns to normal.
+- **48 hours:** damaged nerve endings start regenerating, and smell and taste begin to sharpen.
+- **Days 2 to 3:** withdrawal symptoms peak.
+- **1 week:** your bronchial tubes start to relax and breathing gets easier.
+- **Weeks 2 to 4:** physical symptoms fade, but psychological cravings can persist.
+- **1 month:** coughing and shortness of breath decrease.
+- **Months 3 to 9:** lung function increases by about 10%.
+- **1 year:** your risk of heart attack and coronary heart disease drops to half that of someone who still smokes.
+- **10 to 15 years:** the added risk of lung cancer drops by half.
 
 ## What happens in the first 24 hours after quitting nicotine?
 

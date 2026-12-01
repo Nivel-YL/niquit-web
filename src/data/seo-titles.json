@@ -5,7 +5,8 @@
   "how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette": {
     "de": "Nikotinbeutel vs. Zigarette: Wie viel Nikotin steckt drin?",
     "es": "¿Cuánta nicotina tiene una bolsa frente a un cigarrillo?",
-    "fr": "Combien de nicotine dans un sachet, comparé à une cigarette ?"
+    "fr": "Combien de nicotine dans un sachet, comparé à une cigarette ?",
+    "en": "How Much Nicotine Is in a Cigarette? Cigarette vs Pouch"
   },
   "how-nicotine-rewires-your-brain-and-how-long-recovery-takes": {
     "ru": "Как никотин перестраивает мозг: сколько длится восстановление",
@@ -23,6 +24,9 @@
   "how-to-quit-nicotine-pouches-zyn-on-velo": {
     "de": "Nikotinbeutel aufhören: ZYN, On! und Velo loswerden"
   },
+  "how-to-quit-vaping-a-realistic-step-by-step-guide": {
+    "en": "How to Quit Vaping: A Realistic 5-Step Plan"
+  },
   "i-quit-cigarettes-but-started-vaping-am-i-still-addicted": {
     "de": "Von Zigaretten auf Vapes umgestiegen: Bin ich noch süchtig?",
     "es": "Dejé el cigarrillo y ahora vapeo: ¿sigo siendo adicto?",
@@ -33,7 +37,11 @@
   },
   "nicotine-withdrawal-symptoms-day-by-day-timeline": {
     "es": "Síntomas de abstinencia de nicotina día a día: cronología",
-    "fr": "Sevrage de la nicotine jour par jour : à quoi t'attendre"
+    "fr": "Sevrage de la nicotine jour par jour : à quoi t'attendre",
+    "en": "Nicotine Withdrawal Timeline: Symptoms and How Long It Lasts"
+  },
+  "pouch-brands-compared-what-actually-differs-between-zyn-velo-pablo-and-the-rest": {
+    "en": "ZYN vs Velo: What Actually Differs Between Pouch Brands"
   },
   "quitting-nicotine-and-anxiety-what-is-normal-and-what-to-do": {
     "fr": "Arrêter la nicotine et l'anxiété : ce qui est normal"
@@ -61,7 +69,8 @@
   },
   "what-happens-to-your-body-when-you-quit-nicotine-week-by-week": {
     "de": "Nikotin aufhören: Was passiert im Körper, Woche für Woche",
-    "fr": "Ce qui se passe dans ton corps quand tu arrêtes la nicotine"
+    "fr": "Ce qui se passe dans ton corps quand tu arrêtes la nicotine",
+    "en": "Quit Smoking Timeline: What Happens Week by Week"
   },
   "what-is-actually-inside-a-nicotine-pouch-and-why-tobacco-free-is-not-nicotine-free": {
     "en": "What's in a Nicotine Pouch? Tobacco-Free Is Not Nicotine-Free",
@@ -77,5 +86,8 @@
     "en": "Why Nicotine Cravings Feel Urgent and How to Wait Them Out",
     "es": "Por qué el antojo de nicotina es tan urgente y cómo aguantarlo",
     "fr": "Pourquoi les envies de nicotine semblent si urgentes"
+  },
+  "why-quitting-smoking-cold-turkey-fails-for-most-people": {
+    "en": "Quitting Cold Turkey: Why It Fails and What Works Better"
   }
 }

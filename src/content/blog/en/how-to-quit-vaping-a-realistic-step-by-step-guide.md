@@ -2,7 +2,7 @@
 title: "How to Quit Vaping: A Realistic Step-by-Step Guide"
 description: "Quitting vaping is harder than most people admit. Here's a realistic, step-by-step guide based on what actually works, not wishful thinking."
 publishDate: 2026-07-13
-updatedDate: 2026-07-31
+updatedDate: 2026-12-01
 lang: en
 draft: false
 heroImage: /images/blog/how-to-quit-vaping-a-realistic-step-by-step-guide.svg
@@ -49,11 +49,13 @@ This is the step people skip, and it's the reason so many relapse. If you vaped 
 
 Replace the specific action, not just the general habit. If you vaped with your morning coffee, hold something else in your hand: a pen, a fidget tool, even just the mug itself, gripped a certain way. If you vaped when anxious before a meeting, practice a 60-second breathing routine instead. The goal isn't to suppress the urge through sheer force, it's to give your hands and your brain something else to do in that exact moment.
 
-## How long do vaping cravings actually last?
+## How long does vaping withdrawal last?
+
+Days 2 through 4 are usually the hardest: irritability, trouble concentrating and sometimes headaches. By day 10, most people report the physical intensity has dropped by more than half.
 
 The acute physical craving, the sharp "I need it right now" feeling, usually passes in three to five minutes if you don't act on it. The problem is that these spikes repeat, sometimes dozens of times a day, for the first week or two.
 
-Days 2 through 4 tend to be the hardest physically: irritability, trouble concentrating, sometimes headaches. By day 10, most people report the physical intensity has dropped by more than half. The psychological habit, the reflex of reaching for your vape in certain situations, can linger for months, but it gets weaker and less frequent every week you don't feed it.
+The psychological habit, the reflex of reaching for your vape in certain situations, can linger for months, but it gets weaker and less frequent every week you don't feed it.
 
 ## What do I do when I slip up?
 

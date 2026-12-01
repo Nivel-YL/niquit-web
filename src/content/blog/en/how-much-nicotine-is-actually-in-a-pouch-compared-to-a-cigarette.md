@@ -1,8 +1,8 @@
 ---
-title: "How Much Nicotine Is Actually in a Pouch Compared to a Cigarette?"
+title: "How Much Nicotine Is in a Cigarette vs a Nicotine Pouch?"
 description: "A pouch label lists more nicotine than a cigarette pack ever will. Here's what actually reaches your bloodstream, backed by real research."
 publishDate: 2026-10-06
-updatedDate: 2026-10-10
+updatedDate: 2026-12-01
 lang: en
 draft: false
 heroImage: /images/blog/how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette.svg
@@ -12,6 +12,10 @@ cluster: A
 > A pouch label lists more nicotine than a cigarette pack ever will. Here's what actually reaches your bloodstream, backed by real research.
 
 You pop a 4mg ZYN under your lip and check the tin: 4mg. You used to smoke a pack a day, and somewhere you remember reading that a cigarette has around 1mg of nicotine. So four pouches should equal four cigarettes, right? Not exactly. How much nicotine is actually in a pouch compared to a cigarette depends less on what's printed on the label and more on how your body absorbs it, and those two numbers are measuring completely different things.
+
+## How much nicotine is in one cigarette?
+
+An average cigarette contains 10 to 14 milligrams of nicotine, but you absorb only about 1 to 1.5 mg of it, according to a pharmacology review by Neal Benowitz and colleagues in PMC. For a pack of 20, that comes to roughly 20 to 30 mg absorbed per day.
 
 ## Does a cigarette actually contain less nicotine than a pouch?
 

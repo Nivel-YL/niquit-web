@@ -1,19 +1,23 @@
 ---
-title: "Nicotine Withdrawal Symptoms Day by Day: What Actually Happens"
-description: "A day-by-day timeline of nicotine withdrawal symptoms, from the first headache to the moment cravings finally fade, backed by real research."
+title: "Nicotine Withdrawal Symptoms and Timeline: How Long It Lasts, Day by Day"
+description: "Nicotine withdrawal symptoms start 4 to 24 hours after your last dose, peak on day 2 or 3 and mostly fade within 3 to 4 weeks. Day-by-day timeline."
 publishDate: 2026-07-21
-updatedDate: 2026-10-10
+updatedDate: 2026-12-01
 lang: en
 draft: false
 heroImage: /images/blog/nicotine-withdrawal-symptoms-day-by-day-timeline.svg
 cluster: C
 ---
 
-> A day-by-day timeline of nicotine withdrawal symptoms, from the first headache to the moment cravings finally fade, backed by real research.
+> Nicotine withdrawal symptoms start 4 to 24 hours after your last dose, peak on day 2 or 3 and mostly fade within 3 to 4 weeks. Day-by-day timeline.
 
 You put out your last cigarette, or close the tin, or stop vaping, and for a few hours nothing happens. Then it starts. According to the Cleveland Clinic, nicotine withdrawal symptoms typically begin four to 24 hours after your last dose if you've been using nicotine long-term. That gap is why so many people think they've dodged it, right before it hits.
 
 Knowing what's coming, and when, makes the whole thing less terrifying. Here's what the timeline actually looks like.
+
+**How long does nicotine withdrawal last?** According to the Cleveland Clinic, symptoms usually start 4 to 24 hours after your last dose, are most intense on day 2 or 3, and mostly fade within 3 to 4 weeks. Cravings and low mood can come back in waves for longer.
+
+Common symptoms: irritability, headaches, trouble concentrating, trouble sleeping, increased appetite and cravings.
 
 ## What happens in the first 24 hours after you quit?
 
