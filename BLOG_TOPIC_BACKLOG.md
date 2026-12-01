@@ -481,7 +481,7 @@ topics:
   title_en: Nicotine pouch strengths explained, what the mg numbers mean and how many
     a day is too many
   cluster: A
-  status: drafted
+  status: approved
   published: {}
 - id: A-14
   title_en: Quitting snus, the withdrawal timeline and how it differs from pouches
@@ -507,7 +507,7 @@ topics:
   title_en: Caffeine pouches as a swap when quitting Zyn, what they do and do not
     do
   cluster: A
-  status: drafted
+  status: approved
   published: {}
 - id: C-08
   title_en: How much nicotine you actually absorb from one cigarette
