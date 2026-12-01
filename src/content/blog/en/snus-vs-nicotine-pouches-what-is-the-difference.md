@@ -2,7 +2,7 @@
 title: "Snus vs Nicotine Pouches: What's the Difference?"
 description: "Snus is ground tobacco, nicotine pouches contain none. How they differ in ingredients, strength and speed, and why neither one gets you off nicotine."
 publishDate: 2026-07-10
-updatedDate: 2026-10-21
+updatedDate: 2026-12-01
 lang: en
 draft: false
 heroImage: /images/blog/snus-vs-nicotine-pouches-what-is-the-difference.svg
@@ -35,7 +35,7 @@ Strength is genuinely all over the map for both products, so "stronger" depends 
 
 Standard snus typically sits between 6 and 10 mg of nicotine per gram, though extra-strong versions can hit 43 mg/g or more. Nicotine pouches have an even wider range, anywhere from 4mg up to 50mg per pouch. That means you could grab a mild 4mg pouch that's noticeably weaker than average snus, or a 50mg pouch that blows past anything snus offers.
 
-If you're trying to taper down your nicotine intake, this range actually works in your favor. You can step down gradually, 20mg, then 10mg, then 6mg, in a way that's harder to do with cigarettes, where the nicotine content per stick is far less controllable.
+If you're trying to taper down your nicotine intake, this range actually works in your favor. You can step down gradually, 20mg, then 10mg, then 6mg, in a way that's harder to do with cigarettes, where the nicotine content per stick is far less controllable. For what a cigarette actually delivers, see [how much nicotine is in a cigarette versus a pouch](/blog/how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette).
 
 ## Do snus and nicotine pouches taste different?
 

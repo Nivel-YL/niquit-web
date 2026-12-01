@@ -2,7 +2,7 @@
 title: "How to Quit All Nicotine at Once: A Multi-Product Addiction Guide"
 description: "You vape by day, smoke when drinking, and use a pouch before bed. None of it feels like real addiction, because no single product does all the damage."
 publishDate: 2026-08-07
-updatedDate: 2026-10-15
+updatedDate: 2026-12-01
 lang: en
 draft: false
 heroImage: /images/blog/how-to-quit-all-nicotine-at-once-multi-product-addiction-guide.svg
@@ -43,4 +43,4 @@ This is the part people underestimate. When you only used cigarettes, a bad crav
 
 The one thing working in your favor: individual cravings are short. Research referenced by the National Library of Medicine puts most craving episodes at 3 to 5 minutes. That's not nothing, but it's finite, and knowing the clock is running on each wave makes it easier to ride out than to fight.
 
-If pouches were your main product, our guide on quitting ZYN, On!, and Velo goes deeper into that specific withdrawal pattern. If vaping was in the mix, "How to quit vaping: a realistic step-by-step guide" covers device-specific triggers that cigarettes and pouches don't share. Quitting all of it at once means dealing with all of those triggers in the same week, which is exactly why having a plan for each one, rather than one generic plan, tends to hold up better than trying to wing it.
+If pouches were your main product, our guide on quitting ZYN, On!, and Velo goes deeper into that specific withdrawal pattern. If vaping was in the mix, [How to quit vaping: a realistic step-by-step guide](/blog/how-to-quit-vaping-a-realistic-step-by-step-guide) covers device-specific triggers that cigarettes and pouches don't share. Quitting all of it at once means dealing with all of those triggers in the same week, which is exactly why having a plan for each one, rather than one generic plan, tends to hold up better than trying to wing it.

@@ -2,7 +2,7 @@
 title: "5 myths about quitting nicotine that keep people stuck"
 description: "Bad information about quitting nicotine sends people back to smoking. Here are 5 myths, debunked with real research, plus what actually works."
 publishDate: 2026-09-15
-updatedDate: 2026-10-10
+updatedDate: 2026-12-01
 lang: en
 draft: false
 heroImage: /images/blog/5-myths-about-quitting-nicotine-that-keep-people-stuck.svg
@@ -17,7 +17,7 @@ You've probably heard at least one of these before. Maybe from a friend, maybe f
 
 This one keeps a lot of people from even trying. The truth is more encouraging: according to research published via NIH/PubMed in 2014, withdrawal symptoms are strongest in the first few days and then fade over 2 to 4 weeks. That's not "forever." That's roughly the length of a bad flu, stretched out.
 
-There's a catch worth knowing about, though. Most withdrawal symptoms, like irritability, anxiety and trouble concentrating, peak in the first week and fade within two to four weeks, according to a review in Nicotine & Tobacco Research. Appetite runs on a slower clock: a BMJ meta-analysis found that most of the weight people gain after quitting comes in the first three months, and it keeps creeping up until around month six. So the mental fog and irritability clear up fast. The appetite changes take longer. Knowing this in advance means you won't panic in month two when you're still hungrier than usual and think something's gone wrong. Nothing has. It's on schedule.
+There's a catch worth knowing about, though. Most withdrawal symptoms, like irritability, anxiety and trouble concentrating, peak in the first week and fade within two to four weeks, according to a review in Nicotine & Tobacco Research. Appetite runs on a slower clock: a BMJ meta-analysis found that most of the weight people gain after quitting comes in the first three months, and it keeps creeping up until around month six. So the mental fog and irritability clear up fast. The appetite changes take longer. Knowing this in advance means you won't panic in month two when you're still hungrier than usual and think something's gone wrong. Nothing has. It's on schedule. If you want the whole picture, here is [what happens when you quit smoking, week by week](/blog/what-happens-to-your-body-when-you-quit-nicotine-week-by-week).
 
 If you want a detailed breakdown of what happens on which day, this timeline is worth reading: [Nicotine withdrawal symptoms day by day timeline](/blog/nicotine-withdrawal-symptoms-day-by-day-timeline).
 

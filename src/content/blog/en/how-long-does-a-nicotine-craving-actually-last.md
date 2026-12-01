@@ -2,7 +2,7 @@
 title: "How Long Does a Nicotine Craving Actually Last?"
 description: "You're three days into quitting and it hits: a wave of wanting so strong you'd trade your car for a cigarette. Here's what actually happens in your head."
 publishDate: 2026-09-08
-updatedDate: 2026-10-10
+updatedDate: 2026-12-01
 lang: en
 draft: false
 heroImage: /images/blog/how-long-does-a-nicotine-craving-actually-last.svg
@@ -21,7 +21,7 @@ The reason it feels endless is different from the reason it exists. Nicotine bin
 
 Cravings don't wait long to show up. Cravings for nicotine can start 30 minutes after your last cigarette, according to Ireland's Health Service Executive. The National Cancer Institute puts it within an hour or two.
 
-The peak is the part most people underestimate. Cleveland Clinic (2026) places the worst of it on day two or three of being nicotine-free, with symptoms fading gradually over the following three to four weeks. Nicotine withdrawal symptoms are typically at their worst during the first week of quitting, especially the first 3 to 5 days, according to Drugs.com. That's an important distinction. The sharp, physical craving and the quieter emotional habit of reaching for nicotine are not the same thing, and they don't disappear on the same timeline. For a full breakdown of what happens each day, see [nicotine withdrawal symptoms day by day](/blog/nicotine-withdrawal-symptoms-day-by-day-timeline).
+The peak is the part most people underestimate. Cleveland Clinic (2026) places the worst of it on day two or three of being nicotine-free, with symptoms fading gradually over the following three to four weeks. Nicotine withdrawal symptoms are typically at their worst during the first week of quitting, especially the first 3 to 5 days, according to Drugs.com. That's an important distinction. The sharp, physical craving and the quieter emotional habit of reaching for nicotine are not the same thing, and they don't disappear on the same timeline. For a full breakdown of what happens each day, see [nicotine withdrawal symptoms day by day](/blog/nicotine-withdrawal-symptoms-day-by-day-timeline). For the longer view, from your heart rate after 20 minutes to your lungs after several months, see [what happens when you quit smoking, week by week](/blog/what-happens-to-your-body-when-you-quit-nicotine-week-by-week).
 
 ## Why do cravings keep coming back even after the first week?
 
