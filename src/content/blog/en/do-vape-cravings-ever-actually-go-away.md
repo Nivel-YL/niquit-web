@@ -1,9 +1,9 @@
 ---
 title: "Do vape cravings ever actually go away?"
 description: "Yes, but not the way you think. Here's what actually happens to vape cravings over weeks, months, and years, according to the research."
-publishDate: 2026-09-28
+publishDate: 2026-12-02
 lang: en
-draft: true
+draft: false
 heroImage: /images/blog/do-vape-cravings-ever-actually-go-away.svg
 cluster: G
 ---

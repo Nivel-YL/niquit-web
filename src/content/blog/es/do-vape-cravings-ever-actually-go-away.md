@@ -1,9 +1,9 @@
 ---
 title: "¿Las ganas de vapear desaparecen alguna vez de verdad?"
 description: "El mono físico de la nicotina dura poco, pero las ganas de vapear pueden volver meses después. Por qué pasa y si llegan a desaparecer del todo."
-publishDate: 2026-09-28
+publishDate: 2026-12-02
 lang: es
-draft: true
+draft: false
 heroImage: /images/blog/do-vape-cravings-ever-actually-go-away.svg
 cluster: G
 ---

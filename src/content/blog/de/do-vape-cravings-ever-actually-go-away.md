@@ -1,9 +1,9 @@
 ---
 title: "Verschwinden Vape-Cravings irgendwann wirklich?"
 description: "Körperliches Verlangen nach der Vape lässt nach Wochen nach, aber psychische Cravings können jahrelang zurückkehren. Was die Forschung wirklich zeigt."
-publishDate: 2026-09-28
+publishDate: 2026-12-02
 lang: de
-draft: true
+draft: false
 heroImage: /images/blog/do-vape-cravings-ever-actually-go-away.svg
 cluster: G
 ---

@@ -1,9 +1,9 @@
 ---
 title: "L'envie de vapoter finit-elle vraiment par disparaître ?"
 description: "Trois mois sans vapoter et l'envie surgit encore devant ton bar habituel ? Voici ce que la science dit sur la disparition réelle des cravings."
-publishDate: 2026-09-28
+publishDate: 2026-12-02
 lang: fr
-draft: true
+draft: false
 heroImage: /images/blog/do-vape-cravings-ever-actually-go-away.svg
 cluster: G
 ---

@@ -435,8 +435,13 @@ topics:
 - id: G-04
   title_en: Do vape cravings ever actually go away?
   cluster: G
-  status: approved
-  published: {}
+  status: published
+  published:
+    en: '2026-12-02'
+    ru: '2026-12-02'
+    de: '2026-12-02'
+    es: '2026-12-02'
+    fr: '2026-12-02'
 - id: G-05
   title_en: How to Choose a Quit-Nicotine App, An Honest Comparison
   cluster: G
@@ -515,7 +520,8 @@ topics:
   status: skipped
   published: {}
 - id: F-07
-  title_en: How long nicotine stays in your body (blood, urine, drug tests), and how long one pouch keeps working
+  title_en: How long nicotine stays in your body (blood, urine, drug tests), and how
+    long one pouch keeps working
   cluster: F
   status: pending
   published: {}
@@ -535,7 +541,8 @@ topics:
   status: pending
   published: {}
 - id: D-05
-  title_en: Is hookah bad for you? Nicotine in hookah versus cigarettes, and how to quit
+  title_en: Is hookah bad for you? Nicotine in hookah versus cigarettes, and how to
+    quit
   cluster: D
   status: pending
   published: {}

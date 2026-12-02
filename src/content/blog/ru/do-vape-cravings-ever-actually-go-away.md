@@ -1,9 +1,9 @@
 ---
 title: "Проходит ли тяга к вейпу когда-нибудь на самом деле?"
 description: "Тяга к вейпу слабеет уже через месяц, но полностью исчезает не сразу. Разбираемся, что происходит в мозге и когда ждать облегчения."
-publishDate: 2026-09-28
+publishDate: 2026-12-02
 lang: ru
-draft: true
+draft: false
 heroImage: /images/blog/do-vape-cravings-ever-actually-go-away.svg
 cluster: G
 ---
