@@ -1,9 +1,9 @@
 ---
 title: "Les cigarettes light sont-elles vraiment moins dangereuses ? Ce que dit la recherche"
 description: "Cigarettes light, mild, douces : marketing ou réalité ? La recherche scientifique répond, et le résultat surprend encore beaucoup de fumeurs."
-publishDate: 2026-09-28
+publishDate: 2026-12-04
 lang: fr
-draft: true
+draft: false
 heroImage: /images/blog/are-light-cigarettes-actually-safer-what-the-research-says.svg
 cluster: H
 ---

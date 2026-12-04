@@ -1,9 +1,9 @@
 ---
 title: "Лёгкие сигареты правда безопаснее? Что говорят исследования"
 description: "Лёгкие сигареты десятилетиями продавались как более безопасный выбор. Разбираем исследования, которые показывают, почему это неправда."
-publishDate: 2026-09-28
+publishDate: 2026-12-04
 lang: ru
-draft: true
+draft: false
 heroImage: /images/blog/are-light-cigarettes-actually-safer-what-the-research-says.svg
 cluster: H
 ---

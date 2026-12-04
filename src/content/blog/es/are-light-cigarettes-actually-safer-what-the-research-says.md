@@ -1,9 +1,9 @@
 ---
 title: "¿Los cigarrillos light son realmente más seguros? Esto dice la investigación"
 description: "Los cigarrillos light prometían menos daño y menos culpa. La investigación científica dice otra cosa: mismo riesgo, mismo cáncer, misma adicción."
-publishDate: 2026-09-28
+publishDate: 2026-12-04
 lang: es
-draft: true
+draft: false
 heroImage: /images/blog/are-light-cigarettes-actually-safer-what-the-research-says.svg
 cluster: H
 ---

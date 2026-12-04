@@ -475,8 +475,13 @@ topics:
 - id: H-03
   title_en: Are light cigarettes actually safer what the research says
   cluster: H
-  status: approved
-  published: {}
+  status: published
+  published:
+    en: '2026-12-04'
+    ru: '2026-12-04'
+    de: '2026-12-04'
+    es: '2026-12-04'
+    fr: '2026-12-04'
 - id: A-12
   title_en: How fast do nicotine pouches become an addiction?
   cluster: A

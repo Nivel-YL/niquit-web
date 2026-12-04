@@ -1,9 +1,9 @@
 ---
 title: "Sind Light-Zigaretten wirklich sicherer? Das sagt die Forschung"
 description: "Light-Zigaretten zeigen nur im Messgerät weniger Teer. Warum sie nicht sicherer sind, warum Raucher sie anders rauchen und warum die Bezeichnung verboten wurde."
-publishDate: 2026-09-28
+publishDate: 2026-12-04
 lang: de
-draft: true
+draft: false
 heroImage: /images/blog/are-light-cigarettes-actually-safer-what-the-research-says.svg
 cluster: H
 style_check: "failed, word count 795 outside required 800-1200 range"

@@ -1,9 +1,9 @@
 ---
 title: "Are light cigarettes actually safer? What the research says"
 description: "Light cigarettes only measure lower in tar on a machine, not in your lungs. What research found about their cancer risk and why the label was dropped."
-publishDate: 2026-09-28
+publishDate: 2026-12-04
 lang: en
-draft: true
+draft: false
 heroImage: /images/blog/are-light-cigarettes-actually-safer-what-the-research-says.svg
 cluster: H
 ---
