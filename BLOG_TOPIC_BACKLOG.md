@@ -542,6 +542,7 @@ topics:
   published: {}
   completed_langs:
   - de
+  - es
   - fr
   - ru
 - id: G-06
