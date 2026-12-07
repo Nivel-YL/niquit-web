@@ -543,6 +543,7 @@ topics:
   completed_langs:
   - de
   - fr
+  - ru
 - id: G-06
   title_en: Patch, gum or lozenge, which nicotine replacement actually works
   cluster: G
