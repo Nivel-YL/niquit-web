@@ -531,6 +531,7 @@ topics:
   status: in_progress
   published: {}
   completed_langs:
+  - en
   - fr
 - id: H-04
   title_en: Smoke-free alternatives to cigarettes ranked by real risk
