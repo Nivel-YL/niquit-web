@@ -533,6 +533,7 @@ topics:
   completed_langs:
   - de
   - en
+  - es
   - fr
 - id: H-04
   title_en: Smoke-free alternatives to cigarettes ranked by real risk
