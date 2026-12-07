@@ -537,6 +537,7 @@ topics:
   published: {}
   completed_langs:
   - en
+  - es
 - id: H-05
   title_en: Is nicotine itself bad for you? What the research says
   cluster: H
