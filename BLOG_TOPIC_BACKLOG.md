@@ -538,8 +538,10 @@ topics:
 - id: H-05
   title_en: Is nicotine itself bad for you? What the research says
   cluster: H
-  status: pending
+  status: in_progress
   published: {}
+  completed_langs:
+  - fr
 - id: G-06
   title_en: Patch, gum or lozenge, which nicotine replacement actually works
   cluster: G
