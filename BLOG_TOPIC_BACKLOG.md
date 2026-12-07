@@ -541,6 +541,7 @@ topics:
   status: in_progress
   published: {}
   completed_langs:
+  - de
   - fr
 - id: G-06
   title_en: Patch, gum or lozenge, which nicotine replacement actually works
