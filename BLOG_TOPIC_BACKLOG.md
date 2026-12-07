@@ -539,6 +539,7 @@ topics:
   - de
   - en
   - es
+  - fr
   - ru
 - id: H-05
   title_en: Is nicotine itself bad for you? What the research says
