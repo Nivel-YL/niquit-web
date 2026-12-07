@@ -528,8 +528,10 @@ topics:
   title_en: How long nicotine stays in your body (blood, urine, drug tests), and how
     long one pouch keeps working
   cluster: F
-  status: pending
+  status: in_progress
   published: {}
+  completed_langs:
+  - fr
 - id: H-04
   title_en: Smoke-free alternatives to cigarettes ranked by real risk
   cluster: H
