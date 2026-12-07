@@ -533,14 +533,8 @@ topics:
 - id: H-04
   title_en: Smoke-free alternatives to cigarettes ranked by real risk
   cluster: H
-  status: in_progress
+  status: drafted
   published: {}
-  completed_langs:
-  - de
-  - en
-  - es
-  - fr
-  - ru
 - id: H-05
   title_en: Is nicotine itself bad for you? What the research says
   cluster: H

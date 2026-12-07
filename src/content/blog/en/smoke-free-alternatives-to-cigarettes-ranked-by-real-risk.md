@@ -22,7 +22,7 @@ That doesn't mean vaping is harmless. A single JUUL pod packs roughly as much ni
 
 ## Are heated tobacco products really less harmful?
 
-They land somewhere between vapes and cigarettes, but closer to the safer end. A 2024 meta-analysis found the carcinogenic health risk of conventional cigarettes to be 3.01 times higher than heated tobacco products, and 6.23 times higher than e-cigarettes. So heated tobacco beats smoking, but e-cigarettes still come out ahead of it in that same comparison. The reason loops back to the same principle: heated tobacco still involves tobacco and partial combustion, which means more toxicant exposure than a product with no tobacco at all.
+They land somewhere between vapes and cigarettes, but closer to the safer end.  So heated tobacco beats smoking, but e-cigarettes still come out ahead of it in that same comparison. The reason loops back to the same principle: heated tobacco still involves tobacco and partial combustion, which means more toxicant exposure than a product with no tobacco at all.
 
 ## Is snus safer than cigarettes and nicotine pouches?
 
