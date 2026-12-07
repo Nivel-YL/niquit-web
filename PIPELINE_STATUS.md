@@ -1,21 +1,20 @@
 # NiQuit Blog Pipeline: производственная линия
-Обновлено автоматически: 2026-12-04 16:34 UTC
+Обновлено автоматически: 2026-12-07 22:51 UTC
 
 Склад сырья → Цех (research + написание, 5 языков) → ОТК (источники →
 между языками → автоисправление) → Склад готовой продукции (approved) →
 Отгрузка (публикация)
 
-## Склад сырья: темы в резерве (pending), 7
-- F-07: How long nicotine stays in your body (blood, urine, drug tests), and how long one pouch keeps working
-- H-04: Smoke-free alternatives to cigarettes ranked by real risk
-- H-05: Is nicotine itself bad for you? What the research says
+## Склад сырья: темы в резерве (pending), 4
 - G-06: Patch, gum or lozenge, which nicotine replacement actually works
 - D-05: Is hookah bad for you? Nicotine in hookah versus cigarettes, and how to quit
 - B-07: How much nicotine is in a vape compared to a cigarette
 - B-06: Vaping withdrawal symptoms and timeline, what to expect
 
-## Цех и ОТК: в работе, 0
-(пусто)
+## Цех и ОТК: в работе, 3
+- F-07: How long nicotine stays in your body (blood, urine, drug tests), and how long one pouch keeps working — прошла ОТК (аудит источников, шаги 4-6), см. отчёт — [EN](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/en/how-long-nicotine-stays-in-your-body-blood-urine-drug-tests-and-how-long-one-pouch-keeps-working.md) [RU](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/ru/how-long-nicotine-stays-in-your-body-blood-urine-drug-tests-and-how-long-one-pouch-keeps-working.md) [ES](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/es/how-long-nicotine-stays-in-your-body-blood-urine-drug-tests-and-how-long-one-pouch-keeps-working.md) [DE](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/de/how-long-nicotine-stays-in-your-body-blood-urine-drug-tests-and-how-long-one-pouch-keeps-working.md) [FR](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/fr/how-long-nicotine-stays-in-your-body-blood-urine-drug-tests-and-how-long-one-pouch-keeps-working.md) [отчёт](https://github.com/Nivel-YL/niquit-web/blob/master/docs/fact-audits/how-long-nicotine-stays-in-your-body-blood-urine-drug-tests-and-how-long-one-pouch-keeps-working/_source_verification_report.md)
+- H-04: Smoke-free alternatives to cigarettes ranked by real risk — прошла ОТК (аудит источников, шаги 4-6), см. отчёт — [EN](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/en/smoke-free-alternatives-to-cigarettes-ranked-by-real-risk.md) [RU](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/ru/smoke-free-alternatives-to-cigarettes-ranked-by-real-risk.md) [ES](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/es/smoke-free-alternatives-to-cigarettes-ranked-by-real-risk.md) [DE](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/de/smoke-free-alternatives-to-cigarettes-ranked-by-real-risk.md) [FR](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/fr/smoke-free-alternatives-to-cigarettes-ranked-by-real-risk.md) [отчёт](https://github.com/Nivel-YL/niquit-web/blob/master/docs/fact-audits/smoke-free-alternatives-to-cigarettes-ranked-by-real-risk/_source_verification_report.md)
+- H-05: Is nicotine itself bad for you? What the research says — прошла ОТК (аудит источников, шаги 4-6), см. отчёт — [EN](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/en/is-nicotine-itself-bad-for-you-what-the-research-says.md) [RU](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/ru/is-nicotine-itself-bad-for-you-what-the-research-says.md) [ES](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/es/is-nicotine-itself-bad-for-you-what-the-research-says.md) [DE](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/de/is-nicotine-itself-bad-for-you-what-the-research-says.md) [FR](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/fr/is-nicotine-itself-bad-for-you-what-the-research-says.md) [отчёт](https://github.com/Nivel-YL/niquit-web/blob/master/docs/fact-audits/is-nicotine-itself-bad-for-you-what-the-research-says/_source_verification_report.md)
 
 ## Склад готовой продукции: одобрено, в очереди (approved), 7
 - A-12: How fast do nicotine pouches become an addiction? — [EN](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/en/how-fast-do-nicotine-pouches-become-an-addiction.md) [RU](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/ru/how-fast-do-nicotine-pouches-become-an-addiction.md) [ES](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/es/how-fast-do-nicotine-pouches-become-an-addiction.md) [DE](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/de/how-fast-do-nicotine-pouches-become-an-addiction.md) [FR](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/fr/how-fast-do-nicotine-pouches-become-an-addiction.md) [отчёт](https://github.com/Nivel-YL/niquit-web/blob/master/docs/fact-audits/how-fast-do-nicotine-pouches-become-an-addiction/_source_verification_report.md)
@@ -29,7 +28,7 @@
 ## Отгружено всего: 48, последняя отгрузка 2026-12-04 (H-03)
 
 ## Следующая смена по расписанию
-- Генерация (blog-editor): понедельник, 2026-12-07 09:00 UTC
+- Генерация (blog-editor): понедельник, 2026-12-14 09:00 UTC
 - Отгрузка (publisher): вторник, 2026-12-08 08:00 UTC
 
 ## Приёмка новой линии (пилотный счётчик): 3 из 3 чистых прогонов
@@ -82,3 +81,6 @@
 - 2026-11-23 (nicotine-gum-versus-pouches-which-one-actually-helps-you-quit): засчитан
 - 2026-11-23 (nicotine-pouches-versus-vaping-which-is-harder-to-quit): засчитан
 - 2026-11-30 (caffeine-pouches-as-a-swap-when-quitting-zyn-what-they-do-and-do-not-do): засчитан
+- 2026-12-07 (how-long-nicotine-stays-in-your-body-blood-urine-drug-tests-and-how-long-one-pouch-keeps-working): засчитан
+- 2026-12-07 (smoke-free-alternatives-to-cigarettes-ranked-by-real-risk): засчитан
+- 2026-12-07 (is-nicotine-itself-bad-for-you-what-the-research-says): засчитан
