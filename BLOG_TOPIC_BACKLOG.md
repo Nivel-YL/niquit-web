@@ -535,6 +535,7 @@ topics:
   - en
   - es
   - fr
+  - ru
 - id: H-04
   title_en: Smoke-free alternatives to cigarettes ranked by real risk
   cluster: H
