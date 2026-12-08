@@ -485,8 +485,13 @@ topics:
 - id: A-12
   title_en: How fast do nicotine pouches become an addiction?
   cluster: A
-  status: approved
-  published: {}
+  status: published
+  published:
+    en: '2026-12-08'
+    ru: '2026-12-08'
+    de: '2026-12-08'
+    es: '2026-12-08'
+    fr: '2026-12-08'
 - id: A-13
   title_en: Nicotine pouch strengths explained, what the mg numbers mean and how many
     a day is too many

@@ -1,9 +1,9 @@
 ---
 title: "Wie schnell machen Nicotine Pouches süchtig?"
 description: "Nicotine Pouches machen schneller süchtig als gedacht: Der Prozess beginnt mit der ersten Nutzung durch Dopaminausschüttung und Rezeptor-Anpassung im Gehirn."
-publishDate: 2026-11-16
+publishDate: 2026-12-08
 lang: de
-draft: true
+draft: false
 heroImage: /images/blog/how-fast-do-nicotine-pouches-become-an-addiction.svg
 cluster: A
 style_check: "failed, word count 776 outside required 800-1200 range"

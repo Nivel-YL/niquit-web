@@ -1,9 +1,9 @@
 ---
 title: "En combien de temps les sachets de nicotine créent-ils une dépendance ?"
 description: "Pas besoin de des mois. Le cerveau commence à s'adapter à la nicotine dès les premières prises. Voici ce qui se passe réellement, et pourquoi ça va si vite."
-publishDate: 2026-11-16
+publishDate: 2026-12-08
 lang: fr
-draft: true
+draft: false
 heroImage: /images/blog/how-fast-do-nicotine-pouches-become-an-addiction.svg
 cluster: A
 ---

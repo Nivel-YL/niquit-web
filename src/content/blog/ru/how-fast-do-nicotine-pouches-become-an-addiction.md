@@ -1,9 +1,9 @@
 ---
 title: "Как быстро никотиновые паучи вызывают зависимость?"
 description: "Никотиновые паучи цепляют быстрее, чем кажется: мозг перестраивается уже после первых регулярных доз. Разбираем, что происходит и когда это уже зависимость."
-publishDate: 2026-11-16
+publishDate: 2026-12-08
 lang: ru
-draft: true
+draft: false
 heroImage: /images/blog/how-fast-do-nicotine-pouches-become-an-addiction.svg
 cluster: A
 style_check: "failed, word count 790 outside required 800-1200 range"

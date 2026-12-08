@@ -1,9 +1,9 @@
 ---
 title: "How fast do nicotine pouches become an addiction?"
 description: "Nicotine pouches can start building dependence early, and the brain changes begin with your first uses. Here's what's happening and why it feels so fast."
-publishDate: 2026-11-16
+publishDate: 2026-12-08
 lang: en
-draft: true
+draft: false
 heroImage: /images/blog/how-fast-do-nicotine-pouches-become-an-addiction.svg
 cluster: A
 ---

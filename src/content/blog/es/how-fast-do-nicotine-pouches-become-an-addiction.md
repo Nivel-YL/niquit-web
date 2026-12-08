@@ -1,9 +1,9 @@
 ---
 title: "¿Qué tan rápido crean adicción las bolsitas de nicotina?"
 description: "¿Cuántos días bastan para engancharte a las bolsitas de nicotina? Te explicamos qué pasa en tu cerebro desde la primera que pruebas."
-publishDate: 2026-11-16
+publishDate: 2026-12-08
 lang: es
-draft: true
+draft: false
 heroImage: /images/blog/how-fast-do-nicotine-pouches-become-an-addiction.svg
 cluster: A
 ---
