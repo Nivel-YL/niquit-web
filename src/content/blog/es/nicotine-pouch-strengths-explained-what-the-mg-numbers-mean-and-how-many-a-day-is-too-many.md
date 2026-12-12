@@ -1,9 +1,9 @@
 ---
 title: "Fuerza de las bolsitas de nicotina: qué significan los mg y cuántas al día son demasiadas"
 description: "Una bolsita de 6 mg no te da 6 mg de nicotina. Qué significa la cifra del bote, qué midió un ensayo y por qué no existe un límite diario oficial."
-publishDate: 2026-11-16
+publishDate: 2026-12-12
 lang: es
-draft: true
+draft: false
 heroImage: /images/blog/nicotine-pouch-strengths-explained-what-the-mg-numbers-mean-and-how-many-a-day-is-too-many.svg
 cluster: A
 ---

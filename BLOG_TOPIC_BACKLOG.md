@@ -496,8 +496,13 @@ topics:
   title_en: Nicotine pouch strengths explained, what the mg numbers mean and how many
     a day is too many
   cluster: A
-  status: approved
-  published: {}
+  status: published
+  published:
+    en: '2026-12-12'
+    ru: '2026-12-12'
+    de: '2026-12-12'
+    es: '2026-12-12'
+    fr: '2026-12-12'
 - id: A-14
   title_en: Quitting snus, the withdrawal timeline and how it differs from pouches
   cluster: A

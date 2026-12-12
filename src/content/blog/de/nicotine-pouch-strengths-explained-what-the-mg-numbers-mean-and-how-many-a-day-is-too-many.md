@@ -1,9 +1,9 @@
 ---
 title: "Nikotinbeutel-Stärken erklärt: Was die mg-Zahlen bedeuten und wie viele am Tag zu viel sind"
 description: "Ein 6-mg-Beutel gibt nicht 6 mg Nikotin ab. Was die Zahl auf der Dose bedeutet, was eine Studie gemessen hat und warum es kein offizielles Tageslimit gibt."
-publishDate: 2026-11-16
+publishDate: 2026-12-12
 lang: de
-draft: true
+draft: false
 heroImage: /images/blog/nicotine-pouch-strengths-explained-what-the-mg-numbers-mean-and-how-many-a-day-is-too-many.svg
 cluster: A
 ---

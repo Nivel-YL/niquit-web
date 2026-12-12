@@ -1,9 +1,9 @@
 ---
 title: "Крепость никотиновых паучей: что означают цифры мг и сколько в день это уже слишком много"
 description: "Пауч на 6 мг не даёт 6 мг никотина. Что значит цифра на банке, что показало исследование и почему официального дневного лимита нет."
-publishDate: 2026-11-16
+publishDate: 2026-12-12
 lang: ru
-draft: true
+draft: false
 heroImage: /images/blog/nicotine-pouch-strengths-explained-what-the-mg-numbers-mean-and-how-many-a-day-is-too-many.svg
 cluster: A
 ---

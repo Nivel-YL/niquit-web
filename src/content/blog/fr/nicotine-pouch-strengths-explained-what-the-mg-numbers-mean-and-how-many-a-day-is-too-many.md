@@ -1,9 +1,9 @@
 ---
 title: "Force des sachets de nicotine : que signifient les mg et combien par jour est trop ?"
 description: "Un sachet de 6 mg ne te donne pas 6 mg de nicotine. Ce que dit le chiffre sur la boîte, ce qu'un essai a mesuré, et pourquoi aucune limite officielle n'existe."
-publishDate: 2026-11-16
+publishDate: 2026-12-12
 lang: fr
-draft: true
+draft: false
 heroImage: /images/blog/nicotine-pouch-strengths-explained-what-the-mg-numbers-mean-and-how-many-a-day-is-too-many.svg
 cluster: A
 ---

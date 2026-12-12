@@ -1,9 +1,9 @@
 ---
 title: "Nicotine Pouch Strengths Explained: What the mg Numbers Actually Mean"
 description: "A 6 mg pouch does not hand you 6 mg of nicotine. What the number on the can means, what a trial measured, and why there is no official daily limit."
-publishDate: 2026-11-16
+publishDate: 2026-12-12
 lang: en
-draft: true
+draft: false
 heroImage: /images/blog/nicotine-pouch-strengths-explained-what-the-mg-numbers-mean-and-how-many-a-day-is-too-many.svg
 cluster: A
 ---
