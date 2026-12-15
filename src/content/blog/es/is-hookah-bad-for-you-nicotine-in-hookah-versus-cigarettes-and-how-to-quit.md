@@ -20,7 +20,7 @@ Tampoco se salva si usas shisha "sin nicotina". De acuerdo con Apollo247 (2025),
 
 ## ¿Cuánta nicotina tiene una sesión de narguile comparada con un cigarrillo?
 
-Aquí están los números que cambian la percepción del todo. Un metaanálisis de 17 estudios publicado por Neergaard et al. en Nicotine & Tobacco Research (2007) estimó que se inhalan 4,1 mg de nicotina en una sesión de narguile, frente a 1,8 mg en un cigarrillo. Es más del doble.
+Aquí están los números que cambian la percepción del todo. Un metaanálisis de 17 estudios publicado por Primack et al. en Public Health Reports (2016) estimó que se inhalan 4,1 mg de nicotina en una sesión de narguile, frente a 1,8 mg en un cigarrillo. Es más del doble.
 
 Otras mediciones son todavía más llamativas. Según Drozdogan (2026), una sesión de narguile equivale a unas 11 veces más monóxido de carbono, 25 veces más alquitrán y 2,3 veces más nicotina que un solo cigarrillo. MedicineNet calcula cifras similares, hasta 36 veces más alquitrán, 15 veces más monóxido de carbono y un 70% más de nicotina que un cigarrillo. Y HealthyChildren.org lo resume de forma directa: una sesión de narguile puede equivaler a fumar 100 cigarrillos o más.
 

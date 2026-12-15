@@ -16,7 +16,7 @@ Tu passes une soirée entre amis, une chicha au centre de la table, et quelqu'un
 
 L'eau ne filtre quasiment rien. Selon HealthyChildren.org, le site de l'Académie américaine de pédiatrie, plus de 95% de la nicotine présente dans la fumée reste disponible malgré le passage dans la chambre d'eau. Autrement dit, le fameux filtre liquide est surtout un argument marketing.
 
-Les études qui chiffrent précisément l'écart varient, mais toutes vont dans le même sens. Une méta-analyse portant sur 17 études, publiée par Neergaard et ses collègues dans Nicotine & Tobacco Research en 2007, estime qu'une session de chicha fait inhaler environ 4,1 mg de nicotine, contre 1,8 mg pour une cigarette. D'autres mesures, rapportées par Drozdogan en 2026, parlent d'environ 11 fois plus de monoxyde de carbone, 25 fois plus de goudron et 2,3 fois plus de nicotine sur une session comparée à une cigarette. MedicineNet avance de son côté des chiffres encore plus élevés : jusqu'à 36 fois plus de goudron, 15 fois plus de monoxyde de carbone et 70% de nicotine en plus par rapport à une seule cigarette.
+Les études qui chiffrent précisément l'écart varient, mais toutes vont dans le même sens.  D'autres mesures, rapportées par Drozdogan en 2026, parlent d'environ 11 fois plus de monoxyde de carbone, 25 fois plus de goudron et 2,3 fois plus de nicotine sur une session comparée à une cigarette. MedicineNet avance de son côté des chiffres encore plus élevés : jusqu'à 36 fois plus de goudron, 15 fois plus de monoxyde de carbone et 70% de nicotine en plus par rapport à une seule cigarette.
 
 Les chiffres diffèrent selon la méthode de mesure, mais aucune de ces études ne va dans le sens de "la chicha, c'est plus léger."
 

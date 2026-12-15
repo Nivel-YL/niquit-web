@@ -559,14 +559,8 @@ topics:
   title_en: Is hookah bad for you? Nicotine in hookah versus cigarettes, and how to
     quit
   cluster: D
-  status: in_progress
+  status: drafted
   published: {}
-  completed_langs:
-  - de
-  - en
-  - es
-  - fr
-  - ru
 - id: B-07
   title_en: How much nicotine is in a vape compared to a cigarette
   cluster: B

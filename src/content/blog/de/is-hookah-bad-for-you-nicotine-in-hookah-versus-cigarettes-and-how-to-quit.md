@@ -24,9 +24,9 @@ Die Cleveland Clinic bestätigt 2025, dass Shisha-Rauch trotz der Wasserfilterun
 
 Viele glauben, das Wasser würde das Nikotin herausfiltern. Stimmt nicht. Laut HealthyChildren.org bleiben über 95 Prozent des Nikotins im Rauch erhalten, die Wasserkammer filtert praktisch nichts davon heraus.
 
-Eine Metaanalyse von Neergaard und Kollegen, veröffentlicht 2007 in Nicotine & Tobacco Research, wertete 17 Studien aus und kam auf durchschnittlich 4,1 Milligramm inhaliertes Nikotin pro Shisha-Sitzung, gegenüber 1,8 Milligramm bei einer Zigarette. Das Nikotin selbst macht übrigens nicht krank im klassischen Sinn: Das MD Anderson Cancer Center stellt 2024 klar, dass Nikotin zwar abhängig macht, aber nicht direkt Krebs, COPD, Herzinfarkte oder Schlaganfälle verursacht. Das Problem ist der Rest, was beim Verbrennen von Tabak und Kohle zusätzlich entsteht.
+Eine Metaanalyse von Primack und Kollegen, veröffentlicht 2016 in Public Health Reports, berechnete durchschnittlich 4,1 Milligramm inhaliertes Nikotin pro Shisha-Sitzung, gegenüber 1,8 Milligramm bei einer Zigarette. Das Nikotin selbst macht übrigens nicht krank im klassischen Sinn: Das MD Anderson Cancer Center stellt 2024 klar, dass Nikotin zwar abhängig macht, aber nicht direkt Krebs, COPD, Herzinfarkte oder Schlaganfälle verursacht. Das Problem ist der Rest, was beim Verbrennen von Tabak und Kohle zusätzlich entsteht.
 
-Wer schon einmal versucht hat, von Nikotinpouches wegzukommen, kennt dieses Muster: Nicht das Produkt macht süchtig, sondern das Molekül dahinter. Mehr dazu findest du in [Nicotine addiction is not about the product its about the molecule](/de/blog/nicotine-addiction-is-not-about-the-product-its-about-the-molecule).
+Wer schon einmal versucht hat, von Nikotinpouches wegzukommen, kennt dieses Muster: Nicht das Produkt macht süchtig, sondern das Molekül dahinter. 
 
 ## Macht nikotinfreie Shisha einen Unterschied?
 
@@ -46,8 +46,8 @@ Eine CDC-Datenauswertung zeigt zudem: Junge Erwachsene, die Shisha rauchen, grei
 
 Belastbare Studien speziell zum Aufhören mit Shisha sind rar. Was aber gut erforscht ist: wie Nikotinentzug generell abläuft, unabhängig vom Produkt. Die körperlichen und psychischen Mechanismen hinter dem Verlangen nach Shisha unterscheiden sich kaum von denen bei Zigaretten oder Vapes.
 
-Fang damit an, deine Trigger zu erkennen: der wöchentliche Shisha-Abend mit Freunden, der Rückzugsort nach einem stressigen Tag, das Ritual selbst. Wenn du nebenbei auch Zigaretten oder Pouches konsumierst, lohnt sich ein Blick auf [How to quit all nicotine at once multi-product addiction guide](/de/blog/how-to-quit-all-nicotine-at-once-multi-product-addiction-guide), weil getrenntes Aufhören bei mehreren Produkten oft nicht funktioniert.
+Fang damit an, deine Trigger zu erkennen: der wöchentliche Shisha-Abend mit Freunden, der Rückzugsort nach einem stressigen Tag, das Ritual selbst. Laut Truth Initiative ist der Versuch, mehrere Nikotinprodukte zu unterschiedlichen Zeiten aufzugeben, oft nicht erfolgreich, weil Dualnutzer zusätzliche Ressourcen und Unterstützung benötigen, um komplett rauchfrei zu werden.
 
-Die ersten Tage sind meist die schwersten, körperlich wie mental. Was genau in dieser Zeit passiert und wie lange es dauert, beschreibt [Nicotine withdrawal symptoms day by day timeline](/de/blog/nicotine-withdrawal-symptoms-day-by-day-timeline). Wer schon mal ein Produkt gegen ein anderes getauscht hat, zum Beispiel Zigaretten gegen Vapes, und sich trotzdem noch abhängig fühlt, findet in [I quit cigarettes but started vaping am I still addicted?](/de/blog/i-quit-cigarettes-but-started-vaping-am-i-still-addicted) eine ehrliche Einordnung, warum das Umsteigen allein selten reicht.
+Die ersten Tage sind meist die schwersten, körperlich wie mental. Laut der Cleveland Clinic beginnen Entzugssymptome vier bis 24 Stunden nach der letzten Nikotindosis, erreichen ihren Höhepunkt am zweiten oder dritten Tag und klingen über drei bis vier Wochen ab. Wer schon mal ein Produkt gegen ein anderes getauscht hat, zum Beispiel Zigaretten gegen Vapes, und sich trotzdem noch abhängig fühlt, 
 
-Die 72 Stunden nach der letzten Sitzung sind entscheidend, danach wird es spürbar leichter. Einen konkreten Fahrplan dafür findest du in [The first 72 hours without nicotine a survival guide](/de/blog/the-first-72-hours-without-nicotine-a-survival-guide).
+Die 72 Stunden nach der letzten Sitzung sind entscheidend, danach wird es spürbar leichter. Laut der Cleveland Clinic sind die 72 Stunden nach der letzten Sitzung entscheidend, danach wird es spürbar leichter.
