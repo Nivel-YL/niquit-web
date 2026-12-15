@@ -34,7 +34,7 @@ A 2018 study on PubMed tested e-liquids labeled at 18 mg/mL and found actual con
 
 It can be, or worse. A single cigarette delivers 1.54 to 2.0 mg of nicotine in its smoke, according to a 2017 PubMed study. The same research found that e-liquids at 6 to 14 mg/mL deliver only 0.21 to 0.42 mg per 10 puffs, far less than a cigarette. But liquids at 37 mg/mL or higher deliver around 2.5 mg per 10 puffs, which lands right in cigarette territory.
 
-A 2016 clinical trial protocol registered with the NIH found something similar: 10 puffs from a 36 mg/mL cartridge, used with a 3.3-volt battery, delivered a nicotine dose that matched or exceeded 10 puffs from a regular cigarette. And in a 2016 PubMed study tracking experienced vapers using their own devices (averaging 9.4 mg/mL liquid) over a 90-minute ad-lib session, peak plasma nicotine reached 12.8 ng/mL, comparable to what a cigarette produces.
+A 2016 study published in Tobacco Control found that 10 puffs from a 36 mg/mL cartridge, used with a 3.3-volt battery, delivered a nicotine dose that matched or exceeded 10 puffs from a regular cigarette. And in a 2016 PubMed study tracking experienced vapers using their own devices (averaging 9.4 mg/mL liquid) over a 90-minute ad-lib session, peak plasma nicotine reached 12.8 ng/mL, comparable to what a cigarette produces.
 
 So the strength number on the bottle matters more than most people think. A 3mg disposable and a 50mg disposable are not the same habit, even if they look identical in your hand. For comparison, heated tobacco products like IQOS sit on the lower end: a 2022 PubMed study found IQOS delivers about half the nicotine of a cigarette over 30 minutes, and less than both cigarettes and JUUL when used freely after overnight abstinence.
 

@@ -32,7 +32,7 @@ Si ya pasaste por las pouches de nicotina y te preguntas cómo se comparan con e
 
 La potencia del líquido lo cambia todo. Un estudio de 2017 (PubMed/NIH) calculó que un cigarrillo libera entre 1.54 y 2.0 mg de nicotina en una fumada completa. Con líquidos de concentración media (6 a 14 mg/ml), diez caladas de vape entregan solo entre 0.21 y 0.42 mg, bastante menos que un cigarrillo. Pero con líquidos de alta concentración, 37 mg/ml o más, diez caladas pueden entregar hasta 2.5 mg, una dosis comparable o superior a la de un cigarrillo entero.
 
-Otro experimento clínico, registrado en ClinicalTrials.gov/NIH en 2016, lo confirmó con un cartucho de 36 mg/ml: diez caladas igualaban o superaban la dosis de nicotina de diez caladas de un cigarrillo convencional. Y en un estudio de 2016 (PubMed/NIH), vapeadores experimentados que usaron su propio dispositivo durante 90 minutos, con un líquido promedio de 9.4 mg/ml, llegaron a picos de 12.8 ng/ml en sangre, una cifra comparable a la de fumar un cigarrillo.
+Un estudio de 2016 (PubMed/NIH) lo confirmó con un cartucho de 36 mg/ml: diez caladas igualaban o superaban la dosis de nicotina de diez caladas de un cigarrillo convencional. Y en un estudio de 2016 (PubMed/NIH), vapeadores experimentados que usaron su propio dispositivo durante 90 minutos, con un líquido promedio de 9.4 mg/ml, llegaron a picos de 12.8 ng/ml en sangre, una cifra comparable a la de fumar un cigarrillo.
 
 Es decir: los pods desechables modernos, muchos con concentraciones altas tipo sales de nicotina, pueden estar metiéndote tanta o más nicotina que el cigarrillo que dejaste. Esto explica en parte por qué [los vapes desechables son tan difíciles de dejar](/es/blog/why-disposable-vapes-are-so-hard-to-quit).
 

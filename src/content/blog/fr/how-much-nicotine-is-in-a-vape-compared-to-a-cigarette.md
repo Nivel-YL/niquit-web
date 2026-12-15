@@ -36,7 +36,7 @@ Une étude parue dans Nature en 2014 a confirmé que les cigarettes électroniqu
 
 Ça ne veut pas dire que la vape est inoffensive côté dépendance. Lors de sessions prolongées, les concentrations finissent par rattraper celles d'une cigarette. Une étude publiée dans le Journal of Psychopharmacology (Springer, 2016) a mesuré des concentrations plasmatiques moyennes de 15 à 20 ng/ml après une cigarette, contre jusqu'à 14 à 16 ng/ml après une heure de vapotage libre. Et sur une session de 90 minutes, des vapeurs utilisant leur propre matériel (avec un e-liquide moyen de 9,4 mg/ml) ont atteint un pic de 12,8 ng/ml, comparable à une cigarette classique, selon une autre étude de PubMed/NIH en 2016.
 
-Il y a aussi un détail technique qui change la donne : dix bouffées d'une cartouche à 36 mg/ml, avec une batterie de 3,3 volts, délivrent une dose égale ou supérieure à dix bouffées de cigarette classique, d'après un protocole clinique publié via Clinical Trials.gov/NIH en 2016. Autrement dit, plus le matériel est puissant, plus la vape se rapproche, voire dépasse, la cigarette en rapidité d'administration.
+Dix bouffées d'une cartouche à 36 mg/ml, avec une batterie de 3,3 volts, délivrent une dose égale ou supérieure à dix bouffées de cigarette classique, selon une étude publiée dans PubMed/NIH en 2015.
 
 ## Et pour les autres produits, type tabac chauffé ?
 
