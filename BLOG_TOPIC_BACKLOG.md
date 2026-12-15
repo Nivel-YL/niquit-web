@@ -556,6 +556,7 @@ topics:
   status: in_progress
   published: {}
   completed_langs:
+  - de
   - en
   - es
 - id: D-05
