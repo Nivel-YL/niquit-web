@@ -553,8 +553,10 @@ topics:
 - id: G-06
   title_en: Patch, gum or lozenge, which nicotine replacement actually works
   cluster: G
-  status: pending
+  status: in_progress
   published: {}
+  completed_langs:
+  - en
 - id: D-05
   title_en: Is hookah bad for you? Nicotine in hookah versus cigarettes, and how to
     quit
