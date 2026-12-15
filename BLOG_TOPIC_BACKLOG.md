@@ -564,6 +564,7 @@ topics:
   completed_langs:
   - en
   - es
+  - fr
 - id: B-07
   title_en: How much nicotine is in a vape compared to a cigarette
   cluster: B
