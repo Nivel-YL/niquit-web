@@ -559,6 +559,7 @@ topics:
   - de
   - en
   - es
+  - fr
   - ru
 - id: D-05
   title_en: Is hookah bad for you? Nicotine in hookah versus cigarettes, and how to
