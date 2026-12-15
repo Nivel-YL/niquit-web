@@ -564,8 +564,10 @@ topics:
 - id: B-07
   title_en: How much nicotine is in a vape compared to a cigarette
   cluster: B
-  status: pending
+  status: in_progress
   published: {}
+  completed_langs:
+  - en
 - id: B-06
   title_en: Vaping withdrawal symptoms and timeline, what to expect
   cluster: B
