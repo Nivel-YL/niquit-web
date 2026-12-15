@@ -570,6 +570,7 @@ topics:
   - de
   - en
   - es
+  - fr
 - id: B-06
   title_en: Vaping withdrawal symptoms and timeline, what to expect
   cluster: B
