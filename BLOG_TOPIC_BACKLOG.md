@@ -506,8 +506,13 @@ topics:
 - id: A-14
   title_en: Quitting snus, the withdrawal timeline and how it differs from pouches
   cluster: A
-  status: approved
-  published: {}
+  status: published
+  published:
+    en: '2026-12-16'
+    ru: '2026-12-16'
+    de: '2026-12-16'
+    es: '2026-12-16'
+    fr: '2026-12-16'
 - id: A-15
   title_en: Velo pouches, strength, effects and side effects
   cluster: A

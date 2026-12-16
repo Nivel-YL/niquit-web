@@ -1,9 +1,9 @@
 ---
 title: "Arrêter le snus : la timeline du sevrage, et pourquoi elle diffère de celle des sachets de nicotine"
 description: "Arrêter le snus provoque un sevrage particulier, plus lent à s'installer que celui des pouches. Voici pourquoi, et comment tenir les premiers jours."
-publishDate: 2026-11-16
+publishDate: 2026-12-16
 lang: fr
-draft: true
+draft: false
 heroImage: /images/blog/quitting-snus-the-withdrawal-timeline-and-how-it-differs-from-pouches.svg
 cluster: A
 ---

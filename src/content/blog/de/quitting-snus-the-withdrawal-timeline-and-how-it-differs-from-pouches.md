@@ -1,9 +1,9 @@
 ---
 title: "Snus aufhören: Der Entzugs-Zeitplan und was ihn von Pouches unterscheidet"
 description: "Snus aufhören fühlt sich anders an als der Ausstieg aus Nikotinbeuteln. Der Entzugs-Zeitplan, die Ursachen und die Unterschiede zu Pouches im Überblick."
-publishDate: 2026-11-16
+publishDate: 2026-12-16
 lang: de
-draft: true
+draft: false
 heroImage: /images/blog/quitting-snus-the-withdrawal-timeline-and-how-it-differs-from-pouches.svg
 cluster: A
 ---

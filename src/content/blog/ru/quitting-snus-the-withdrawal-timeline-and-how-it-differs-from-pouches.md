@@ -1,9 +1,9 @@
 ---
 title: "Отказ от снюса: график отмены и чем он отличается от никотиновых паучей"
 description: "Снюс всасывается через слизистую рта медленнее, чем сигаретный дым, но доза никотина, которая в итоге попадает в кровь, может быть даже выше."
-publishDate: 2026-11-16
+publishDate: 2026-12-16
 lang: ru
-draft: true
+draft: false
 heroImage: /images/blog/quitting-snus-the-withdrawal-timeline-and-how-it-differs-from-pouches.svg
 cluster: A
 ---

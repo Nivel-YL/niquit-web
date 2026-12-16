@@ -1,9 +1,9 @@
 ---
 title: "Dejar el snus: así es el síndrome de abstinencia y en qué se diferencia de las bolsitas de nicotina"
 description: "Dejar el snus no es igual a dejar las bolsitas de nicotina. Te contamos qué esperar en la abstinencia y por qué el snus engancha diferente."
-publishDate: 2026-11-16
+publishDate: 2026-12-16
 lang: es
-draft: true
+draft: false
 heroImage: /images/blog/quitting-snus-the-withdrawal-timeline-and-how-it-differs-from-pouches.svg
 cluster: A
 ---

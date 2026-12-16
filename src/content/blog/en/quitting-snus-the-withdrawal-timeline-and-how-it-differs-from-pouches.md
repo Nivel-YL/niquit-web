@@ -1,9 +1,9 @@
 ---
 title: "Quitting Snus: The Withdrawal Timeline and How It Differs From Pouches"
 description: "Quitting snus follows the same withdrawal curve as other nicotine products, but the dose can be higher. Here's the timeline and how it differs from pouches."
-publishDate: 2026-11-16
+publishDate: 2026-12-16
 lang: en
-draft: true
+draft: false
 heroImage: /images/blog/quitting-snus-the-withdrawal-timeline-and-how-it-differs-from-pouches.svg
 cluster: A
 ---
