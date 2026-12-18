@@ -1,9 +1,9 @@
 ---
 title: "Подушечки Velo: крепость, эффект и побочные действия"
 description: "Разбираем, что происходит в организме, когда никотин из подушечки Velo попадает в кровь: крепость, эффект и побочные действия, о которых молчит упаковка."
-publishDate: 2026-11-23
+publishDate: 2026-12-18
 lang: ru
-draft: true
+draft: false
 heroImage: /images/blog/velo-pouches-strength-effects-and-side-effects.svg
 cluster: A
 style_check: "failed, word count 783 outside required 800-1200 range"

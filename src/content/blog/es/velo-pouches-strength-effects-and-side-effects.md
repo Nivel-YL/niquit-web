@@ -1,9 +1,9 @@
 ---
 title: "Bolsas de nicotina Velo: fuerza, efectos y efectos secundarios reales"
 description: "Velo promete distintos niveles de fuerza en cada lata, pero ¿qué dice la ciencia sobre sus efectos, la dependencia y el daño en las encías?"
-publishDate: 2026-11-23
+publishDate: 2026-12-18
 lang: es
-draft: true
+draft: false
 heroImage: /images/blog/velo-pouches-strength-effects-and-side-effects.svg
 cluster: A
 ---

@@ -1,9 +1,9 @@
 ---
 title: "Sachets de nicotine Velo : force, effets et effets secondaires"
 description: "Les sachets Velo gagnent du terrain chez les anciens fumeurs. Voici ce que la science dit vraiment sur leur force, leurs effets et leurs risques."
-publishDate: 2026-11-23
+publishDate: 2026-12-18
 lang: fr
-draft: true
+draft: false
 heroImage: /images/blog/velo-pouches-strength-effects-and-side-effects.svg
 cluster: A
 ---

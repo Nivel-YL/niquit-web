@@ -1,9 +1,9 @@
 ---
 title: "Velo Pouches: Stärke, Wirkung und Nebenwirkungen im Überblick"
 description: "Velo Pouches wirken harmlos: weiß, klein, geruchlos. Was sie mit Herz, Zahnfleisch und Gehirn machen, zeigt dieser Überblick zu Stärke und Nebenwirkungen."
-publishDate: 2026-11-23
+publishDate: 2026-12-18
 lang: de
-draft: true
+draft: false
 heroImage: /images/blog/velo-pouches-strength-effects-and-side-effects.svg
 cluster: A
 ---

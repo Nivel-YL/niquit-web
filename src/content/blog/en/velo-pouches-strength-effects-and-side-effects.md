@@ -1,9 +1,9 @@
 ---
 title: "Velo Pouches: Strength, Effects, and Side Effects"
 description: "Velo pouches promise a smoke-free nicotine hit, but what's happening in your mouth and brain? What the research says about strength, effects and risks."
-publishDate: 2026-11-23
+publishDate: 2026-12-18
 lang: en
-draft: true
+draft: false
 heroImage: /images/blog/velo-pouches-strength-effects-and-side-effects.svg
 cluster: A
 ---

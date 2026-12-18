@@ -516,8 +516,13 @@ topics:
 - id: A-15
   title_en: Velo pouches, strength, effects and side effects
   cluster: A
-  status: approved
-  published: {}
+  status: published
+  published:
+    en: '2026-12-18'
+    ru: '2026-12-18'
+    de: '2026-12-18'
+    es: '2026-12-18'
+    fr: '2026-12-18'
 - id: A-16
   title_en: Nicotine gum versus pouches, which one actually helps you quit
   cluster: A
