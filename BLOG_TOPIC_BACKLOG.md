@@ -584,6 +584,7 @@ topics:
   completed_langs:
   - de
   - es
+  - fr
 BACKLOG-->
 
 # Blog Topic Backlog
