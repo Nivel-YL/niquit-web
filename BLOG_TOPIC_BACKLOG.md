@@ -579,14 +579,8 @@ topics:
 - id: B-06
   title_en: Vaping withdrawal symptoms and timeline, what to expect
   cluster: B
-  status: in_progress
+  status: drafted
   published: {}
-  completed_langs:
-  - de
-  - en
-  - es
-  - fr
-  - ru
 BACKLOG-->
 
 # Blog Topic Backlog
