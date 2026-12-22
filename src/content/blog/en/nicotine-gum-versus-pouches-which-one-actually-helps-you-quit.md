@@ -1,9 +1,9 @@
 ---
 title: "Nicotine Gum vs Pouches: Which One Actually Helps You Quit?"
 description: "Nicotine gum has 56 clinical trials behind it. Pouches have almost none. Here's what the evidence actually says about which one helps you quit."
-publishDate: 2026-11-23
+publishDate: 2026-12-22
 lang: en
-draft: true
+draft: false
 heroImage: /images/blog/nicotine-gum-versus-pouches-which-one-actually-helps-you-quit.svg
 cluster: A
 ---

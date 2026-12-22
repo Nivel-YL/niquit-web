@@ -1,9 +1,9 @@
 ---
 title: "Gomme à la nicotine ou sachets de nicotine : lequel aide vraiment à arrêter de fumer ?"
 description: "Gomme ou sachet de nicotine pour arrêter de fumer ? Voici ce que disent vraiment les études cliniques, sans marketing."
-publishDate: 2026-11-23
+publishDate: 2026-12-22
 lang: fr
-draft: true
+draft: false
 heroImage: /images/blog/nicotine-gum-versus-pouches-which-one-actually-helps-you-quit.svg
 cluster: A
 style_check: "failed, banned phrase: \"d'un côté\""

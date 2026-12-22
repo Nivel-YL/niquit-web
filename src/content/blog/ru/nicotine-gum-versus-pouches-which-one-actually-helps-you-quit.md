@@ -1,9 +1,9 @@
 ---
 title: "Никотиновая жвачка против паучей: что реально помогает бросить курить"
 description: "Жвачка одобрена как лекарство, а паучи нет. Разбираем, что говорят исследования о жвачке и паучах для тех, кто бросает никотин."
-publishDate: 2026-11-23
+publishDate: 2026-12-22
 lang: ru
-draft: true
+draft: false
 heroImage: /images/blog/nicotine-gum-versus-pouches-which-one-actually-helps-you-quit.svg
 cluster: A
 ---

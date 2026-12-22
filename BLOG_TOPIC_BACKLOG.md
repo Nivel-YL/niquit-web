@@ -526,8 +526,13 @@ topics:
 - id: A-16
   title_en: Nicotine gum versus pouches, which one actually helps you quit
   cluster: A
-  status: approved
-  published: {}
+  status: published
+  published:
+    en: '2026-12-22'
+    ru: '2026-12-22'
+    de: '2026-12-22'
+    es: '2026-12-22'
+    fr: '2026-12-22'
 - id: A-17
   title_en: Nicotine pouches versus vaping, which is harder to quit
   cluster: A

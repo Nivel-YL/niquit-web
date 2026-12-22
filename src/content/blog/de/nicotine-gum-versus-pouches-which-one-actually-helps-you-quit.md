@@ -1,9 +1,9 @@
 ---
 title: "Nikotinkaugummi oder Nikotinpouches: Was hilft wirklich beim Aufhören?"
 description: "Du stehst im Drogeriemarkt vor dem Regal und fragst dich, ob Nikotinkaugummi oder Pouches dir beim Aufhören besser helfen."
-publishDate: 2026-11-23
+publishDate: 2026-12-22
 lang: de
-draft: true
+draft: false
 heroImage: /images/blog/nicotine-gum-versus-pouches-which-one-actually-helps-you-quit.svg
 cluster: A
 ---

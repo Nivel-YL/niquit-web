@@ -1,9 +1,9 @@
 ---
 title: "Chicles de nicotina o bolsas de nicotina: ¿cuál funciona mejor para dejarlo?"
 description: "Comparamos chicles de nicotina y bolsas (pouches) con datos reales: cuál tiene evidencia sólida para dejar de fumar y cuál no."
-publishDate: 2026-11-23
+publishDate: 2026-12-22
 lang: es
-draft: true
+draft: false
 heroImage: /images/blog/nicotine-gum-versus-pouches-which-one-actually-helps-you-quit.svg
 cluster: A
 ---
