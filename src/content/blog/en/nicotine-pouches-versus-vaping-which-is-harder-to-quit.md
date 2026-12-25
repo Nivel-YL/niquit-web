@@ -1,9 +1,9 @@
 ---
 title: "Nicotine Pouches vs Vaping: Which Is Harder to Quit?"
 description: "Nobody has run the study that settles it. Here's what we know about how nicotine pouches and vapes differ, and why dependence matters more than the product."
-publishDate: 2026-11-23
+publishDate: 2026-12-25
 lang: en
-draft: true
+draft: false
 heroImage: /images/blog/nicotine-pouches-versus-vaping-which-is-harder-to-quit.svg
 cluster: A
 ---

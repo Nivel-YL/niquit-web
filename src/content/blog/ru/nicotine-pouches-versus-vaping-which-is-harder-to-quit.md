@@ -1,9 +1,9 @@
 ---
 title: "Никотиновые паучи или вейп: что бросить сложнее"
 description: "Ты пробовал бросить и то, и другое, и оба раза срывался быстрее, чем рассчитывал."
-publishDate: 2026-11-23
+publishDate: 2026-12-25
 lang: ru
-draft: true
+draft: false
 heroImage: /images/blog/nicotine-pouches-versus-vaping-which-is-harder-to-quit.svg
 cluster: A
 style_check: "failed, word count 737 outside required 800-1200 range"

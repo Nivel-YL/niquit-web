@@ -1,9 +1,9 @@
 ---
 title: "Sachets de nicotine ou vapotage : lequel est le plus dur à arrêter ?"
 description: "La science n'a pas tranché : sachets de nicotine ou vape, aucun n'est prouvé plus difficile à arrêter que l'autre selon les études actuelles."
-publishDate: 2026-11-23
+publishDate: 2026-12-25
 lang: fr
-draft: true
+draft: false
 heroImage: /images/blog/nicotine-pouches-versus-vaping-which-is-harder-to-quit.svg
 cluster: A
 ---

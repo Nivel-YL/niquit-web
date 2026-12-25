@@ -1,9 +1,9 @@
 ---
 title: "Nikotinbeutel oder Vaping: Was ist schwerer zum Aufhören?"
 description: "Du stehst vor der Drogerie, der Zigarettenautomat hat dich nie wirklich interessiert, aber zwischen Vape und Pouch kannst du dich nicht entscheiden."
-publishDate: 2026-11-23
+publishDate: 2026-12-25
 lang: de
-draft: true
+draft: false
 heroImage: /images/blog/nicotine-pouches-versus-vaping-which-is-harder-to-quit.svg
 cluster: A
 ---

@@ -536,8 +536,13 @@ topics:
 - id: A-17
   title_en: Nicotine pouches versus vaping, which is harder to quit
   cluster: A
-  status: approved
-  published: {}
+  status: published
+  published:
+    en: '2026-12-25'
+    ru: '2026-12-25'
+    de: '2026-12-25'
+    es: '2026-12-25'
+    fr: '2026-12-25'
 - id: A-18
   title_en: Caffeine pouches as a swap when quitting Zyn, what they do and do not
     do

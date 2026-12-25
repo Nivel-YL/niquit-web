@@ -1,9 +1,9 @@
 ---
 title: "Bolsas de nicotina versus vapeo: ¿cuál es más difícil de dejar?"
 description: "Comparamos lo que la ciencia sabe, y lo que todavía no, sobre dejar las bolsas de nicotina y el vapeo, y por qué esta pregunta no tiene una respuesta simple."
-publishDate: 2026-11-23
+publishDate: 2026-12-25
 lang: es
-draft: true
+draft: false
 heroImage: /images/blog/nicotine-pouches-versus-vaping-which-is-harder-to-quit.svg
 cluster: A
 ---

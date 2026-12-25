@@ -1,5 +1,5 @@
 # NiQuit Blog Pipeline: производственная линия
-Обновлено автоматически: 2026-12-22 15:30 UTC
+Обновлено автоматически: 2026-12-25 15:24 UTC
 
 Склад сырья → Цех (research + написание, 5 языков) → ОТК (источники →
 между языками → автоисправление) → Склад готовой продукции (approved) →
@@ -17,15 +17,14 @@
 - B-07: How much nicotine is in a vape compared to a cigarette — прошла ОТК (аудит источников, шаги 4-6), см. отчёт — [EN](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/en/how-much-nicotine-is-in-a-vape-compared-to-a-cigarette.md) [RU](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/ru/how-much-nicotine-is-in-a-vape-compared-to-a-cigarette.md) [ES](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/es/how-much-nicotine-is-in-a-vape-compared-to-a-cigarette.md) [DE](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/de/how-much-nicotine-is-in-a-vape-compared-to-a-cigarette.md) [FR](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/fr/how-much-nicotine-is-in-a-vape-compared-to-a-cigarette.md) [отчёт](https://github.com/Nivel-YL/niquit-web/blob/master/docs/fact-audits/how-much-nicotine-is-in-a-vape-compared-to-a-cigarette/_source_verification_report.md)
 - B-06: Vaping withdrawal symptoms and timeline, what to expect — прошла ОТК (аудит источников, шаги 4-6), см. отчёт — [EN](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/en/vaping-withdrawal-symptoms-and-timeline-what-to-expect.md) [RU](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/ru/vaping-withdrawal-symptoms-and-timeline-what-to-expect.md) [ES](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/es/vaping-withdrawal-symptoms-and-timeline-what-to-expect.md) [DE](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/de/vaping-withdrawal-symptoms-and-timeline-what-to-expect.md) [FR](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/fr/vaping-withdrawal-symptoms-and-timeline-what-to-expect.md) [отчёт](https://github.com/Nivel-YL/niquit-web/blob/master/docs/fact-audits/vaping-withdrawal-symptoms-and-timeline-what-to-expect/_source_verification_report.md)
 
-## Склад готовой продукции: одобрено, в очереди (approved), 2
-- A-17: Nicotine pouches versus vaping, which is harder to quit — [EN](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/en/nicotine-pouches-versus-vaping-which-is-harder-to-quit.md) [RU](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/ru/nicotine-pouches-versus-vaping-which-is-harder-to-quit.md) [ES](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/es/nicotine-pouches-versus-vaping-which-is-harder-to-quit.md) [DE](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/de/nicotine-pouches-versus-vaping-which-is-harder-to-quit.md) [FR](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/fr/nicotine-pouches-versus-vaping-which-is-harder-to-quit.md) [отчёт](https://github.com/Nivel-YL/niquit-web/blob/master/docs/fact-audits/nicotine-pouches-versus-vaping-which-is-harder-to-quit/_source_verification_report.md)
+## Склад готовой продукции: одобрено, в очереди (approved), 1
 - A-18: Caffeine pouches as a swap when quitting Zyn, what they do and do not do — [EN](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/en/caffeine-pouches-as-a-swap-when-quitting-zyn-what-they-do-and-do-not-do.md) [RU](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/ru/caffeine-pouches-as-a-swap-when-quitting-zyn-what-they-do-and-do-not-do.md) [ES](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/es/caffeine-pouches-as-a-swap-when-quitting-zyn-what-they-do-and-do-not-do.md) [DE](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/de/caffeine-pouches-as-a-swap-when-quitting-zyn-what-they-do-and-do-not-do.md) [FR](https://github.com/Nivel-YL/niquit-web/blob/master/src/content/blog/fr/caffeine-pouches-as-a-swap-when-quitting-zyn-what-they-do-and-do-not-do.md) [отчёт](https://github.com/Nivel-YL/niquit-web/blob/master/docs/fact-audits/caffeine-pouches-as-a-swap-when-quitting-zyn-what-they-do-and-do-not-do/_source_verification_report.md)
 
-## Отгружено всего: 53, последняя отгрузка 2026-12-22 (A-16)
+## Отгружено всего: 54, последняя отгрузка 2026-12-25 (A-17)
 
 ## Следующая смена по расписанию
 - Генерация (blog-editor): понедельник, 2026-12-28 09:00 UTC
-- Отгрузка (publisher): пятница, 2026-12-25 08:00 UTC
+- Отгрузка (publisher): вторник, 2026-12-29 08:00 UTC
 
 ## Приёмка новой линии (пилотный счётчик): 3 из 3 чистых прогонов
 - 2026-07-22 (does-smoking-actually-reduce-stress-the-real-science): НЕ засчитан — invalidated: real API run of steps 4-6 found a validation bug (reasoning traces spliced into the article instead of a clean sentence); code was fixed as a result, so this run does not count toward the 3 clean pilot runs
