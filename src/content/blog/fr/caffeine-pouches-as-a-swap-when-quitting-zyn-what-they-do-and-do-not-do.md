@@ -1,9 +1,9 @@
 ---
 title: "Sachets de caféine contre le Zyn : ce qu'ils remplacent vraiment, et ce qu'ils ne remplacent pas"
 description: "Les sachets de caféine imitent le geste du sachet de nicotine, pas la nicotine. Ce qu'ils font ou non quand on arrête le Zyn, et le peu qu'on en sait."
-publishDate: 2026-11-30
+publishDate: 2026-12-29
 lang: fr
-draft: true
+draft: false
 heroImage: /images/blog/caffeine-pouches-as-a-swap-when-quitting-zyn-what-they-do-and-do-not-do.svg
 cluster: A
 ---

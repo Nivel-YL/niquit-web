@@ -1,9 +1,9 @@
 ---
 title: "Bolsas de cafeína para dejar ZYN: qué hacen y qué no hacen"
 description: "Las bolsas de cafeína copian el ritual de la bolsita de nicotina, no la nicotina. Qué pueden y qué no al dejar ZYN, y lo poco que se sabe de ellas."
-publishDate: 2026-11-30
+publishDate: 2026-12-29
 lang: es
-draft: true
+draft: false
 heroImage: /images/blog/caffeine-pouches-as-a-swap-when-quitting-zyn-what-they-do-and-do-not-do.svg
 cluster: A
 ---

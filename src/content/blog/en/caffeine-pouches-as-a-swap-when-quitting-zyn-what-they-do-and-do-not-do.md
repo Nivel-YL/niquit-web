@@ -1,9 +1,9 @@
 ---
 title: "Caffeine pouches as a swap when quitting Zyn: what they do and don't do"
 description: "Caffeine pouches copy the ritual of a nicotine pouch, not the nicotine. What they can and can't do when you quit Zyn, and how little is known about them."
-publishDate: 2026-11-30
+publishDate: 2026-12-29
 lang: en
-draft: true
+draft: false
 heroImage: /images/blog/caffeine-pouches-as-a-swap-when-quitting-zyn-what-they-do-and-do-not-do.svg
 cluster: A
 ---

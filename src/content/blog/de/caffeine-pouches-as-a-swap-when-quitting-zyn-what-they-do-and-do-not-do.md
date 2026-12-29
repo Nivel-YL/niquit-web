@@ -1,9 +1,9 @@
 ---
 title: "Koffeinpouches statt Zyn: Was sie wirklich bringen und was nicht"
 description: "Koffeinpouches ahmen das Ritual des Nikotinbeutels nach, nicht das Nikotin. Was sie beim Zyn-Ausstieg können, was nicht und wie wenig man über sie weiß."
-publishDate: 2026-11-30
+publishDate: 2026-12-29
 lang: de
-draft: true
+draft: false
 heroImage: /images/blog/caffeine-pouches-as-a-swap-when-quitting-zyn-what-they-do-and-do-not-do.svg
 cluster: A
 ---

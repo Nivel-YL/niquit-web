@@ -1,9 +1,9 @@
 ---
 title: "Паучи с кофеином вместо ZYN: что они дают, а что нет"
 description: "Кофеиновые паучи повторяют ритуал никотинового пауча, но не никотин. Что они могут, а чего нет, когда бросаешь ZYN, и как мало о них известно."
-publishDate: 2026-11-30
+publishDate: 2026-12-29
 lang: ru
-draft: true
+draft: false
 heroImage: /images/blog/caffeine-pouches-as-a-swap-when-quitting-zyn-what-they-do-and-do-not-do.svg
 cluster: A
 ---
