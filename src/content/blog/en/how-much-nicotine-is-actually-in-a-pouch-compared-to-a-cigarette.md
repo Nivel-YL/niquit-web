@@ -2,7 +2,7 @@
 title: "How Much Nicotine Is in a Cigarette vs a Nicotine Pouch?"
 description: "A pouch label lists more nicotine than a cigarette pack ever will. Here's what actually reaches your bloodstream, backed by real research."
 publishDate: 2026-10-06
-updatedDate: 2026-12-01
+updatedDate: 2027-01-01
 lang: en
 draft: false
 heroImage: /images/blog/how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette.svg
@@ -25,7 +25,7 @@ A tobacco-free nicotine pouch, by comparison, contains an average of 6.4mg of ni
 
 ## So does a pouch give you more nicotine than a cigarette?
 
-It's not that simple, and this is where the label starts to mislead people. A 2025 systematic review published on ScienceDirect analyzed three clinical trials and found that 4mg pouches delivered about 91.73% of the total nicotine exposure of a cigarette, not more. Lower-dose pouches at 4mg or less actually produced significantly *lower* total nicotine exposure and peak concentration than a cigarette, the same review found. Cross into 8mg-or-higher territory, though, and the pattern flips: those stronger pouches deliver significantly more nicotine exposure and a higher peak than a cigarette does.
+It depends on the strength. A 2025 review of seven trials compared pouches with cigarettes (Heshmati et al., 2025). Pouches with 1.5 to 2 mg gave less nicotine in total than a cigarette. Pouches with 3.5 to 4 mg gave about the same: for 4 mg it was roughly 92%. Pouches with 8 mg or more gave more than a cigarette.
 
 In other words, a mild pouch and a cigarette land in roughly the same range. A strong pouch used regularly does not.
 
@@ -37,7 +37,7 @@ The nicotine still arrives, just slower and lower. Interestingly, the ScienceDir
 
 ## Does the type of pouch change how much nicotine you actually get?
 
-Yes, and this part rarely makes it onto packaging. Tobacco-free pouches use nicotine that's primarily in freebase form, 63.4% on average, compared to 47.2% in tobacco-containing pouches, according to the 2025 study published in Nicotine & Tobacco Research. Freebase nicotine crosses the lining of your mouth more easily, which can change how fast and how strongly you feel the effect, regardless of what the milligram number on the tin claims.
+Yes. Makers raise the pH of the pouch, and that turns more of the nicotine into its free form, which passes through the lining of the mouth more easily. How much of it is free varies a lot from brand to brand, and the tin doesn't tell you.
 
 That's part of why two pouches with the same labeled strength can feel completely different depending on the brand. We go deeper into the product differences themselves in [what are nicotine pouches and are they safer than cigarettes](/blog/what-are-nicotine-pouches-and-are-they-safer-than-cigarettes), and if the way a pouch makes you feel doesn't match what the label led you to expect, [nicotine pouch side effects what no one tells you](/blog/nicotine-pouch-side-effects-what-no-one-tells-you) covers why.
 

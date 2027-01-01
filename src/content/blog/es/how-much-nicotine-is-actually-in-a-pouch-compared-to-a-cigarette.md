@@ -2,7 +2,7 @@
 title: "¿Cuánta nicotina tiene realmente una bolsa comparada con un cigarrillo?"
 description: "Comparamos cuánta nicotina tiene una bolsa de nicotina frente a un cigarrillo: dosis, absorción y por qué el número del paquete no cuenta toda la historia."
 publishDate: 2026-10-06
-updatedDate: 2026-10-10
+updatedDate: 2027-01-01
 lang: es
 draft: false
 heroImage: /images/blog/how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette.svg
@@ -29,7 +29,7 @@ Pero el contenido de la lata tampoco te dice cuánta nicotina llega realmente a 
 
 Una revisión sistemática de tres ensayos publicada en ScienceDirect (2025) mostró que las bolsas de 4 mg entregan el 91,73% de la exposición total de nicotina de un cigarrillo (IC del 95%: 85,03%-98,42%). Es decir, una bolsa relativamente suave puede acercarse muchísimo a lo que te daba un cigarrillo, en términos de nicotina total absorbida a lo largo del tiempo.
 
-Ese mismo análisis, según ScienceDirect (2025), encontró algo clave: las bolsas de dosis baja (4 mg o menos) tienen una exposición total y un pico de concentración significativamente más bajos que un cigarrillo, mientras que las bolsas de dosis alta (más de 8 mg) tienen una exposición y un pico significativamente más altos. No existe "la bolsa equivalente a un cigarrillo". Existe un rango, y tú puedes estar muy por encima o muy por debajo según lo que uses.
+El mismo análisis encontró que las bolsas de 1,5 a 2 mg dan menos nicotina en total que un cigarrillo, las de 3,5 a 4 mg dan una cantidad parecida y las de 8 mg o más dan más (Heshmati et al., 2025). Todo depende de los mg que uses.
 
 ## ¿Por qué una bolsa "pega" distinto aunque tenga menos nicotina?
 
@@ -41,7 +41,7 @@ Esa diferencia de velocidad es la razón por la que un cigarrillo se siente como
 
 Curiosamente, aunque el pico llega mucho antes con el cigarrillo, el tiempo total en que la nicotina permanece activa en tu cuerpo, medido por la vida media de eliminación, resultó similar entre ambos grupos, según la misma revisión de ScienceDirect (2025). La nicotina se va a un ritmo parecido, aunque llegue de forma distinta.
 
-Un dato adicional que explica parte de esta diferencia: las bolsas sin tabaco usan mayoritariamente nicotina en su forma "freebase" (63,4% ± 25,2%) frente a las bolsas con tabaco (47,2% ± 34,4%), según un estudio publicado en 2025 en Nicotine & Tobacco Research. La forma química de la nicotina también influye en qué tan rápido se absorbe.
+También influye el pH. Los fabricantes lo suben para que haya más nicotina en forma libre, que atraviesa mejor la mucosa de la boca. Esa proporción varía mucho entre marcas, y la lata no lo indica.
 
 ## ¿Entonces puedo reemplazar cigarrillos por bolsas sin más?
 

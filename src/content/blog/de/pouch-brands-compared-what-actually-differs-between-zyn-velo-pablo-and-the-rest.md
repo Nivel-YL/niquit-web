@@ -2,6 +2,7 @@
 title: "Pouch-Marken im Vergleich: Was ZYN, Velo, Pablo & Co. wirklich unterscheidet"
 description: "ZYN, Velo, Pablo: Wir zeigen, was zwischen den Pouch-Marken wirklich unterscheidet und warum die Markenwahl beim Aufhören kaum eine Rolle spielt."
 publishDate: 2026-10-16
+updatedDate: 2027-01-01
 lang: de
 draft: false
 heroImage: /images/blog/pouch-brands-compared-what-actually-differs-between-zyn-velo-pablo-and-the-rest.svg
@@ -11,7 +12,7 @@ style_check: "failed, word count 737 outside required 800-1200 range"
 
 > ZYN, Velo, Pablo: Wir zeigen, was zwischen den Pouch-Marken wirklich unterscheidet und warum die Markenwahl beim Aufhören kaum eine Rolle spielt.
 
-794 Millionen Dosen ZYN wurden laut Zahlen des Herstellers Philip Morris International im Jahr 2025 weltweit verschickt, die Marke hält damit rund 66 Prozent Marktanteil bei Nikotinbeuteln (Philip Morris International, 2026). und ein Dutzend weiterer Marken teilen sich den Rest. Wer online nach "ZYN vs Velo vs Pablo" sucht, landet vor allem bei Werbeversprechen: mehr Feuchtigkeit, schnellerer Kick, sauberer Geschmack. Was davon tatsächlich belegt ist und was reines Marketing, lohnt sich anzuschauen, bevor du dich für eine Marke entscheidest oder ganz aufhörst.
+Wer online nach "ZYN vs Velo vs Pablo" sucht, landet vor allem bei Werbeversprechen: mehr Feuchtigkeit, schnellerer Kick, sauberer Geschmack. Wichtiger ist eine andere Zahl. In einer Laboruntersuchung steckten zwischen 1,79 und 47,5 mg Nikotin in einem Beutel (Mallock et al., 2024). Was sonst noch belegt ist und was reines Marketing, liest du hier.
 
 ## Ist ZYN stärker als Velo?
 

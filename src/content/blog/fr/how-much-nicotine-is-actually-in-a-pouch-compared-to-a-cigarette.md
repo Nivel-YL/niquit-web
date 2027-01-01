@@ -2,7 +2,7 @@
 title: "Combien de nicotine y a-t-il vraiment dans un sachet de nicotine comparé à une cigarette ?"
 description: "Sachet de nicotine ou cigarette : lequel contient le plus de nicotine ? La réponse dépend du dosage, et elle surprend beaucoup de gens."
 publishDate: 2026-10-06
-updatedDate: 2026-10-10
+updatedDate: 2027-01-01
 lang: fr
 draft: false
 heroImage: /images/blog/how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette.svg
@@ -23,13 +23,13 @@ Ce qui compte, c'est la quantité réellement absorbée, ce qu'on appelle le "yi
 
 Là encore, tout dépend du produit. Une étude publiée en 2025 dans Nicotine & Tobacco Research a comparé les sachets sans tabac et les sachets contenant du tabac : les premiers contiennent en moyenne 50% de nicotine en moins que les seconds, soit 6,4 ± 3,5 mg par sachet contre 12,3 ± 8,2 mg. La fourchette est large, ce qui veut dire qu'un sachet de marque X à 6 mg n'a rien à voir avec un sachet de marque Y à 6 mg, en particulier si l'un utilise de la nicotine base et l'autre du sel de nicotine.
 
-D'ailleurs, ce même travail de recherche a montré que les sachets sans tabac utilisent davantage de nicotine sous forme "freebase" (63,4% ± 25,2%) que les sachets contenant du tabac (47,2% ± 34,4%), toujours selon PubMed Central, 2025. Or la forme chimique de la nicotine change complètement la façon dont elle est absorbée par ta muqueuse buccale. Si tu veux comprendre les différences entre snus et sachets modernes sur ce point précis, on en parle dans notre article dédié (/fr/blog/snus-vs-nicotine-pouches-what-is-the-difference).
+Le pH joue aussi. Les fabricants l'augmentent pour qu'une plus grande part de la nicotine soit sous forme libre, celle qui traverse le mieux la muqueuse de la bouche. Cette part varie beaucoup d'une marque à l'autre, et la boîte ne l'indique pas. Pour comparer avec le snus, lis [snus et sachets de nicotine : quelle différence ?](/fr/blog/snus-vs-nicotine-pouches-what-is-the-difference)
 
 ## Un sachet de 4 mg équivaut-il à une cigarette ?
 
 C'est là que les choses deviennent intéressantes. Une méta-analyse de trois essais cliniques, publiée sur ScienceDirect en 2025, a montré que les sachets de 4 mg délivrent environ 91,73% de l'exposition totale à la nicotine d'une cigarette (intervalle de confiance à 95% : 85,03% à 98,42%). Autrement dit, un sachet à 4 mg te rapproche presque de l'exposition d'une cigarette entière, en termes de quantité totale absorbée sur la durée.
 
-Mais la même recherche précise que ce n'est pas linéaire. Les sachets à dose faible, 4 mg ou moins, exposent significativement moins que les cigarettes en pic de concentration et en exposition totale. À l'inverse, les sachets à plus de 8 mg dépassent nettement la cigarette sur ces deux critères, toujours selon cette étude ScienceDirect de 2025. Ce qui veut dire concrètement : un sachet fort peut t'apporter plus de nicotine qu'une cigarette, pas moins. C'est un point que beaucoup de gens ignorent quand ils passent du tabac aux sachets en pensant "réduire".
+Tout dépend de la dose. Dans la même analyse, les sachets de 1,5 à 2 mg apportent moins de nicotine au total qu'une cigarette, ceux de 3,5 à 4 mg à peu près autant, et ceux de 8 mg ou plus davantage (Heshmati et al., 2025). Un sachet fort peut donc t'apporter plus de nicotine qu'une cigarette. Beaucoup de gens l'ignorent quand ils passent aux sachets en pensant réduire.
 
 ## Pourquoi je ne ressens pas le sachet aussi vite qu'une cigarette ?
 

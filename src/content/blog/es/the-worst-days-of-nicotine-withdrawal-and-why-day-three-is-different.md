@@ -2,6 +2,7 @@
 title: "Los peores días del síndrome de abstinencia de nicotina, y por qué el tercer día es diferente"
 description: "El tercer día sin nicotina suele ser el más duro de todos. Te explicamos por qué ocurre esto y qué está pasando en tu cerebro exactamente."
 publishDate: 2026-10-27
+updatedDate: 2027-01-01
 lang: es
 draft: false
 heroImage: /images/blog/the-worst-days-of-nicotine-withdrawal-and-why-day-three-is-different.svg
@@ -20,7 +21,7 @@ La explicación está en la química, no en la fuerza de voluntad. Según GoodRx
 
 Lo que ocurre dentro de tu cabeza tiene nombre. Cuando la nicotina desaparece, la concentración basal de dopamina en el núcleo accumbens (la zona del cerebro asociada a la motivación y el placer) disminuye, según investigaciones en neurociencia de 2011. Es decir: literalmente tienes menos "combustible" de bienestar circulando. Y cuánto dura ese estado de dopamina baja depende de cuánto tiempo llevabas fumando o vapeando, según un estudio publicado en PubMed en 2012. Si llevas años consumiendo nicotina a diario, tu cerebro necesita más tiempo para reajustar ese sistema.
 
-Hay otro mecanismo que agrava las cosas. Un estudio publicado en PNAS en 2012 identificó que la actividad tónica de dopamina en los receptores D2 es clave para explicar los efectos motivacionales que se sienten durante la abstinencia: esa sensación de "no tengo ganas de nada", de apatía, de que nada te motiva ni te da placer como antes. A esto se suma que el consumo crónico de nicotina provoca una regulación al alza de los receptores mGlu2/3, que son inhibitorios, según datos de la base de ensayos clínicos del NIH de 2014. El resultado práctico es una reducción de la neurotransmisión glutamatérgica durante la abstinencia aguda, lo que eleva el umbral de recompensa: necesitas más estímulo para sentir lo mismo de placer que sentías antes. Un estudio de PMC/NIH de 2009 encontró aumentos significativos en el umbral de autoestimulación intracraneal durante la abstinencia, algo coherente con esta liberación deficiente de dopamina.
+Por eso el tercer día casi nada te apetece: el café sabe a poco y lo que normalmente te gusta te da igual. Es temporal. En un estudio con imágenes del cerebro, una semana después de dejarlo los fumadores aún tenían más receptores de nicotina que los no fumadores. Entre las seis y las doce semanas, la diferencia había desaparecido (Cosgrove et al., 2009).
 
 Traducido a lenguaje normal: tu cerebro no está exagerando. Hay una base biológica real detrás de esa sensación de que todo pesa más el día tres.
 
@@ -30,7 +31,7 @@ Según el mismo análisis de NIH/PMC (2011), los síntomas empiezan entre 4 y 24
 
 Los síntomas más comunes durante estos días incluyen bajo estado de ánimo, ansiedad, irritabilidad y dificultad para concentrarte, tal como recogen los criterios del DSM-5 (2013). Si sientes que no puedes pensar con claridad o que cualquier cosa te saca de quicio, estás dentro de lo que la propia clasificación médica reconoce como parte normal del proceso.
 
-Un dato que ayuda a poner esto en perspectiva: los antojos individuales duran típicamente entre 7 y 20 minutos, con la intensidad subiendo y bajando varias veces dentro de ese margen, según materiales de asesoramiento de SAMHSA. No es una ola continua de 72 horas sin parar; son picos que van y vienen. Eso significa que cada vez que sientes que "no vas a aguantar", en realidad estás a minutos de que ese pico concreto baje.
+Un dato que ayuda: cada antojo pasa en unos tres a cinco minutos, fumes o no, según la American Lung Association. No es una ola continua de 72 horas, son picos que van y vienen. Cuando sientes que no vas a aguantar, estás a pocos minutos de que ese pico baje.
 
 Si quieres entender el proceso día por día con más detalle, tenemos una guía completa en [nuestro timeline de síntomas de abstinencia de nicotina](/es/blog/nicotine-withdrawal-symptoms-day-by-day-timeline) y también una centrada específicamente en [las primeras 72 horas sin nicotina](/es/blog/the-first-72-hours-without-nicotine-a-survival-guide).
 

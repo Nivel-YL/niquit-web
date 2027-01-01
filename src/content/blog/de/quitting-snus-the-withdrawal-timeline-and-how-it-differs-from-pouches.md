@@ -2,6 +2,7 @@
 title: "Snus aufhören: Der Entzugs-Zeitplan und was ihn von Pouches unterscheidet"
 description: "Snus aufhören fühlt sich anders an als der Ausstieg aus Nikotinbeuteln. Der Entzugs-Zeitplan, die Ursachen und die Unterschiede zu Pouches im Überblick."
 publishDate: 2026-12-16
+updatedDate: 2027-01-01
 lang: de
 draft: false
 heroImage: /images/blog/quitting-snus-the-withdrawal-timeline-and-how-it-differs-from-pouches.svg
@@ -10,11 +11,11 @@ cluster: A
 
 > Snus aufhören fühlt sich anders an als der Ausstieg aus Nikotinbeuteln. Der Entzugs-Zeitplan, die Ursachen und die Unterschiede zu Pouches im Überblick.
 
-Du hast die letzte Dose Snus weggeworfen, und nach zwei Tagen merkst du: Das ist kein normaler Durststreck. Kopfschmerzen, Gereiztheit, dieses ständige Verlangen, den Finger unter die Lippe zu schieben, wo sonst der Beutel saß. Wer mit Snus aufhört, durchläuft einen Entzug, der sich in Tempo und Intensität von dem bei modernen Nikotinbeuteln unterscheidet, und zwar aus einem einfachen Grund: Snus liefert Nikotin anders.
+Du hast die letzte Dose Snus weggeworfen, und nach zwei Tagen wird es ungemütlich: Gereiztheit, schlechter Schlaf, und der Finger will ständig dorthin, wo sonst der Beutel saß. Das ist Nikotinentzug. Am zweiten oder dritten Tag ist er meist am stärksten, nach zwei bis vier Wochen ist das Gröbste vorbei.
 
 ## Wie lange dauert der Entzug, wenn man mit Snus aufhört?
 
-Eine klinische Studie aus der Cancer Epidemiology, Biomarkers & Prevention (2010) hat Snus-Konsumenten direkt mit Nutzern zugelassener Nikotinersatztherapie verglichen. Das Ergebnis: Craving und Entzugssymptome sinken bei beiden Gruppen über die ersten vier Wochen hinweg, ohne nennenswerten Unterschied in der Schwere der Symptome. Das heißt konkret: Der Körper braucht ungefähr einen Monat, um sich spürbar zu beruhigen, egal ob die Nikotinquelle Snus war oder ein Pflaster.
+Reizbarkeit, Angst, schlechte Stimmung und Schlafprobleme sind in der ersten Woche am stärksten und halten zwei bis vier Wochen an (Hughes, 2007). In einer Studie mit 270 Menschen, die mit rauchlosem Tabak aufhörten, wurden Verlangen und Entzugssymptome ebenfalls nach und nach schwächer (Ebbert et al., 2009).
 
 Die ersten Tage gelten dabei als die unangenehmsten, das deckt sich mit dem, was wir aus der allgemeinen Nikotinforschung kennen. Wenn du wissen willst, was genau in dieser frühen Phase im Körper passiert, haben wir das separat aufgeschlüsselt: [die schlimmsten Tage des Entzugs und warum Tag drei anders ist](/de/blog/the-worst-days-of-nicotine-withdrawal-and-why-day-three-is-different).
 
@@ -30,13 +31,13 @@ Das erklärt teilweise, warum manche Snus-Nutzer beim Umstieg auf Pouches zunäc
 
 Viele Snus-Nutzer steigen auf Pouches um, in der Hoffnung, dass das der erste Schritt zum Ausstieg ist. Teilweise stimmt das, teilweise ist es nur ein Produktwechsel mit demselben Suchtstoff.
 
-Ein Cochrane-Review von Jamie Hartmann-Boyce und Kollegen der University of Massachusetts Amherst, veröffentlicht 2025 im Cochrane Database of Systematic Reviews, kommt zu dem Schluss, dass Raucher, die auf Nikotinbeutel umsteigen, deutlich weniger giftigen und krebserregenden Verbindungen ausgesetzt sind. Das betrifft vor allem den Wechsel von Zigaretten weg. Für Snus-Nutzer ist die Ausgangslage etwas anders: Snus wird pasteurisiert statt fermentiert, ein Verfahren, das laut Vaping Post (2025) die Werte an tabakspezifischen Nitrosaminen, einer Gruppe potenter Karzinogene, bereits deutlich senkt. Der gesundheitliche Sprung von Snus zu Pouches fällt also kleiner aus als der Sprung von Zigaretten zu Snus.
+Belege, dass Pouches beim Aufhören helfen, gibt es bisher kaum. Ein Cochrane-Review von 2025 fand nur vier kleine Studien mit zusammen 284 Menschen, alle Raucher. Besser belegt ist Unterstützung: In einer Cochrane-Auswertung von 43 Studien zu rauchlosem Tabak schafften es mit Beratung etwa 1,8-mal so viele. Das verschreibungspflichtige Vareniclin erhöhte die Chance um rund ein Drittel.
 
 Was bleibt: die Nikotinabhängigkeit selbst. Sie wandert einfach von einem Produkt zum nächsten, wenn du die Dosis nicht gleichzeitig reduzierst. Wie das in der Praxis aussieht, haben wir hier genauer beschrieben: [Kann man mit dem Rauchen aufhören, indem man zu Nikotinbeuteln wechselt?](/de/blog/can-you-quit-smoking-by-switching-to-nicotine-pouches)
 
 ## Was passiert im Mund und Körper, wenn du komplett aufhörst?
 
-Sowohl Snus als auch Pouches können laut Vaping Post (2025) Reizungen im Mund, Zahnfleischrückgang oder leichte Veränderungen der Schleimhaut verursachen. Die gute Nachricht dabei: Diese Veränderungen bilden sich in der Regel zurück, sobald der Konsum aufhört. Das Zahnfleisch erholt sich, die Reizstelle, an der die Dose früher lag, verschwindet.
+Snus und Pouches können die Mundschleimhaut reizen. Die weißlichen, faltigen Stellen, an denen der Snus lag, verschwinden nach dem Aufhören in der Regel wieder (Alizadehgharib et al., 2022). Zurückgegangenes Zahnfleisch wächst dagegen nicht von selbst nach. Lass das in der Zahnarztpraxis anschauen.
 
 Parallel dazu läuft der eigentliche Nikotinentzug ab, der sich nicht auf den Mund beschränkt: Schlafprobleme, Konzentrationsschwierigkeiten, Stimmungsschwankungen. Eine Woche-für-Woche-Übersicht, was im restlichen Körper passiert, findest du in [Was passiert mit deinem Körper, wenn du mit Nikotin aufhörst, Woche für Woche](/de/blog/what-happens-to-your-body-when-you-quit-nicotine-week-by-week). Und wenn dich speziell das Zahnfleisch-Thema beschäftigt, haben wir das hier vertieft: [Warum Nikotinbeutel dein Zahnfleisch schädigen, und was das verrät](/de/blog/why-nicotine-pouches-hurt-your-gums-and-what-that-tells-you)
 

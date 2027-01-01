@@ -2,6 +2,7 @@
 title: "Was tun statt Rauchen? 6 Ersatzstrategien, die wirklich funktionieren"
 description: "Du willst mit dem Rauchen aufhören, aber deine Hand greift automatisch zur Packung? Diese 6 Ersatzstrategien sind wissenschaftlich belegt."
 publishDate: 2026-09-11
+updatedDate: 2027-01-01
 lang: de
 draft: false
 heroImage: /images/blog/what-to-do-instead-of-smoking-6-replacements-that-work.svg
@@ -20,7 +21,7 @@ Wichtig ist aber, welche Form du wählst. Nutzt du nur ein Pflaster allein, scha
 
 ## Ist Nikotinersatztherapie wirklich wirksam genug?
 
-Die Zahlen sprechen eindeutig für NRT, aber sie ist kein Wundermittel. Eine klinische Studie verglich die Erfolgsraten verschiedener Methoden: NRT kam auf 52,8 Prozent, Vareniclin auf 32,5 Prozent und Bupropion auf 23 Prozent (Yilmazel Ucar et al., Multidisciplinary Respiratory Medicine, 2014). Gleichzeitig zeigen Cochrane-Daten, dass Vareniclin, Cytisin und Nikotin-E-Zigaretten aktuell zu den wirksamsten Optionen für einen langfristigen Rauchstopp gehören (Cochrane, 2023). Am besten schneiden alle drei ab, wenn sie mit echter Verhaltensunterstützung kombiniert werden, also mit Begleitung und nicht nur mit dem Produkt allein (Cochrane, 2023).
+NRT hilft, aber sie ist nicht das stärkste Mittel. Ein Cochrane-Review von 2023 mit über 300 Studien sieht Vareniclin, Cytisin und Nikotin-E-Zigaretten vorn (Lindson et al., 2023). Von 100 Menschen schaffen es damit etwa 7 bis 8 mehr als ganz ohne Hilfsmittel. Mit einem Pflaster allein sind es etwa 2 mehr, mit Kaugummi oder Lutschtabletten etwa 3, mit Bupropion ebenfalls etwa 3. Pflaster und Kaugummi zusammen kommen nah an die Spitzengruppe heran. Ob Vareniclin oder Cytisin zu dir passt, klärst du in der Arztpraxis.
 
 Was NRT nicht kann: die mentale, emotionale und soziale Seite der Sucht auflösen (Cleveland Clinic, 2026). Das Pflaster nimmt dir den körperlichen Entzug, aber nicht die Situation, in der du früher automatisch zur Zigarette gegriffen hast. Wenn du verstehen willst, welche Situationen bei dir am stärksten ziehen, lohnt sich ein Blick auf [deine persönlichen Rauchtrigger](/de/blog/smoking-triggers-how-to-identify-yours-and-break-the-loop).
 
@@ -30,7 +31,7 @@ Ein großer Teil des Rauchens ist reine Motorik: Hand zum Mund, tief einatmen, k
 
 ## Hilft Bewegung wirklich beim Rauchstopp?
 
-Körperliche Aktivität lenkt ab und baut die Anspannung ab, die in den ersten Tagen ohnehin da ist. Das ergibt Sinn, wenn man sich die typischen Entzugssymptome ansieht: Unruhe, gesteigerter Appetit, gereizte Stimmung und starkes Verlangen (NIH/StatPearls, 2023). Diese Symptome erreichen meist zwei bis drei Tage nach dem letzten Zug ihren Höhepunkt, zusammen mit Kopfschmerzen, Schlafproblemen und schlechterer Konzentration (NIH/StatPearls, 2023). Ein kurzer Spaziergang oder ein paar Kniebeugen ersetzen den Wirkstoff Nikotin nicht, aber sie geben dem Körper eine Aufgabe, während der Kopf gerade etwas anderes will. Wie sich der Entzug Tag für Tag anfühlt, kannst du in unserem [Zeitplan der Entzugssymptome](/de/blog/nicotine-withdrawal-symptoms-day-by-day-timeline) nachlesen.
+Ja, zumindest für den Moment: Schon eine kurze Bewegungseinheit senkt das Verlangen für bis zu 30 Minuten (Roberts et al., 2012). Ein flotter Spaziergang, ein paar Treppen oder Kniebeugen reichen. Am meisten bringt dir das am zweiten und dritten Tag, wenn der Entzug am stärksten ist. Wie er sich Tag für Tag anfühlt, steht in unserem [Zeitplan der Entzugssymptome](/de/blog/nicotine-withdrawal-symptoms-day-by-day-timeline).
 
 ## Warum reicht Ersatz allein oft nicht aus?
 

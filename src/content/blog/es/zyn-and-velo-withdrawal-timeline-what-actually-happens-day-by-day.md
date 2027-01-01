@@ -2,7 +2,7 @@
 title: "ZYN y Velo: la línea de tiempo real de la abstinencia día a día"
 description: "Qué pasa exactamente cuando dejas ZYN o Velo: hora por hora los primeros días, y semana por semana hasta que tu cerebro vuelve a la normalidad."
 publishDate: 2026-09-29
-updatedDate: 2026-10-10
+updatedDate: 2027-01-01
 lang: es
 draft: false
 heroImage: /images/blog/zyn-and-velo-withdrawal-timeline-what-actually-happens-day-by-day.svg
@@ -13,7 +13,7 @@ cluster: A
 
 Son las nueve de la noche del segundo día sin bolsitas y no puedes quedarte quieto en el sofá. Te duele la cabeza, discutes con tu pareja por algo que normalmente ni notarías, y una parte de tu cerebro no deja de repetir "una más y ya". Si esto te suena familiar, no es debilidad de carácter: es la abstinencia de ZYN y Velo siguiendo un patrón bioquímico que se puede describir casi hora por hora.
 
-La nicotina de las bolsitas se absorbe a través de la mucosa de la boca de forma lenta y constante, mientras el producto está colocado entre la encía y el labio. Pero lenta no significa poca cantidad: una bolsita de ZYN de 6 mg entrega más nicotina al torrente sanguíneo en media hora que un cigarrillo, según explica un artículo médico publicado en Forbes. Eso es lo que hace que dejarlo golpee tan fuerte.
+La nicotina de las bolsitas se absorbe por la mucosa de la boca, más despacio que al fumar. Pero lento no significa poco: en un estudio, los participantes extrajeron unos 3,5 mg de nicotina de una bolsita ZYN de 6 mg (Lunell et al., 2020), y un cigarrillo da entre 1 y 1,5 mg. Por eso dejarlas cuesta más de lo que mucha gente espera.
 
 ## ¿Cuánto tarda en aparecer el síndrome de abstinencia?
 
@@ -37,14 +37,12 @@ Es un momento engañoso: te sientes mejor físicamente, pero la mente sigue pidi
 
 Entre la segunda y la cuarta semana llega el punto de inflexión real: los síntomas físicos ceden, pero las ganas psicológicas de consumir pueden seguir presentes. La Cleveland Clinic señala que, en general, los síntomas de abstinencia se van desvaneciendo entre las tres y las cuatro semanas.
 
-Detrás de esto hay un proceso neuroquímico concreto. La nicotina eleva los niveles de dopamina y actúa sobre los circuitos cerebrales de recompensa y placer, según el Departamento de Salud del Estado de Nueva York. Cuando dejas de consumir, los niveles de dopamina en el núcleo accumbens caen, lo que eleva el umbral de recompensa y puede generar síntomas parecidos a la depresión, de acuerdo con un estudio publicado en Journal of Neuroscience. También intervienen mecanismos de glutamato y GABA en el sistema mesolímbico, no solo la dopamina, según ScienceDirect, y el patrón de actividad dopaminérgica en los receptores D2 es clave para explicar el malestar motivacional de esos días, según un estudio publicado en PNAS.
-
-
+Detrás hay una explicación sencilla. La nicotina eleva la dopamina y actúa sobre los circuitos de recompensa del cerebro, según el Departamento de Salud del Estado de Nueva York. Cuando la dejas, esos circuitos tardan un tiempo en reajustarse. Por eso durante unos días casi nada te apetece y estás más bajo de ánimo. Se pasa.
 
 ## Por qué cuesta tanto dejar algo que parece tan inofensivo
 
 Con el tiempo, el consumo deja de buscar placer y empieza a buscar evitar el malestar: irritabilidad, inquietud, mal humor, dificultad para concentrarte y más hambre de lo normal, según un artículo médico publicado en Forbes. Los síntomas típicos de abstinencia, según una revisión publicada en Nicotine & Tobacco Research, son irritabilidad, ansiedad, bajón de ánimo, dificultad para concentrarse, inquietud e insomnio.
 
-Las bolsitas de nicotina usan ajustadores de pH que aceleran la absorción de la nicotina hacia el torrente sanguíneo, lo que las convierte en un sistema de entrega muy eficiente, según Forbes. La nicotina llega al cerebro más despacio que fumando, pero la dosis total puede ser igualmente suficiente para generar dependencia, según un meta-análisis publicado en ScienceDirect. Y aunque hay 26 productos de bolsitas orales aprobados para su venta por la FDA, ninguno está aprobado como herramienta para dejar la nicotina, según Truth Initiative.
+Las bolsitas llevan sustancias que suben el pH para que la nicotina pase mejor a la sangre. Llega al cerebro más despacio que fumando, pero la dosis basta para crear dependencia. Y aunque la FDA ha autorizado la venta de varias bolsitas, ninguna está aprobada como ayuda para dejar la nicotina, según Truth Initiative.
 
 Si quieres entender mejor cómo se instala esta dependencia, puedes leer nuestro artículo sobre [qué son las bolsitas de nicotina y si son más seguras que los cigarrillos](/es/blog/what-are-nicotine-pouches-and-are-they-safer-than-cigarettes). Y si ya estás decidido a dejarlo, la guía [cómo dejar las bolsitas de nicotina (ZYN, On!, Velo)](/es/blog/how-to-quit-nicotine-pouches-zyn-on-velo) te da los pasos concretos para atravesar justo esta línea de tiempo que acabas de leer.

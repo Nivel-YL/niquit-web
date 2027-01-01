@@ -2,6 +2,7 @@
 title: "Arrêter de fumer : 6 solutions qui remplacent vraiment la cigarette"
 description: "Envie de savoir quoi faire à la place de fumer ? Voici 6 remplacements qui fonctionnent vraiment, avec des chiffres concrets pour t'aider à choisir."
 publishDate: 2026-09-11
+updatedDate: 2027-01-01
 lang: fr
 draft: false
 heroImage: /images/blog/what-to-do-instead-of-smoking-6-replacements-that-work.svg
@@ -28,7 +29,7 @@ Selon Cochrane (2023), la cigarette électronique à nicotine, la varénicline e
 
 ### 3. Les traitements médicamenteux (varénicline, bupropion)
 
-Une étude d'une clinique de sevrage tabagique publiée en 2014 a comparé les taux d'arrêt selon la méthode : 52,8% avec les NRT, 32,5% avec la varénicline, 23% avec le bupropion. Ces chiffres varient selon les protocoles et les populations étudiées, mais ils confirment une chose : ces traitements ont un effet réel et mesurable, contrairement à "juste serrer les dents". Selon Cochrane (2023), l'association d'un traitement comme la varénicline ou la cytisine avec un accompagnement comportemental donne les meilleures chances de réussite, bien mieux que le médicament seul.
+Une revue Cochrane de 2023, qui réunit plus de 300 essais, place la varénicline et la cytisine parmi les aides les plus efficaces, avec la cigarette électronique à nicotine (Lindson et al., 2023). Sur 100 personnes qui essaient, environ 7 à 8 de plus réussissent que sans aucune aide. Avec un patch seul, c'est environ 2 de plus, avec des gommes ou des pastilles environ 3, avec le bupropion environ 3. Le patch associé à une gomme s'approche du groupe de tête. Demande à ton médecin si la varénicline ou la cytisine te convient.
 
 ### 4. L'accompagnement comportemental et le coaching
 

@@ -2,7 +2,7 @@
 title: "ZYN und Velo Entzug: Was in den ersten Wochen wirklich passiert"
 description: "ZYN und Velo Entzug Tag für Tag erklärt: Was in Körper und Gehirn passiert, wenn du Nikotinbeutel absetzt, und warum Tag 3 am schwersten ist."
 publishDate: 2026-09-29
-updatedDate: 2026-10-10
+updatedDate: 2027-01-01
 lang: de
 draft: false
 heroImage: /images/blog/zyn-and-velo-withdrawal-timeline-what-actually-happens-day-by-day.svg
@@ -19,7 +19,7 @@ Wer schon mal versucht hat, Pouches wegzulassen, kennt das Muster: Die ersten St
 
 Laut Cleveland Clinic (2026) beginnen Entzugssymptome bei langfristigem Nikotinkonsum zwischen 4 und 24 Stunden nach der letzten Dosis. Der Höhepunkt liegt am zweiten oder dritten Tag ohne Nikotin, danach klingen die Symptome über einen Zeitraum von 3 bis 4 Wochen wieder ab, so die gleiche Quelle.
 
-Bei ZYN und Velo kommt eine Besonderheit dazu. Die Pouches liegen zwischen Zahnfleisch und Wange und geben das Nikotin über die Mundschleimhaut langsam an den Blutkreislauf ab, erklärt Birches Health (2026). Das Nikotin erreicht das Gehirn dadurch langsamer als beim Rauchen einer Zigarette, kann laut Detox to Rehab (2026) aber trotzdem eine Dosis liefern, die groß genug für eine Abhängigkeit ist. Tatsächlich liefert eine 6-mg-ZYN-Pouch nach 30 Minuten sogar mehr Nikotin ins Blut als eine gerauchte Zigarette, so eine Analyse von Forbes (2026). Wer also von Pouches wegkommen will, kämpft oft gegen eine höhere Gesamtdosis als beim Rauchen, nur eben langsamer verabreicht.
+Bei ZYN und Velo kommt eine Besonderheit dazu. Die Pouches geben das Nikotin über die Mundschleimhaut ab, deshalb kommt es langsamer an als beim Rauchen. Wenig ist es trotzdem nicht: In einer Studie lösten sich aus einem 6-mg-ZYN rund 3,5 mg Nikotin, aus einem mit 3 mg rund 1,5 mg (Lunell et al., 2020). Eine Zigarette liefert etwa 1 bis 1,5 mg. Wer viele Pouches am Tag nimmt, kann also auf mehr Nikotin kommen als früher mit Zigaretten.
 
 Wie sich Nikotinentzug generell über die Wochen entwickelt, unabhängig vom Produkt, haben wir im Artikel [Nikotinentzug Symptome: Tag für Tag Timeline](/de/blog/nicotine-withdrawal-symptoms-day-by-day-timeline) im Detail beschrieben. Hier geht es speziell darum, was bei Pouches wie ZYN und Velo anders läuft.
 
@@ -45,7 +45,7 @@ Das Gehirn selbst braucht dafür seine eigene Zeit. Bildgebende Hirnstudien zeig
 
 Nikotin erhöht den Dopaminspiegel und beeinflusst damit die Belohnungsbahnen im Gehirn, so das New York State Department of Health. Bei dauerhaftem Konsum gewöhnt sich das System daran: Im Entzug sinkt der Dopamin-Grundspiegel im Nucleus accumbens, die Reizschwelle für Belohnung steigt, und genau das trägt zu den depressiv gefärbten Symptomen bei, zeigt eine Studie im Journal of Neuroscience (2025).
 
-Dopamin ist dabei nicht die ganze Geschichte. Auch Glutamat- und GABA-Signalwege im mesolimbischen System spielen bei suchtbezogenem Verhalten eine Rolle, so eine Analyse in ScienceDirect (2023). Und das genaue Muster der Dopaminaktivität an D2-Rezeptoren gilt als zentraler Mechanismus dafür, wie sich die motivationalen Effekte des Entzugs überhaupt anfühlen, so eine Untersuchung in PNAS (2012). Mehr zu den langfristigen Umbauprozessen im Gehirn liest du in [Wie Nikotin dein Gehirn umbaut und wie lange die Erholung dauert](/de/blog/how-nicotine-rewires-your-brain-and-how-long-recovery-takes).
+Mehr dazu, wie sich das Gehirn umstellt, liest du in [Wie Nikotin dein Gehirn umbaut und wie lange die Erholung dauert](/de/blog/how-nicotine-rewires-your-brain-and-how-long-recovery-takes).
 
 ## Warum sich der Pouch-Entzug anders anfühlt als bei Zigaretten
 

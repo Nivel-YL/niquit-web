@@ -2,6 +2,7 @@
 title: "Dejar el snus: así es el síndrome de abstinencia y en qué se diferencia de las bolsitas de nicotina"
 description: "Dejar el snus no es igual a dejar las bolsitas de nicotina. Te contamos qué esperar en la abstinencia y por qué el snus engancha diferente."
 publishDate: 2026-12-16
+updatedDate: 2027-01-01
 lang: es
 draft: false
 heroImage: /images/blog/quitting-snus-the-withdrawal-timeline-and-how-it-differs-from-pouches.svg
@@ -16,9 +17,9 @@ El snus es tabaco húmedo, pasteurizado y colocado bajo el labio. Las bolsitas d
 
 ## ¿Cuánto dura el síndrome de abstinencia del snus?
 
-La evidencia más sólida sobre esto viene de un ensayo clínico publicado en *Cancer Epidemiology, Biomarkers & Prevention* (2010), que hizo seguimiento a personas en tratamiento durante cuatro semanas. El hallazgo principal: tanto las ganas de consumir como los síntomas de abstinencia bajan de forma constante durante ese primer mes, y no hubo diferencias significativas en la intensidad de los síntomas entre quienes usaban snus y quienes recibían terapia de reemplazo de nicotina aprobada.
+La irritabilidad, la ansiedad, el bajo ánimo y el insomnio llegan a su punto más alto en la primera semana y duran entre dos y cuatro semanas (Hughes, 2007). En un ensayo con 270 personas que dejaban el tabaco sin humo, las ganas y los síntomas también fueron bajando con el tiempo (Ebbert et al., 2009).
 
-Esto dice algo importante: tu cerebro no distingue tanto entre "nicotina del snus" y "nicotina del parche". Lo que pide es nicotina, venga de donde venga. La mejora no es lineal del todo (hay días mejores y peores dentro de ese mes), pero la tendencia general es de bajada sostenida hasta la semana cuatro.
+A tu cerebro le da igual el envase: lo que echa de menos es la nicotina. Habrá días mejores y peores, pero la tendencia es a mejorar.
 
 Si quieres ver cómo se desglosa esto día a día en términos generales de abstinencia de nicotina, en [nuestro artículo sobre el síndrome de abstinencia día por día](/es/blog/nicotine-withdrawal-symptoms-day-by-day-timeline) lo explicamos con más detalle.
 
@@ -38,11 +39,11 @@ No hay una respuesta única, porque dentro de cada categoría hay productos muy 
 
 Lo que sí cambia es la composición del producto. El snus se pasteuriza en lugar de fermentarse (a diferencia del tabaco de mascar americano), un proceso que reduce considerablemente los niveles de nitrosaminas específicas del tabaco, un grupo de compuestos cancerígenos potentes, según recoge Vaping Post (2025). Las bolsitas de nicotina, al no llevar hoja de tabaco, parten de una base distinta, aunque eso no garantiza ausencia total de contaminantes: según información de retailers del sector, algunas bolsitas analizadas también mostraron trazas de estos compuestos.
 
-Una revisión Cochrane de 2025, realizada por investigadores de la Universidad de Massachusetts Amherst y publicada en Cochrane Database of Systematic Reviews, concluyó que las personas que fuman y cambian a bolsitas de nicotina reducen de forma sustancial su exposición a compuestos tóxicos y cancerígenos. Eso aplica a la comparación con cigarrillos, no necesariamente como argumento para sustituir snus por bolsitas sin plan de salida.
+¿Ayuda pasarse a las bolsitas? Casi no hay pruebas. Una revisión Cochrane de 2025 encontró solo cuatro estudios pequeños, con 284 personas en total, todas fumadoras. Lo que sí ayuda es el apoyo: en otra revisión Cochrane, con 43 ensayos sobre tabaco sin humo, el asesoramiento multiplicó por 1,8 la probabilidad de dejarlo, y la vareniclina, un medicamento con receta, la aumentó en torno a un tercio.
 
 ## Lo que sí es igual: la irritación y las molestias en la boca
 
-Tanto el snus como las bolsitas pueden causar irritación oral, retracción de encías o cambios leves en la mucosa, según Vaping Post (2025). La buena noticia es que estos efectos suelen revertirse cuando se deja de consumir. Si notas sensibilidad en las encías o cambios en el tejido bucal, no es permanente, pero sí es una señal de que el cuerpo lleva tiempo pidiendo nicotina de forma constante.
+Tanto el snus como las bolsitas pueden irritar la boca. Las manchas blanquecinas y arrugadas donde te ponías el snus suelen desaparecer al dejarlo (Alizadehgharib et al., 2022). Pero si la encía se ha retraído, no vuelve a crecer sola: que te la vea un dentista.
 
 Si tu plan es dejar el snus definitivamente (no cambiarlo por otro producto con nicotina), conviene tratarlo como lo que es: una adicción a una sustancia, no a un formato. Si en cambio estás considerando dejar bolsitas de nicotina, la guía sobre [cómo dejar las bolsitas de nicotina](/es/blog/how-to-quit-nicotine-pouches-zyn-on-velo) y el [timeline de abstinencia de ZYN y Velo día por día](/es/blog/zyn-and-velo-withdrawal-timeline-what-actually-happens-day-by-day) te dan el desglose específico para ese producto. Y si todavía no tienes claro en qué se diferencian ambos productos más allá de la abstinencia, el artículo [snus vs bolsitas de nicotina](/es/blog/snus-vs-nicotine-pouches-what-is-the-difference) cubre esa comparación completa.
 

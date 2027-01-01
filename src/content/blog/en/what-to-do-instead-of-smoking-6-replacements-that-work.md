@@ -2,6 +2,7 @@
 title: "What to Do Instead of Smoking: 6 Replacements That Actually Work"
 description: "Your hand drifts to your pocket before you even realize it. Quitting isn't just about nicotine, it's about the hundred tiny habits built around it."
 publishDate: 2026-09-11
+updatedDate: 2027-01-01
 lang: en
 draft: false
 heroImage: /images/blog/what-to-do-instead-of-smoking-6-replacements-that-work.svg
@@ -24,11 +25,11 @@ If you've relied on pouches or vapes rather than cigarettes, the same logic on d
 
 ## Is medication a better replacement than NRT?
 
-For some people, yes. A 2023 Cochrane review found that nicotine e-cigarettes, varenicline, and cytisine are currently the most effective tools for helping smokers stay quit long-term (six months or more). A peer-reviewed study of smoking cessation clinic outcomes found quit rates of 52.8% for NRT, 32.5% for varenicline, and 23% for bupropion, though these numbers vary depending on how the studies define success and follow-up length. The real takeaway isn't which single option "wins," it's that combining a medication or NRT with behavioral support gives the best odds, according to Cochrane, 2023.
+For some people, yes. A 2023 Cochrane review of more than 300 trials found that varenicline, cytisine and nicotine e-cigarettes help the most (Lindson et al., 2023). Out of every 100 people who try, about 7 to 8 more succeed than with no aid. With a patch alone it is about 2 more, with gum or lozenges about 3, with bupropion about 3. A patch combined with gum comes close to the top group. Your doctor can tell you whether varenicline or cytisine suits you.
 
 ## Can moving your body actually replace a craving?
 
-There's no research figure to quote here, but the mechanism makes sense on its own terms: a craving is a wave, not a constant, and it tends to peak and fade within minutes. Doing something physical, a walk around the block, stairs, even just standing up and stretching, gives that wave somewhere to go besides your mouth. This won't replace nicotine's chemical effect, but it interrupts the automatic reach for a cigarette long enough for the urge to pass.
+Yes, for a while. Short bursts of exercise cut the urge to smoke for up to 30 minutes (Roberts et al., 2012). A brisk walk around the block, a few flights of stairs or some squats will do. It won't replace nicotine, but an urge usually passes in three to five minutes, so that is plenty of time.
 
 ## What do I do about the cravings in my head, not just my hands?
 
