@@ -1,9 +1,9 @@
 ---
 title: "Nicotine Patch, Gum or Lozenge: Which One Actually Works?"
 description: "Patch, gum and lozenge work about equally well alone. A patch plus gum or lozenge works better. What trials show, which strength to pick and common mistakes."
-publishDate: 2026-12-15
+publishDate: 2027-01-01
 lang: en
-draft: true
+draft: false
 heroImage: /images/blog/patch-gum-or-lozenge-which-nicotine-replacement-actually-works.svg
 cluster: G
 ---

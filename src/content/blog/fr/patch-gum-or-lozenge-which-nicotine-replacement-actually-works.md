@@ -1,9 +1,9 @@
 ---
 title: "Patch, gomme ou pastille à la nicotine : lequel marche vraiment pour arrêter de fumer ?"
 description: "Seuls, le patch, la gomme et la pastille à la nicotine se valent. Ensemble, ils marchent mieux. Ce que disent les essais, le bon dosage et les erreurs."
-publishDate: 2026-12-15
+publishDate: 2027-01-01
 lang: fr
-draft: true
+draft: false
 heroImage: /images/blog/patch-gum-or-lozenge-which-nicotine-replacement-actually-works.svg
 cluster: G
 ---

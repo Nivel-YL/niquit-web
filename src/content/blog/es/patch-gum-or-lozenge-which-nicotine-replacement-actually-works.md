@@ -1,9 +1,9 @@
 ---
 title: "Parche, chicle o pastilla de nicotina: ¿cuál funciona de verdad para dejar de fumar?"
 description: "Por separado, el parche, el chicle y la pastilla de nicotina funcionan casi igual. El parche junto con chicle o pastilla funciona mejor. Dosis y errores."
-publishDate: 2026-12-15
+publishDate: 2027-01-01
 lang: es
-draft: true
+draft: false
 heroImage: /images/blog/patch-gum-or-lozenge-which-nicotine-replacement-actually-works.svg
 cluster: G
 ---

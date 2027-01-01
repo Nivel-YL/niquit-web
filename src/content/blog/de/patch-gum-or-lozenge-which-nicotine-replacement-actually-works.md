@@ -1,9 +1,9 @@
 ---
 title: "Nikotinpflaster, Kaugummi oder Lutschtablette: Was hilft wirklich beim Aufhören?"
 description: "Pflaster, Kaugummi und Lutschtabletten wirken einzeln etwa gleich gut, in Kombination besser. Was Studien zeigen, welche Stärke passt und typische Fehler."
-publishDate: 2026-12-15
+publishDate: 2027-01-01
 lang: de
-draft: true
+draft: false
 heroImage: /images/blog/patch-gum-or-lozenge-which-nicotine-replacement-actually-works.svg
 cluster: G
 ---

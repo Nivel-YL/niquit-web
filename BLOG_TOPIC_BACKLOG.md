@@ -562,8 +562,13 @@ topics:
 - id: G-06
   title_en: Patch, gum or lozenge, which nicotine replacement actually works
   cluster: G
-  status: approved
-  published: {}
+  status: published
+  published:
+    en: '2027-01-01'
+    ru: '2027-01-01'
+    de: '2027-01-01'
+    es: '2027-01-01'
+    fr: '2027-01-01'
 - id: B-06
   title_en: Vaping withdrawal symptoms and timeline, what to expect
   cluster: B

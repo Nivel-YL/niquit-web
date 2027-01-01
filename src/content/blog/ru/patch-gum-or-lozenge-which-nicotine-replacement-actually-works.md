@@ -1,9 +1,9 @@
 ---
 title: "Никотиновый пластырь, жвачка или леденцы: что реально помогает бросить курить"
 description: "Пластырь, жвачка и леденцы по отдельности работают почти одинаково, а пластырь вместе с жвачкой или леденцами - лучше. Что показали исследования."
-publishDate: 2026-12-15
+publishDate: 2027-01-01
 lang: ru
-draft: true
+draft: false
 heroImage: /images/blog/patch-gum-or-lozenge-which-nicotine-replacement-actually-works.svg
 cluster: G
 ---
