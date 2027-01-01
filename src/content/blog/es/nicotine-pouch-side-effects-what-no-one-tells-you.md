@@ -2,7 +2,7 @@
 title: "Efectos secundarios de las bolsitas de nicotina que nadie te cuenta"
 description: "Las bolsitas de nicotina no son tan inofensivas como parecen. Descubre qué le pasa realmente a tu cuerpo y por qué crecen tan rápido entre los jóvenes."
 publishDate: 2026-07-10
-updatedDate: 2026-07-31
+updatedDate: 2027-01-01
 lang: es
 draft: false
 heroImage: /images/blog/nicotine-pouch-side-effects-what-no-one-tells-you.svg
@@ -11,7 +11,7 @@ cluster: A
 
 > Las bolsitas de nicotina no son tan inofensivas como parecen. Descubre qué le pasa realmente a tu cuerpo y por qué crecen tan rápido entre los jóvenes.
 
-Empezaste a usar bolsitas de nicotina porque pensabas que eran la opción "limpia". Sin humo, sin olor, sin miradas raras en el trabajo. Lo que probablemente nadie te dijo es que tu corazón puede acelerarse hasta 22,5 latidos por minuto después de una sola bolsita de 6 mg. Eso no es una exageración de marketing en contra: es un dato clínico real, y muchos usuarios lo sienten sin saber por qué.
+Empezaste a usar bolsitas de nicotina porque pensabas que eran la opción "limpia". Sin humo, sin olor, sin miradas raras en el trabajo. Lo que probablemente nadie te dijo es que una sola bolsita de 6 mg acelera el corazón unos 9 latidos por minuto. Con una de 14 mg son unos 18. Así lo midió un ensayo danés con 20 adultos sanos (Babaroudi et al., 2026).
 
 Las marcas venden estas bolsitas como una alternativa "moderna" al tabaco. Lo que no aparece en la etiqueta es la lista completa de lo que le pasa a tu cuerpo cuando las usas todos los días.
 
