@@ -1,6 +1,6 @@
 ---
 title: "Wie viel Nikotin steckt in einer Vape im Vergleich zu einer Zigarette?"
-description: "Ein JUUL-Pod enthält so viel Nikotin wie 18 Zigaretten, trotzdem kommt im Blut oft weniger an. Was die Zahlen auf der Flasche wirklich bedeuten."
+description: "Eine Zigarette liefert dem Körper 1 bis 1,5 mg Nikotin, ein starker Pod so viel wie eine Schachtel. So rechnest du aus, was deine Vape dir gibt."
 publishDate: 2026-12-15
 lang: de
 draft: true
@@ -8,34 +8,60 @@ heroImage: /images/blog/how-much-nicotine-is-in-a-vape-compared-to-a-cigarette.s
 cluster: B
 ---
 
-> Ein JUUL-Pod enthält so viel Nikotin wie 18 Zigaretten, trotzdem kommt im Blut oft weniger an. Was die Zahlen auf der Flasche wirklich bedeuten.
+Wie viel Nikotin in einer Vape steckt, im Vergleich zu einer Zigarette, hängt von zwei Dingen ab: wie stark das Liquid ist und wie viel du davon verbrauchst. Eine Zigarette liefert deinem Körper etwa 1 bis 1,5 mg Nikotin. Ein starker Pod kann insgesamt auf ungefähr eine Schachtel kommen. Der Unterschied: Eine Zigarette ist irgendwann zu Ende, eine Vape nicht.
 
-Ein JUUL-Pod mit 59 mg Nikotin pro Milliliter liefert bei regelmäßigen Nutzern eine Nikotindosis, die etwa 18 Zigaretten entspricht, so eine Analyse im Fachjournal ACS Chemical Research and Toxicology aus dem Jahr 2024. Klingt dramatisch. Und trotzdem ist die Frage, wie viel Nikotin in einer Vape im Vergleich zu einer Zigarette steckt, komplizierter, als diese eine Zahl vermuten lässt. Denn was auf dem Pod draufsteht und was tatsächlich in deinem Blut landet, sind zwei völlig verschiedene Dinge.
+## Wie viel Nikotin hat eine Zigarette?
+
+Im Tabak einer Zigarette stecken etwa 10 bis 14 mg Nikotin, im Blut kommen aber nur 1 bis 1,5 mg an (Benowitz et al., 2009). Der Rest verbrennt, verfliegt oder bleibt im Stummel. Für einen fairen Vergleich zählt also, was ankommt: bei 20 Zigaretten rund 20 bis 30 mg.
+
+## Wie viel Nikotin ist in einem Pod oder im Liquid?
+
+Das steht auf der Packung, wenn du Stärke mal Menge rechnest:
+
+- 2 ml mit 20 mg/ml, dem Höchstwert in der EU: 40 mg im Liquid
+- 2 ml mit 50 mg/ml, in den USA üblich: 100 mg
+- 10 ml mit 6 mg/ml, eine Flasche zum Nachfüllen: 60 mg
+
+So viel ist im Liquid, nicht in dir. Ein Teil bleibt im Gerät, einen Teil atmest du wieder aus.
+
+Am besten untersucht ist der JUUL-Pod. Unabhängige Labore fanden darin 39 bis 48 mg Nikotin. Bei 200 Zügen gehen je nach Studie 14 bis 33 mg in den Dampf über, umgerechnet 13 bis 30 Zigaretten. Als Raucher für fünf Tage auf JUUL umstiegen, entsprach ein Pod etwa 18 Zigaretten (Prochaska et al., 2022). "Ungefähr eine Schachtel, mit großen Schwankungen" trifft es also gut.
+
+Steht auf der Packung eine Prozentzahl, nimm sie mal zehn: 2 Prozent sind etwa 20 mg/ml, 5 Prozent etwa 50 mg/ml.
 
 ## Hat eine Vape wirklich mehr Nikotin als eine Zigarette?
 
-Rein rechnerisch: oft ja, in der Aufnahme: meistens nein. Eine einzelne Zigarette setzt beim Abbrennen zwischen 1,54 und 2,0 mg Nikotin frei, wie eine Untersuchung bei PubMed/NIH aus dem Jahr 2017 zeigt. E-Zigaretten mit niedriger Konzentration, also 6 bis 14 mg/mL, liefern bei zehn Zügen nur 0,21 bis 0,42 mg, deutlich weniger also. Erst bei sehr starken Liquids ab 37 mg/mL erreichen zehn Züge rund 2,5 mg, vergleichbar mit einer Zigarette.
+Pro Session meistens weniger. Über den Tag kann es leicht mehr werden.
 
-Das Verwirrende: Die meisten im Handel erhältlichen Liquids liegen laut einer Erhebung der National Academies of Sciences, Engineering, and Medicine aus dem Jahr 2018 im Schnitt bei 17,6 mg/ml, mit einer Spanne von 9 bis 24 mg/ml. Rechnerisch könnte das also durchaus mit einer Zigarette mithalten. Ob es das tatsächlich tut, hängt aber von etwas ab, das auf keiner Verpackung steht: wie dein Körper das Nikotin aufnimmt.
+In einer Laborstudie nahmen die Teilnehmer jeweils 10 Züge. Nach der eigenen Zigarette stieg der Nikotinwert im Blut auf etwa 20 ng/ml, nach der JUUL auf etwa 10 (Maloney et al., 2020). Ältere Geräte mit schwächerem Liquid schafften nach fünf Minuten nur ein Drittel bis ein Viertel einer Zigarette (Farsalinos et al., 2014).
 
-## Warum fühlt sich Vapen trotzdem schwächer an als eine Zigarette?
+Mit der Übung ändert sich das. Mit demselben Gerät und demselben Liquid kamen geübte Dampfer nach 10 Zügen auf 17,9 ng/ml, Anfänger nur auf 6,9 (Hiler et al., 2017). Deine Züge werden mit der Zeit länger, ohne dass du es merkst. Eine Vape, die dir in der ersten Woche schwach vorkam, kann nach ein paar Monaten mit einer Zigarette mithalten, obwohl auf der Packung dieselbe Zahl steht.
 
-Weil die Aufnahme ein anderer Prozess ist. Eine Zigarette verbrennt Tabak bei hoher Temperatur, das Nikotin gelangt über die Lunge extrem schnell ins Blut. Schon nach vier Minuten misst man arterielle Nikotinkonzentrationen von rund 49 ng/ml, so eine Studie bei PubMed/NIH aus dem Jahr 1999. Beim Dampfen läuft die Aufnahme größtenteils über die Mundschleimhaut, langsamer und weniger effizient.
+## Warum knallt eine Zigarette mehr als eine Vape?
 
-Eine Untersuchung aus Nature von 2014 fand, dass E-Zigaretten nach fünf Minuten Gebrauch nur ein Drittel bis ein Viertel der Nikotinmenge liefern, die eine Zigarette im selben Zeitraum abgibt. Selbst bei erfahrenen Vapern, die ihr Gerät seit Jahren nutzen, blieb der Plasmanikotinspiegel nach fünf Minuten unter dem Wert nach einer Zigarette, bestätigt eine Studie bei PubMed/NIH aus dem Jahr 2015.
+Es geht um Tempo und Dosis. Bei beiden kommt das Nikotin über die Lunge, beide wirken also in Minuten. Nach dem Dampfen ist der Höchstwert im Blut in 2 bis 5 Minuten erreicht, und der Körper behält rund 94 Prozent des eingeatmeten Nikotins (St. Helen et al., 2016). In einer Zigarette steckt aber mehr Nikotin pro Zug. Der Wert steigt steiler, und je steiler er steigt, desto stärker der Kick.
 
-Über längere Zeiträume gleicht sich das etwas an. In einer Studie im Journal of Psychopharmacology (Springer, 2016) lagen die Plasmakonzentrationen nach einer Zigarette bei 15 bis 20 ng/ml, nach einer Stunde freiem Dampfen bei bis zu 14 bis 16 ng/ml, also fast gleichauf. Es kommt eben darauf an, wie viel Zeit man sich nimmt und wie man zieht.
-
-## Wie viel Nikotin nimmt mein Körper beim Dampfen tatsächlich auf?
-
-Mehr, als man vielleicht denkt, wenn man es mit bedacht benutzt. Vapende Personen behalten laut einer im Lancet veröffentlichten Studie zur sekundären Nikotinaufnahme (2024) mehr als 99 % des eingeatmeten Nikotins im Körper, kaum etwas geht beim Ausatmen verloren. Und mit stärkeren Geräten lässt sich die Dosis einer Zigarette durchaus erreichen: Zehn Züge an einem 36 mg/ml Pod mit 3,3-Volt-Akku liefern eine Nikotinmenge, die zehn Zügen einer klassischen Zigarette entspricht oder sie sogar übertrifft, so eine Studie im Fachjournal Nicotine & Tobacco Research aus dem Jahr 2016.
-
-Bei einer 90-minütigen freien Dampfsession mit dem eigenen Gerät und einer durchschnittlichen Liquidstärke von 9,4 mg/ml erreichten erfahrene Nutzer einen maximalen Plasmawert von 12,8 ng/ml, vergleichbar mit einer Zigarette, zeigt eine Studie bei PubMed/NIH aus dem Jahr 2016. Wer also lange und oft zieht, gleicht die langsamere Aufnahme locker aus. Das erklärt auch, warum manche Menschen beim Umstieg von der Zigarette auf die Vape am Ende mehr Nikotin konsumieren, nicht weniger. Mehr dazu, warum Vapen eine eigene, oft unterschätzte Form von Abhängigkeit erzeugt, findest du in unserem Artikel darüber, [wie schnell Vapen süchtig machen kann](/de/blog/how-fast-can-vaping-become-an-addiction).
+Deshalb dampfen viele nach dem Umstieg fast ununterbrochen. Was an Wucht fehlt, holen sie über die Häufigkeit rein.
 
 ## Stimmt die Angabe auf der Flasche überhaupt?
 
-Nicht immer. Eine Analyse bei PubMed/NIH aus dem Jahr 2018 fand bei Liquids, die mit 18 mg/mL deklariert waren, tatsächliche Werte zwischen 11,6 und 27,4 mg/mL, also bis zu 35 % weniger oder 52 % mehr als angegeben. Noch auffälliger: Bei Liquids, die als „0 mg/mL“, also nikotinfrei, verkauft wurden, enthielten 91,4 % der getesteten Proben trotzdem Nikotin, in einer Spanne von 0 bis 23,9 mg/ml, so dieselbe Untersuchung. Wer also glaubt, mit einem nikotinfreien Liquid komplett auszusteigen, dampft womöglich trotzdem Nikotin, ohne es zu wissen.
+Meistens, aber nicht immer. Bei einem Test von 91 Liquids aus den USA, Südkorea und Polen lag etwa jedes fünfte um mehr als 20 Prozent neben der angegebenen Stärke, und in manchen "nikotinfreien" fanden sich Spuren (Goniewicz et al., 2015). In der EU ist die Kennzeichnung seit den strengeren Regeln besser geworden.
 
-Interessant ist auch der Vergleich mit anderen Alternativen. Das Tabakerhitzungssystem IQOS liefert über 30 Minuten nur etwa halb so viel Nikotin wie eine Zigarette und bei freiem Gebrauch nach nächtlicher Abstinenz sogar weniger als Zigaretten und JUUL, zeigt eine Studie bei PubMed/NIH aus dem Jahr 2022. Dafür enthält der Dampf von E-Zigaretten im Verhältnis zur Nikotinmenge deutlich mehr Nicotyrin als Zigarettenrauch, ein Nebenprodukt, das die Wirkung von Nikotin im Körper verstärken kann, so eine Untersuchung bei PubMed/NIH aus dem Jahr 2019.
+Mindestens so wichtig wie die Zahl ist das Gerät. Im Labor schwankte die Nikotinabgabe je nach Leistung, Liquid und Zugdauer um mehr als das 50-Fache (Talih et al., 2015). Mehr Watt heißt mehr Dosis.
 
-Am Ende bleibt die ehrliche Antwort: Es gibt keine einzelne Zahl, die „die Vape“ mit „der Zigarette“ vergleicht. Die Konzentration auf dem Label, das Gerät, die Zugtechnik und wie lange du dampfst, verändern das Ergebnis jedes Mal neu. Wenn du gerade versuchst herauszufinden, ob dein eigener Konsum eigentlich schon außer Kontrolle geraten ist, lohnt sich ein Blick in unseren Leitfaden dazu, [ob du bereits von Vapes abhängig bist](/de/blog/are-you-addicted-to-vaping-signs-and-science). Und falls du gerade überlegst aufzuhören, findest du einen realistischen Einstieg in unserem Artikel über [das Aufhören mit dem Dampfen Schritt für Schritt](/de/blog/how-to-quit-vaping-a-realistic-step-by-step-guide). Wer gleichzeitig mit Pouches zu tun hat, findet die passenden Zahlen dazu in unserem Vergleich, [wie viel Nikotin tatsächlich in einem Pouch steckt](/de/blog/how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette).
+## Wie rechnest du deine eigene Menge aus?
+
+Vergiss die Züge und zähl das Liquid. Schreib eine normale Woche lang auf, wie viele Pods oder Milliliter du verbrauchst. Dann:
+
+1. Milliliter pro Tag × mg/ml = Milligramm Nikotin im Liquid pro Tag.
+2. Nimm davon etwa die Hälfte. Das ist eine vorsichtige Schätzung dafür, was im Dampf landet.
+3. Teil das durch 1 bis 1,5, und du hast eine grobe Zahl an Zigaretten.
+
+Ein Beispiel: Ein 2-ml-Pod mit 20 mg/ml reicht dir zwei Tage. Das sind 20 mg im Liquid pro Tag, etwa 10 mg im Dampf, also grob 7 bis 10 Zigaretten. Laborgenau ist das nicht, aber besser als Raten.
+
+## Was heißt das, wenn du aufhören willst?
+
+Eine Vape hat kein natürliches Ende. Eine Zigarette ist nach ein paar Minuten aus, die Schachtel wird leer, und zum Rauchen musst du vor die Tür. Die Vape liegt die ganze Zeit in deiner Hand. Das ist ein großer Teil der Antwort darauf, [warum Einweg-Vapes so schwer loszuwerden sind](/de/blog/why-disposable-vapes-are-so-hard-to-quit).
+
+Willst du schrittweise runter, senk zuerst die Stärke und behalte die Milliliter im Blick. Bei schwächerem Liquid dampfen viele nämlich mehr. Steigt der Verbrauch, hast du nichts gewonnen. Willst du lieber auf einen Schlag aufhören, findest du hier [einen realistischen Plan](/de/blog/how-to-quit-vaping-a-realistic-step-by-step-guide) und [was dich beim Vaping-Entzug erwartet](/de/blog/vaping-withdrawal-symptoms-and-timeline-what-to-expect).
+
+Und schließ aus dem Vergleich mit der Schachtel nicht, dass Dampfen genauso gefährlich ist wie Rauchen. Beim Nikotin kann eine Vape mithalten. Teer und Kohlenmonoxid aus verbranntem Tabak liefert sie nicht.

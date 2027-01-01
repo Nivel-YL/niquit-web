@@ -1,6 +1,6 @@
 ---
-title: "Patch, gum or lozenge: which nicotine replacement actually works?"
-description: "Patch, gum or lozenge: the research shows real differences in quit rates, weight gain and dosing. Here's what actually works."
+title: "Nicotine Patch, Gum or Lozenge: Which One Actually Works?"
+description: "Patch, gum and lozenge work about equally well alone. A patch plus gum or lozenge works better. What trials show, which strength to pick and common mistakes."
 publishDate: 2026-12-15
 lang: en
 draft: true
@@ -8,38 +8,56 @@ heroImage: /images/blog/patch-gum-or-lozenge-which-nicotine-replacement-actually
 cluster: G
 ---
 
-> Patch, gum or lozenge: the research shows real differences in quit rates, weight gain and dosing. Here's what actually works.
+Nicotine patch, gum or lozenge: on their own, they work about equally well. The bigger win comes from combining them, a patch for the whole day plus gum or lozenges for the bad moments. That is the clearest result in decades of research, and plenty of people still pick just one product and wonder why it is not enough.
 
-Stand in the pharmacy aisle long enough and you'll start doubting all three. Patch, gum, lozenge, they all promise the same thing: less craving, more chance of quitting. But they don't work the same way, and the research on patch, gum or lozenge for nicotine replacement shows real differences in how much they help, who they help, and what side effects come with them.
+## Do nicotine patches, gum and lozenges really work?
 
-The short answer: all three roughly double your odds of quitting compared to doing nothing, according to a review of randomized trials by Nicotinell (2007). The longer answer depends on how dependent you are, whether weight gain worries you, and whether you're willing to combine two products instead of relying on one.
+Yes. A Cochrane review (2018) of 133 trials with 64,640 people found that nicotine replacement raises the chance of quitting by 50 to 60 percent compared with a placebo or no product. By type, the increase was about 49 percent for gum, 52 percent for lozenges and 64 percent for patches. Those numbers are close enough that the review does not name a winner.
 
-## Does the nicotine patch work better than gum or lozenge?
+Now the honest part. A better chance is still not a guarantee. In a trial of patches bought without a prescription, 8.7 percent of people on the patch were smoke-free after six months, against 4.3 percent on a placebo (Hays et al., 1999). Twice as many, and still a minority. If a patch did not work for you once, you have plenty of company, and it says nothing about your willpower.
 
-Not clearly, and that's the honest answer. A 2010 trial by Schnoll et al., published in Drug and Alcohol Dependence, found a trend toward higher quit rates with the patch versus the lozenge: 24.3% versus 18.7% at end of treatment, and 15.6% versus 10.9% at six months. But the difference wasn't statistically significant (p = .10 in both cases), which means it could easily be chance.
+## Is the patch better than gum or lozenges?
 
-Where the patch does show solid evidence is in heavier smokers. A secondary analysis published in the Journal of Substance Abuse Treatment (2005) found the patch significantly outperformed placebo even in highly dependent smokers, and both the patch and lozenge significantly increased six-month abstinence in people smoking 40 or more cigarettes a day. The original 1991 New England Journal of Medicine trial on the patch is still one of the most cited: 53% of patch users stayed smoke-free at six weeks versus 17% on placebo. At 52 weeks the numbers dropped to 11% versus 2%, which tells you something important: short-term success and long-term success are very different things, and no single product guarantees the second one.
+Not clearly. When Cochrane (2023) compared patches directly with fast-acting forms in eight studies, long-term quit rates were similar. One trial with 642 smokers had the patch slightly ahead of the lozenge after six months, 15.6 against 10.9 percent, but the difference could have been chance (Schnoll et al., 2010).
 
-A 1999 study by Hays et al. published in the American Journal of Public Health on over-the-counter patches found similar patterns: 16.8% quit at week 6 versus 9.6% on placebo, narrowing to 8.7% versus 4.3% by week 24. Across the research, nicotine replacement in general lands at roughly double the quit rate of placebo, according to the Cochrane systematic review by Silagy et al.
+What that trial did show is that preference matters: people who wanted the patch did better on the patch. So pick by how you smoke.
 
-## Is lozenge or gum better for quitting smoking?
+- **Patch:** steady background nicotine, one thing to remember per day, nothing for a sudden craving. Good if you smoke evenly through the day.
+- **Gum:** works on demand and keeps your mouth busy. You have to learn the technique, and it is hard on dental work.
+- **Lozenge:** works on demand, no chewing, easy to use in a meeting.
 
-Here the data gets more specific.  The same study found something smokers rarely hear about before they decide: gum users gained more than twice the weight of lozenge users during the quit attempt, 8.4 pounds versus 3.0 pounds. The researchers' conclusion was blunt: gum and lozenge work about equally well overall, but if weight gain is what's keeping you from trying to quit, the lozenge is the better bet.
+## What is the difference between nicotine gum and lozenges?
 
-Part of the reason may be dosing. A 2002 study in Archives of Internal Medicine by Shiffman et al. found that lozenges deliver 25% to 27% more nicotine than gum at the same strength, because gum retains some nicotine inside it while lozenges dissolve completely and release their full dose. A 2002 study in Archives of Internal Medicine by Shiffman et al. found that for highly dependent smokers, 2-mg gum performs about as well as placebo, while the 4-mg dose significantly improves outcomes. The 4-mg dose is what actually moves the needle for heavy users. If you've been chewing 2-mg gum and wondering why cravings keep winning, this might be your answer.
+Mostly comfort. The lozenge delivers about 25 percent more nicotine than gum of the same strength, probably because some always stays behind in the gum (Choi et al., 2003). In the one trial that compared them directly, with 408 people, 15.1 percent quit on lozenges and 11.3 percent on gum at eight weeks, a gap too small to call (Pack et al., 2008). Lozenge users had gained less weight at that point, but by six months the difference was gone.
 
-For lighter smokers, the choice may matter less. A small 2023 pilot study in the Journal of Smoking Cessation found no significant difference between lozenge and gum in relieving acute cue-triggered cravings among low-dependence smokers.
+## Can you use a nicotine patch and gum together?
 
-## Should I combine nicotine replacement products instead of choosing one?
+Yes, and this is the option with the strongest evidence. In Cochrane's 2023 review, 16 studies with 12,169 people showed that a patch plus a fast-acting form raises long-term success by about 27 percent compared with one product alone.
 
-This is where the research is most consistent, and most underused. A 2023 Cochrane systematic review by Theodoulou et al. found that combining treatments, like patch plus gum or patch plus lozenge, improves efficacy by 15% to 36% compared to using one product alone.
+Two large American trials show what that looks like after six months:
 
-The numbers back this up directly. In a study by Piper et al. (2009), six-month abstinence rates came out to 40.1% for patch plus lozenge combined, versus 34.4% for patch alone and 33.5% for lozenge alone. A 2023 Cochrane systematic review by Theodoulou et al. found significantly more people quit using patch plus gum than patch alone.
+- **With counselling (Piper et al., 2009):** 40.1% on patch plus lozenge, 34.4% on the patch alone, 33.5% on the lozenge alone
+- **In ordinary clinics (Smith et al., 2009):** 26.9% on patch plus lozenge, 17.7% on the patch alone, 19.9% on the lozenge alone
 
-The logic makes sense once you think about it: the patch gives you a steady background level of nicotine all day, smoothing out the baseline craving. Gum or lozenge gives you a fast burst when a specific urge hits, like after a meal or during a stressful call. One product handles the slow leak, the other handles the sudden spike. Relying on just one is like trying to put out a fire with only a slow drip.
+The logic is simple. The patch keeps withdrawal down all day. The gum or lozenge handles the coffee, the phone call, the argument. Follow the leaflet for each product, never wear two patches at once unless a doctor told you to, and ask a pharmacist if you are not sure about the doses.
 
-## What this actually means for choosing one
+## Which strength should you choose?
 
-There's no single winner here, and anyone who tells you otherwise is skipping the fine print. If you're a heavy smoker, the patch has the strongest evidence behind it for your situation. If weight gain is your biggest fear about quitting, the lozenge beats gum on that specific point. If you've tried 2-mg gum and felt nothing, you may have been underdosed rather than failed by the method. And if you're serious about the odds, the research keeps pointing to combination rather than a solo product.
+The usual rule for gum and lozenges is your first cigarette of the day. If you light up within 30 minutes of waking, use 4 mg. If later, 2 mg (MedlinePlus). It matters: Cochrane found high-certainty evidence that 4 mg gum works better than 2 mg gum. A 21 mg patch also beat a 14 mg one.
 
-Keep in mind too that these numbers come mostly from controlled trials, and real-world results tend to be more modest, as indicated by real-world evidence analyses comparing Cochrane's controlled trial findings with observational data. NRT isn't a replacement for dealing with the habits and triggers around smoking, something covered in more depth in [what to do instead of smoking: 6 replacements that work](/blog/what-to-do-instead-of-smoking-6-replacements-that-work). If you're in the first days of quitting and want to know what to expect physically, [the first 72 hours without nicotine](/blog/the-first-72-hours-without-nicotine-a-survival-guide) walks through it hour by hour. And if you're trying to figure out which tool, including an app, actually fits your situation, [this honest comparison](/blog/how-to-choose-a-quit-nicotine-app-an-honest-comparison) is worth reading before you commit to anything.
+Heavy smokers are not a lost cause here. In a trial of lozenges with 1,818 people, 48.7 percent of the most dependent smokers were smoke-free after six weeks on 4 mg, against 20.8 percent on a placebo (Shiffman et al., 2002).
+
+## Why does nicotine replacement fail so often?
+
+Usually because of how it is used:
+
+- **Chewing gum like gum.** Chew until it tingles, park it in your cheek, wait about a minute, repeat for 30 minutes. Constant chewing sends nicotine to your stomach and gives you hiccups.
+- **Too little.** For the first six weeks the advice is at least nine pieces of gum or nine lozenges a day (MedlinePlus). Two or three often do not add up to a useful dose.
+- **Eating or drinking around it.** Leave 15 minutes before and nothing during.
+- **Stopping too soon.** Gum and lozenges are meant for about 12 weeks. Stopping in week two, when you feel fine, is how people end up back at the shop.
+
+If you are pregnant, have heart disease or have had a recent heart attack, talk to a doctor first.
+
+## What it cannot do
+
+Nicotine replacement takes the edge off the physical part. It does nothing about the cigarette after dinner, because that one is about dinner. You need a plan for those moments too: start with [finding your smoking triggers](/blog/smoking-triggers-how-to-identify-yours-and-break-the-loop), and if you are choosing between gum and pouches, here is [how they compare](/blog/nicotine-gum-versus-pouches-which-one-actually-helps-you-quit). If you have tried all this before, read [how to quit when nothing has worked](/blog/how-to-quit-smoking-when-nothing-has-worked-before).

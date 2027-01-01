@@ -1,6 +1,6 @@
 ---
-title: "Ist Shisha schädlich für die Gesundheit? Nikotin im Vergleich zur Zigarette"
-description: "Shisha gilt als sanfte Alternative zur Zigarette. Fakten zu Nikotin, Giftstoffen und wie du wirklich davon loskommst."
+title: "Ist Shisha schädlich? Shisha und Zigarette im Vergleich, Nikotin und wie du aufhörst"
+description: "Ist Shisha schädlich? Eine Session bringt viel mehr Rauch als eine Zigarette, dazu Kohlenmonoxid. Was Studien zu Nikotin und Risiken zeigen."
 publishDate: 2026-12-15
 lang: de
 draft: true
@@ -8,46 +8,53 @@ heroImage: /images/blog/is-hookah-bad-for-you-nicotine-in-hookah-versus-cigarett
 cluster: D
 ---
 
-> Shisha gilt als sanfte Alternative zur Zigarette. Fakten zu Nikotin, Giftstoffen und wie du wirklich davon loskommst.
-
-Du sitzt mit Freunden in der Shisha-Bar, drei Stunden vergehen wie im Flug, und irgendwann fragst du dich: Ist Shisha eigentlich schädlich, oder ist das Rauchen durchs Wasser wirklich harmloser als eine Zigarette? Die kurze Antwort: Eine einzige Sitzung kann mehr Nikotin, Teer und Kohlenmonoxid liefern, als du denkst, teilweise mehr als eine ganze Schachtel Zigaretten.
+Ist Shisha schädlich? Ja. Das Wasser kühlt den Rauch, sauber macht es ihn nicht. In einer Session landet weit mehr Rauch in deiner Lunge als bei einer Zigarette, zusammen mit Nikotin, Teer und Kohlenmonoxid. Dass eine Shisha so schlimm ist wie hundert Zigaretten, stimmt so aber auch nicht. Woher die Zahl kommt, klären wir gleich.
 
 ## Ist Shisha schädlicher als Zigaretten?
 
-Das Wasser in der Shisha wirkt wie ein Filter, fühlt sich zumindest so an. Tatsächlich hält es kaum etwas zurück. Laut HealthyChildren.org, einer Plattform der American Academy of Pediatrics, entspricht eine einzige Shisha-Sitzung dem Rauchen von 100 oder mehr Zigaretten. Das liegt vor allem daran, wie lange so eine Sitzung dauert und wie tief dabei inhaliert wird.
+Eine Session gegen eine Zigarette: ja. Eine Auswertung von 17 Studien kam pro Session auf rund 74 Liter Rauch, bei einer Zigarette sind es 0,6 Liter (Primack et al., 2016). Auch Nikotin, Teer und Kohlenmonoxid lagen höher.
 
-Die Zahlen dazu schwanken je nach Studie, zeigen aber alle in dieselbe Richtung. Eine Untersuchung von Drozdogan aus dem Jahr 2026 kommt auf etwa das 11-fache an Kohlenmonoxid, das 25-fache an Teer und das 2,3-fache an Nikotin pro Shisha-Sitzung im Vergleich zu einer einzelnen Zigarette. MedicineNet nennt sogar noch höhere Werte: bis zu 36-mal mehr Teer, 15-mal mehr Kohlenmonoxid und 70 Prozent mehr Nikotin pro Sitzung. Die Weltgesundheitsorganisation weist laut MedicineNet zusätzlich darauf hin, dass eine Shisha-Sitzung die Raucher über einen viel längeren Zeitraum demselben Rauch aussetzt als eine Zigarette, mit teils höheren Konzentrationen derselben Giftstoffe.
+Daher stammt der Satz "eine Shisha ist wie 100 Zigaretten": 74 geteilt durch 0,6 ergibt etwas mehr als hundert. Verglichen wird damit aber die Rauchmenge, nicht der Schaden und nicht das Nikotin. Shisha-Rauch ist dünner, und niemand raucht zwanzig Shishas am Tag.
 
-Die Cleveland Clinic bestätigt 2025, dass Shisha-Rauch trotz der Wasserfilterung Nikotin, Kohlenmonoxid, Schwermetalle und krebserregende Stoffe enthält. Die Heizspiralen in modernen Shisha-Köpfen bestehen oft aus Metall und können laut derselben Quelle Schwermetallionen freisetzen, die Entzündungen und erhebliche Schäden in der Lunge verursachen. Dazu kommen laut HealthyChildren.org Stoffe wie Arsen, Selen, Quecksilber, Blei und Benzol, die während einer Sitzung gefährliche Konzentrationen erreichen können.
+Es kommt also darauf an, wie oft. Einmal im Monat ist weniger Belastung als eine Schachtel am Tag. Jeden Abend sieht es anders aus, wie die Nikotinwerte zeigen.
 
-## Wie viel Nikotin steckt in einer Shisha im Vergleich zur Zigarette?
+## Wie viel Nikotin hat eine Shisha im Vergleich zur Zigarette?
 
-Viele glauben, das Wasser würde das Nikotin herausfiltern. Stimmt nicht. Laut HealthyChildren.org bleiben über 95 Prozent des Nikotins im Rauch erhalten, die Wasserkammer filtert praktisch nichts davon heraus.
+Forscher haben gemessen, was im Körper ankommt. Eine Übersicht aus sechs Studien (Neergaard et al., 2007) ergab:
 
-Eine Metaanalyse von Primack und Kollegen, veröffentlicht 2016 in Public Health Reports, berechnete durchschnittlich 4,1 Milligramm inhaliertes Nikotin pro Shisha-Sitzung, gegenüber 1,8 Milligramm bei einer Zigarette. Das Nikotin selbst macht übrigens nicht krank im klassischen Sinn: Das MD Anderson Cancer Center stellt 2024 klar, dass Nikotin zwar abhängig macht, aber nicht direkt Krebs, COPD, Herzinfarkte oder Schlaganfälle verursacht. Das Problem ist der Rest, was beim Verbrennen von Tabak und Kohle zusätzlich entsteht.
+- Eine einzelne Session brachte Gelegenheitsrauchern so viel Nikotin wie etwa 2 Zigaretten an einem Tag.
+- Tägliches Shisha-Rauchen entsprach etwa 10 Zigaretten am Tag.
 
-Wer schon einmal versucht hat, von Nikotinpouches wegzukommen, kennt dieses Muster: Nicht das Produkt macht süchtig, sondern das Molekül dahinter. 
+Zehn am Tag, das ist richtiges Rauchen. Deshalb werden auch Leute gereizt und unruhig, die nie eine Zigarette angefasst haben, wenn die Shisha mal ausfällt. Wie viel es genau ist, hängt stark vom Tabak, vom Kopf, von der Kohle und von der Dauer ab.
 
-## Macht nikotinfreie Shisha einen Unterschied?
+## Filtert das Wasser den Rauch?
 
-Manche greifen zu nikotinfreiem Tabak, in der Annahme, damit sei das Problem gelöst. Laut Apollo247 produziert aber auch nikotinfreie Shisha beim Verbrennen schädliche Giftstoffe. Das Nikotin ist nur ein Teil des Risikos, nicht der einzige.
+Nicht so, dass es dir etwas bringt. Laut NHS enthält Shisha-Rauch wie Zigarettenrauch erhebliche Mengen krebserregender Stoffe und giftige Gase wie Kohlenmonoxid. Was sich ändert, ist das Gefühl: Kühler, weicher Rauch lässt sich tiefer und länger einatmen. Dadurch wirkt er harmlos, und du bekommst mehr ab.
 
-## Welche gesundheitlichen Risiken hat Shisha noch?
+## Welche gesundheitlichen Risiken hat Shisha?
 
-Eine Metaanalyse in Environmental Health and Preventive Medicine aus dem Jahr 2019 berechnete für Shisha-Raucher ein um 67 Prozent erhöhtes Risiko für Herzerkrankungen (Odds Ratio 1,67, 95-Prozent-Konfidenzintervall 1,25 bis 2,24). Dieselbe Studie zeigt, dass eine Shisha-Sitzung unmittelbar den systolischen Blutdruck, den mittleren arteriellen Druck und die Herzfrequenz erhöht. Der gekühlte Rauch fühlt sich angenehmer an, genau das führt aber laut derselben Quelle zu tieferem Inhalieren und verstärkt dadurch die Nebenwirkungen.
+**Kohlenmonoxid, noch am selben Abend.** Die Kohle glüht die ganze Zeit und setzt Kohlenmonoxid frei, das im Blut den Sauerstoff verdrängt. Eine Übersicht von 2026 hat 68 akute Vergiftungen nach Shisha gesammelt. Am häufigsten waren Ohnmacht, Kopfschmerzen, Schwindel und Übelkeit. Es passierte schon nach einer Stunde, auch draußen und sogar bei Leuten, die nur danebensaßen. Wenn jemand am Tisch heftige Kopfschmerzen bekommt, benommen ist oder umkippt: raus an die frische Luft und den Notruf wählen. Das ist kein "zu starker Tabak".
 
-Es gab auch wiederholt Fälle von Kohlenmonoxidvergiftungen durch Shisha-Gebrauch, ebenfalls dokumentiert in dieser Studie. Die Cleveland Clinic ergänzt, dass die ölbasierten Aromastoffe in Shisha-Tabak besonders entzündungsfördernd wirken und die kleinen Atemwege in der Lunge schädigen.
+**Das Herz, über Jahre.** Schon während der Session steigen Puls und Blutdruck, und bei regelmäßigen Rauchern sind Blutfette und Blutzucker schlechter als bei Nichtrauchern (Al Ali et al., 2020). Die American Heart Association bringt jahrelanges Shisha-Rauchen mit einem höheren Risiko für die koronare Herzkrankheit in Verbindung. Wie groß es ist, wird noch untersucht: In einer kleinen Auswertung von drei Studien war es bei mehr als etwa 40 bis 50 Sessions im Jahr rund doppelt so hoch wie bei Leuten, die seltener rauchten (Morovatdar et al., 2021).
 
-Dazu kommt ein soziales Risiko, das oft übersehen wird: Beim gemeinsamen Mundstück können laut HealthyChildren.org Krankheiten von Herpes bis Grippe übertragen werden, in schwereren Fällen wurden auch Tuberkulose und Hepatitis mit Shisha-Konsum in Verbindung gebracht. Für Kinder, die in Haushalten mit täglichem Shisha-Konsum aufwachsen, zeigt eine wissenschaftliche Stellungnahme der American Heart Association von 2018 deutlich erhöhte Werte von Nikotin-Abbauprodukten, krebserregenden Nitrosaminen und Acrolein im Urin, ein klares Zeichen für Passivrauch-Belastung.
+**Das Mundstück.** Wer es teilt, teilt Speichel und alles, was darin unterwegs ist. Nimm wenigstens dein eigenes.
 
-Eine CDC-Datenauswertung zeigt zudem: Junge Erwachsene, die Shisha rauchen, greifen laut HealthyChildren.org mehr als doppelt so oft zusätzlich zur Zigarette als Nichtraucher. Shisha bleibt selten die einzige Nikotinquelle. Eine Übersicht aus 2019, veröffentlicht bei NCBI/PubMed Central, fasst es so zusammen: Shisha-Nutzer sind denselben giftigen Verbindungen ausgesetzt wie Zigarettenraucher, nur in deutlich höheren Mengen, was zu schwereren gesundheitlichen Folgen führen kann.
+## Ist Shisha ohne Nikotin gesünder?
 
-## Wie schaffst du es, mit Shisha aufzuhören?
+Nur in einem Punkt: Das Nikotin fehlt. In einer Studie rauchten 31 Menschen die gleiche Sorte einmal mit und einmal ohne Tabak. Klar unterschieden hat sich nur das Nikotin. Teer, Kohlenmonoxid und andere Giftstoffe waren in beiden Fällen da (Shihadeh et al., 2012). Der Kohle ist egal, was im Kopf liegt.
 
-Belastbare Studien speziell zum Aufhören mit Shisha sind rar. Was aber gut erforscht ist: wie Nikotinentzug generell abläuft, unabhängig vom Produkt. Die körperlichen und psychischen Mechanismen hinter dem Verlangen nach Shisha unterscheiden sich kaum von denen bei Zigaretten oder Vapes.
+Als Schritt weg vom Nikotin hat das eine gewisse Logik. Als gesunde Alternative nicht.
 
-Fang damit an, deine Trigger zu erkennen: der wöchentliche Shisha-Abend mit Freunden, der Rückzugsort nach einem stressigen Tag, das Ritual selbst. Laut Truth Initiative ist der Versuch, mehrere Nikotinprodukte zu unterschiedlichen Zeiten aufzugeben, oft nicht erfolgreich, weil Dualnutzer zusätzliche Ressourcen und Unterstützung benötigen, um komplett rauchfrei zu werden.
+## Wie kannst du mit Shisha aufhören?
 
-Die ersten Tage sind meist die schwersten, körperlich wie mental. Laut der Cleveland Clinic beginnen Entzugssymptome vier bis 24 Stunden nach der letzten Nikotindosis, erreichen ihren Höhepunkt am zweiten oder dritten Tag und klingen über drei bis vier Wochen ab. Wer schon mal ein Produkt gegen ein anderes getauscht hat, zum Beispiel Zigaretten gegen Vapes, und sich trotzdem noch abhängig fühlt, 
+Mit Unterstützung klappt es besser als allein. Eine Cochrane-Übersicht (2023) hat fünf Studien mit 1.030 Menschen zusammengefasst: Mit richtiger Beratung war die Chance, von der Shisha loszukommen, etwa dreimal so hoch wie mit wenig oder gar keiner Hilfe. Die Datenlage ist allerdings noch dünn. Das hilft im Alltag:
 
-Die 72 Stunden nach der letzten Sitzung sind entscheidend, danach wird es spürbar leichter. Laut der Cleveland Clinic sind die 72 Stunden nach der letzten Sitzung entscheidend, danach wird es spürbar leichter.
+1. **Mach dir klar, womit du aufhörst.** Rauchst du täglich, ist es Nikotin. Dann fühlen sich die ersten Tage an wie ein [normaler Nikotinentzug](/de/blog/nicotine-withdrawal-symptoms-day-by-day-timeline): am schlimmsten in der ersten Woche, danach leichter.
+2. **Behalte den Abend, wechsle den Ort.** Shisha ist vor allem eine Sache unter Freunden. Triff im ersten Monat dieselben Leute dort, wo keine Pfeife auf dem Tisch steht.
+3. **Sag es, bevor du dich hinsetzt.** "Ich rauche heute nicht" geht an der Tür leicht. Mit dem Schlauch in der Hand nicht mehr.
+4. **Schaff die Shisha aus der Wohnung.** Bis sie läuft, dauert es eine Weile. Diese Zeit hilft dir nur, wenn keine Kohle im Schrank liegt.
+5. **Steig nicht auf eine Vape um.** So wird aus ein paar Abenden schnell der ganze Tag. Nimmst du schon mehreres, lies [wie du mit allem Nikotin gleichzeitig aufhörst](/de/blog/how-to-quit-all-nicotine-at-once-multi-product-addiction-guide).
+
+Wenn du täglich rauchst, frag in der Apotheke oder Praxis nach Nikotinersatz. Bei Zigaretten ist er viel besser untersucht als bei Shisha. Ein vernünftiger Versuch also, kein Versprechen.
+
+Am stärksten zieht dich wahrscheinlich gar nicht das Nikotin, sondern der Freitag mit Freunden. Das ist eine gute Nachricht, denn auf den Freitag kannst du dich vorbereiten. Fang damit an, [deine Auslöser zu finden](/de/blog/smoking-triggers-how-to-identify-yours-and-break-the-loop).

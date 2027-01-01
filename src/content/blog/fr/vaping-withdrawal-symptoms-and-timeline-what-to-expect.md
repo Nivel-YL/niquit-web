@@ -1,6 +1,6 @@
 ---
-title: "Symptômes de sevrage du vapotage : à quoi s'attendre, jour après jour"
-description: "Anxiété, insomnie, envies irrépressibles : les symptômes de sevrage du vapotage suivent une chronologie précise. Voici ce qui t'attend, heure par heure."
+title: "Symptômes de sevrage de la vape : à quoi s'attendre, jour après jour"
+description: "Le sevrage de la vape est le plus dur les trois premiers jours et passe en général en 2 à 4 semaines. Symptômes, évolution et quand demander de l'aide."
 publishDate: 2026-12-21
 lang: fr
 draft: true
@@ -8,54 +8,67 @@ heroImage: /images/blog/vaping-withdrawal-symptoms-and-timeline-what-to-expect.s
 cluster: B
 ---
 
-> Anxiété, insomnie, envies irrépressibles : les symptômes de sevrage du vapotage suivent une chronologie précise. Voici ce qui t'attend, heure par heure.
+Les symptômes de sevrage de la vape commencent au bout de quelques heures, sont en général les plus durs les trois premiers jours et disparaissent presque tous en deux à quatre semaines. Le plus courant : des envies, de l'irritabilité, de l'anxiété, du mal à se concentrer, un mauvais sommeil et plus d'appétit. C'est désagréable, sans danger pour la plupart des gens, et ça se prépare.
 
-Tu as éteint ta pod depuis trois heures et déjà, tu sens une tension monter dans la poitrine. Ce n'est pas dans ta tête. Les symptômes de sevrage du vapotage apparaissent en quelques heures seulement après la dernière bouffée, et ils suivent un schéma assez reconnaissable d'une personne à l'autre. Anxiété, irritabilité, difficulté à se concentrer, envie de manger plus que d'habitude : tout ça a une explication biologique, et surtout, une fin.
+## Quels sont les symptômes quand on arrête de vapoter ?
 
-On a déjà détaillé comment arrêter de vapoter étape par étape dans [ce guide](/fr/blog/how-to-quit-vaping-a-realistic-step-by-step-guide). Ici, on se concentre sur une question différente : qu'est-ce qui se passe réellement dans ton corps, jour après jour, et combien de temps ça dure.
+Les mêmes qu'avec la cigarette, puisque la substance est la même. L'Institut national du cancer américain (NCI) cite :
 
-## Pourquoi le sevrage commence si vite après la dernière vape ?
+- de fortes envies de nicotine
+- de l'irritabilité, de la colère, de la frustration
+- de l'anxiété, de l'agitation, le moral en baisse
+- du mal à se concentrer
+- des troubles du sommeil
+- plus faim que d'habitude
 
-La nicotine se fixe sur des récepteurs spécifiques du cerveau qui déclenchent une libération de dopamine, selon des travaux publiés sur PMC3188825 (NIH/NLM). C'est ce pic de dopamine qui crée la sensation de satisfaction après chaque bouffée. Le problème, c'est que dès que la nicotine quitte ton organisme, cette production chute brutalement.
+Certains ont aussi des rêves très intenses, des vertiges, une toux ou de la constipation (Hughes, 2007). Presque personne n'a tout à la fois et à pleine puissance.
 
-D'après le protocole d'essai clinique NIH NCT05367492 (2020), les symptômes de sevrage apparaissent dans les premières heures d'abstinence, atteignent leur pic entre 24 et 48 heures, et peuvent persister jusqu'à 4 semaines. Ce n'est pas un hasard si le deuxième jour est souvent décrit comme le plus dur : c'est exactement la fenêtre où ton cerveau tourne au ralenti niveau dopamine, pendant que ton corps réclame encore sa dose.
-
-Des études précliniques citées dans le protocole NIH NCT01511614 (2011) montrent que l'arrêt brutal de la nicotine réduit la libération de dopamine dans le noyau accumbens, une zone clé du circuit de récompense, et augmente le seuil nécessaire pour ressentir du plaisir. Concrètement : rien ne te paraît aussi satisfaisant qu'avant, pendant quelques jours. Une tasse de café, une série, un bon repas, tout semble un peu fade. C'est temporaire, mais sur le moment, ça peut être déstabilisant.
+Longtemps, ces listes venaient uniquement d'études sur des fumeurs. En 2020, on a enfin étudié des vapoteurs : 109 anciens fumeurs qui vapotaient tous les jours ont arrêté pendant six jours. Tous les symptômes classiques ont augmenté, un peu moins fort qu'après la cigarette, et environ la moitié a tenu la semaine entière. Une étude plus petite, avec 30 vapoteurs qui n'avaient jamais fumé, a retrouvé les mêmes symptômes en version légère.
 
 ## Combien de temps durent les symptômes de sevrage de la vape ?
 
-Voici la chronologie telle que documentée par le protocole NIH NCT05367492 (2020) :
+Un calendrier approximatif, d'après le NCI et ces études :
 
-Les premières heures : la nervosité s'installe, parfois accompagnée d'une envie physique difficile à ignorer. On a détaillé cette phase précise dans l'article sur [les 72 premières heures sans nicotine](/fr/blog/the-first-72-hours-without-nicotine-a-survival-guide).
+**Les premières heures.** La première envie peut arriver une à deux heures après la dernière bouffée. C'est plus tôt que ce qu'on imagine, et ça ne veut pas dire que tu t'y prends mal.
 
-Jour 2 et jour 3 : c'est le pic. Anxiété, agacement, tristesse, troubles de la concentration, et souvent une envie de manger plus importante que d'habitude. Pourquoi le troisième jour frappe particulièrement fort est expliqué plus en détail [ici](/fr/blog/the-worst-days-of-nicotine-withdrawal-and-why-day-three-is-different).
+**Jours 1 à 3.** Le plus dur. Les envies sont fréquentes, le sommeil haché, un rien t'agace. La nicotine, elle, a presque disparu du sang dès la fin du premier jour.
 
-Semaine 1 à 2 : la majorité des symptômes commencent à s'atténuer. Selon le même protocole NIH, la plupart des signes de sevrage s'estompent après une à deux semaines.
+**Jours 4 à 7.** Encore difficile, mais les moments calmes entre deux vagues s'allongent.
 
-Jusqu'à 4 semaines : certains résidus peuvent persister, en particulier les fringales et de légères fluctuations d'humeur, mais leur intensité diminue nettement.
+**Semaines 2 à 4.** L'irritabilité et l'agitation retombent, la concentration revient. Les envies sont plus courtes et liées à des moments précis : la voiture, la pause, le premier verre.
 
-Le détail complet, jour par jour, est disponible dans notre [timeline du sevrage de nicotine](/fr/blog/nicotine-withdrawal-symptoms-day-by-day-timeline), applicable aussi bien à la vape qu'aux autres produits.
+**Après un mois.** Côté corps, l'essentiel est passé. Une envie isolée peut encore surgir des semaines ou des mois plus tard, souvent sans raison. Elle passe comme les autres.
 
-## Pourquoi je me sens aussi anxieux après avoir arrêté de vapoter ?
+Si tu as déjà essayé et que tu as craqué, regarde [si les envies de vapoter finissent par disparaître](/fr/blog/do-vape-cravings-ever-actually-go-away).
 
-Ce n'est pas qu'un ressenti subjectif. Le protocole NIH NCT05367492 (2020) liste l'anxiété, la nervosité, la colère et l'irritabilité parmi les symptômes de sevrage les plus fréquents. Et il y a une explication neurologique derrière : une étude publiée dans le Journal of Neuroscience (2025) montre que pendant le sevrage chronique de nicotine, les niveaux de dopamine de base dans le noyau accumbens restent abaissés, ce qui élève le seuil de récompense et contribue à des symptômes proches de la dépression.
+## Pourquoi tant d'anxiété et d'irritabilité sans ta vape ?
 
-Autrement dit, ton cerveau ne te joue pas un tour. Il traverse un vrai déséquilibre chimique, temporaire, mais réel. Des chercheurs cités dans PMC2946180 (NIH/NLM) ajoutent que l'hypoactivité du système dopaminergique, combinée à l'activation du système CRF (une famille d'hormones liées au stress), joue un rôle central dans les symptômes qui poussent souvent à rechuter. C'est une des raisons pour lesquelles les trois premiers jours sont si propices aux rechutes : ton système de récompense et ton système de stress travaillent en même temps contre toi.
+Ton cerveau s'est habitué à recevoir de la nicotine plein de fois par jour. Quand elle n'arrive plus, il lui faut du temps pour se réadapter. En attendant, tout paraît un peu trop bruyant.
 
-Si l'anxiété te semble disproportionnée par rapport à ce que tu as l'habitude de ressentir, l'article sur [sevrage de nicotine et anxiété](/fr/blog/quitting-nicotine-and-anxiety-what-is-normal-and-what-to-do) explique précisément où se situe la limite entre normal et préoccupant.
+Et il y a un piège. Pendant des mois, une bouffée te calmait, donc ça paraît évident : la vape soignait ton anxiété. En grande partie, elle soulageait surtout le manque laissé par la bouffée d'avant. Dans 26 études sur des fumeurs, ceux qui avaient arrêté depuis au moins six semaines avaient moins d'anxiété, de dépression et de stress que ceux qui continuaient (Taylor et al., BMJ, 2014). C'étaient des fumeurs, pas des vapoteurs, mais la nicotine est la même. On en parle dans [arrêt de la nicotine et anxiété](/fr/blog/quitting-nicotine-and-anxiety-what-is-normal-and-what-to-do).
+
+## Pourquoi dors-tu si mal après l'arrêt ?
+
+Les nuits hachées et les rêves bizarres font partie des plaintes les plus fréquentes, et ça s'arrange en général en quelques semaines. Deux choses aident vite : sors la vape de la chambre et bois moins de café. Après l'arrêt du tabac, le corps élimine la caféine plus lentement, et la même tasse fait plus d'effet. Ça vient de la fumée. Si tu n'as jamais fumé, la raison est plus simple : le café et les mauvaises nuits ne vont pas ensemble. Pour aller plus loin : [nicotine et sommeil](/fr/blog/nicotine-and-sleep-night-sweats-insomnia-vivid-dreams).
 
 ## Est-ce normal de grossir après avoir arrêté de vapoter ?
 
-Oui, et c'est documenté. Le protocole NIH NCT05367492 (2020) rapporte une prise de poids moyenne de 3 à 5 kg après l'arrêt de la nicotine. Ça s'explique en partie par l'augmentation de l'appétit mentionnée plus haut, mais aussi par le fait que la nicotine elle-même a un léger effet coupe-faim. Sans elle, le corps retrouve un appétit plus naturel, parfois plus affirmé pendant quelques semaines.
+Un peu, c'est possible. Chez les fumeurs, la moyenne est de 4 à 5 kg en un an, avec des écarts énormes : 16 % ont maigri et 13 % ont pris plus de 10 kg (Aubin et al., BMJ, 2012). Pour les vapoteurs, il n'existe pas de chiffres aussi solides sur la durée. Dans l'étude de six jours, le poids a légèrement augmenté la première semaine.
 
-Ce n'est pas une fatalité permanente. C'est un effet connu, limité dans le temps, qui ne justifie pas de repousser l'arrêt.
+La faim est bien réelle, mais c'est aussi ta main et ta bouche qui cherchent à s'occuper. Des repas réguliers aident plus que la volonté. Et le régime peut attendre la fin du premier mois.
 
-## Et les troubles du sommeil, les rêves bizarres ?
+## Le sevrage est-il dangereux ?
 
-Les difficultés d'endormissement font partie de la liste officielle des symptômes listés dans le protocole NIH NCT05367492 (2020). Beaucoup de personnes rapportent aussi des rêves plus vifs ou des réveils nocturnes pendant les premières semaines. Ce sujet mérite son propre développement, disponible dans l'article [nicotine et sommeil](/fr/blog/nicotine-and-sleep-night-sweats-insomnia-vivid-dreams).
+Pour la plupart des gens, non. Rien à voir avec le sevrage d'alcool, qui peut mettre la vie en danger. Ce qu'il faut prendre au sérieux, c'est le moral. Si tout te paraît sans issue, si la tristesse ne passe pas au bout de quelques semaines ou si tu penses à te faire du mal, contacte tout de suite un médecin ou une ligne d'écoute. Et si tu prends un traitement pour ta santé mentale, dis à ton médecin que tu arrêtes, parce qu'il faut parfois ajuster la dose.
 
-## Ce qu'il faut retenir sur le moment présent
+Une douleur dans la poitrine, un malaise ou du mal à respirer ne sont pas des symptômes normaux de sevrage. Consulte.
 
-Le protocole NIH NCT05367492 (2020) est clair sur un point : ces symptômes sont désagréables, parfois intenses, mais jamais dangereux médicalement. Ils suivent une courbe descendante prévisible, avec un pic autour de 24 à 48 heures et un net apaisement après une à deux semaines.
+## Qu'est-ce qui aide la première semaine ?
 
-Si tu veux comprendre pourquoi les envies reviennent par vagues même après le pic initial, l'article sur [la durée réelle d'une envie de nicotine](/fr/blog/how-long-does-a-nicotine-craving-actually-last) détaille ce mécanisme précis, utile pour tenir le coup au moment où ça semble le plus dur.
+1. **Débarrasse-toi de l'appareil.** Au fond d'un tiroir, ça ne compte pas. Une envie passe mieux quand la vape n'est pas dans la pièce d'à côté.
+2. **Laisse passer la vague.** L'envie monte, atteint son maximum et redescend. Dix minutes à faire autre chose suffisent souvent. Voici [quoi faire à la place](/fr/blog/what-to-do-instead-of-smoking-6-replacements-that-work).
+3. **Pense aux substituts nicotiniques.** Si tu vapotes dès le réveil, un patch ou une gomme adoucissent le pire. [Lequel marche](/fr/blog/patch-gum-or-lozenge-which-nicotine-replacement-actually-works), c'est un sujet à part, et ton pharmacien peut t'aider pour la dose.
+4. **Préviens quelqu'un.** Il suffit qu'il sache que tu risques de t'emporter pour rien jusqu'à la semaine prochaine.
+5. **Choisis bien la date.** Les trois premiers jours ne devraient pas tomber sur un examen ou un mariage.
+
+Le plan complet est dans [comment arrêter de vapoter étape par étape](/fr/blog/how-to-quit-vaping-a-realistic-step-by-step-guide). Les trois premiers jours sont les plus durs. Autant ne les vivre qu'une fois.

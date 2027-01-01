@@ -1,6 +1,6 @@
 ---
-title: "¿Es malo el narguile para la salud? Nicotina del narguile frente a los cigarrillos, y cómo dejarlo"
-description: "El narguile pasa por agua y parece suave, pero una sola sesión puede darte más nicotina y alquitrán que un paquete entero de cigarrillos."
+title: "¿La shisha o narguile es mala para la salud? Nicotina, comparación con el cigarrillo y cómo dejarla"
+description: "¿La shisha (narguile, cachimba) es mala? Una sesión da mucho más humo que un cigarrillo, y monóxido de carbono. Nicotina, riesgos y cómo dejarla."
 publishDate: 2026-12-15
 lang: es
 draft: true
@@ -8,48 +8,53 @@ heroImage: /images/blog/is-hookah-bad-for-you-nicotine-in-hookah-versus-cigarett
 cluster: D
 ---
 
-> El narguile pasa por agua y parece suave, pero una sola sesión puede darte más nicotina y alquitrán que un paquete entero de cigarrillos.
+¿La shisha es mala para la salud? Sí, la llames shisha, cachimba, narguile o hookah. El agua enfría el humo, no lo limpia. En una sesión entra en tus pulmones mucho más humo que con un cigarrillo, junto con nicotina, alquitrán y monóxido de carbono. Eso no quiere decir que una shisha equivalga a cien cigarrillos, y esa cifra tan famosa tiene su explicación.
 
-Te sientas con amigos, pasáis la manguera de la cachimba durante cuarenta minutos y nadie enciende un cigarrillo en toda la noche. Parece inofensivo porque el humo burbujea en agua y sale con sabor a manzana o menta. Pero si te preguntas si es malo el narguile para la salud, la respuesta es clara, y probablemente peor de lo que imaginas: una sesión típica te expone a más tóxicos que fumar varios cigarrillos seguidos.
+## ¿La shisha es peor que el cigarrillo?
 
-## ¿El agua del narguile filtra la nicotina?
+Una sesión contra un cigarrillo, sí. Un análisis de 17 estudios calculó unos 74 litros de humo por sesión, frente a 0,6 litros de un cigarrillo (Primack et al., 2016). También hubo más nicotina, más alquitrán y más monóxido de carbono.
 
-No, casi nada. Según HealthyChildren.org (American Academy of Pediatrics), más del 95% de la nicotina sigue presente después de pasar por la cámara de agua. El agua enfría el humo, lo hace más suave de inhalar, pero no retiene lo que realmente importa.
+De ahí sale lo de "una shisha son 100 cigarrillos": 74 entre 0,6 da algo más de cien. Pero lo que se compara ahí es el volumen de humo, no el daño ni la nicotina. El humo de la shisha es menos denso, y nadie fuma veinte al día.
 
-Tampoco se salva si usas shisha "sin nicotina". De acuerdo con Apollo247 (2025), incluso la shisha sin nicotina sigue generando sustancias tóxicas cuando se quema el carbón. Y la Cleveland Clinic (2025) señala que el humo del narguile contiene nicotina, monóxido de carbono, metales pesados y sustancias cancerígenas, a pesar de la filtración con agua. A esto se suma algo que casi nadie considera: las resistencias metálicas del narguile pueden liberar iones de metales pesados que inflaman y dañan los pulmones, según la misma Cleveland Clinic.
+Así que depende de la frecuencia. Una al mes es menos exposición que una cajetilla diaria. Todas las noches es otra historia, y la nicotina lo deja ver.
 
-## ¿Cuánta nicotina tiene una sesión de narguile comparada con un cigarrillo?
+## ¿Cuánta nicotina tiene una shisha comparada con un cigarrillo?
 
-Aquí están los números que cambian la percepción del todo. Un metaanálisis de 17 estudios publicado por Primack et al. en Public Health Reports (2016) estimó que se inhalan 4,1 mg de nicotina en una sesión de narguile, frente a 1,8 mg en un cigarrillo. Es más del doble.
+Los investigadores midieron lo que acaba en el cuerpo. Según una revisión de seis estudios (Neergaard et al., 2007):
 
-Otras mediciones son todavía más llamativas. Según Drozdogan (2026), una sesión de narguile equivale a unas 11 veces más monóxido de carbono, 25 veces más alquitrán y 2,3 veces más nicotina que un solo cigarrillo. MedicineNet calcula cifras similares, hasta 36 veces más alquitrán, 15 veces más monóxido de carbono y un 70% más de nicotina que un cigarrillo. Y HealthyChildren.org lo resume de forma directa: una sesión de narguile puede equivaler a fumar 100 cigarrillos o más.
+- una sola sesión, en alguien que no fuma shisha a diario, dio tanta nicotina como unos 2 cigarrillos en un día
+- fumarla a diario equivalió a unos 10 cigarrillos al día
 
-Esto importa porque la nicotina es la nicotina, venga de donde venga. Si quieres entender por qué el cuerpo reacciona igual sin importar el producto, lo explicamos en [nicotine addiction is not about the product its about the molecule](/es/blog/nicotine-addiction-is-not-about-the-product-its-about-the-molecule).
+Diez al día ya es fumar en serio. Por eso hay gente que nunca tocó un cigarrillo y que se pone irritable e inquieta cuando le falta la shisha. La cantidad exacta cambia mucho según el tabaco, la cazoleta, el carbón y el rato que pases.
 
-## ¿El narguile es peor para el corazón y los pulmones que el cigarrillo?
+## ¿El agua filtra el humo?
 
-En algunos aspectos, sí. Un metaanálisis publicado en Environmental Health and Preventive Medicine (Springer, 2019) encontró una asociación entre el consumo de narguile y enfermedad cardíaca con un odds ratio de 1,67. El mismo estudio documenta efectos inmediatos tras una sesión: subida de la presión arterial sistólica y media, y aumento de la frecuencia cardíaca.
+No lo bastante como para que importe. Según el NHS, el humo de la shisha, igual que el del cigarrillo, contiene niveles importantes de sustancias cancerígenas y gases tóxicos como el monóxido de carbono. Lo que cambia es la sensación: un humo fresco y suave se aspira más hondo y durante más tiempo. Parece inofensivo, y por eso recibes más.
 
-Hay un detalle físico que agrava todo esto: el humo enfriado del narguile facilita una inhalación más profunda, lo que según ese mismo análisis puede intensificar los efectos nocivos. A eso se suma que los saborizantes oleosos del narguile son muy inflamatorios y dañan las vías aéreas pequeñas de los pulmones, de acuerdo con la Cleveland Clinic.
+## ¿Qué riesgos tiene la shisha?
 
-También se han registrado casos de intoxicación por monóxido de carbono relacionados con el uso de narguile, según Environmental Health and Preventive Medicine. Y durante una sola sesión, el humo puede alcanzar niveles peligrosos de monóxido de carbono, arsénico, selenio, mercurio, plomo y benceno, tal como recoge HealthyChildren.org. Un análisis publicado en NCBI/PubMed Central (2019) confirma que los usuarios de narguile están expuestos a muchos de los mismos compuestos tóxicos que los fumadores de cigarrillos, pero en niveles dramáticamente más altos.
+**Monóxido de carbono, esa misma noche.** El carbón arde todo el rato y suelta monóxido de carbono, que ocupa el sitio del oxígeno en la sangre. Una revisión de 2026 reunió 68 casos de intoxicación aguda después de fumar shisha. Lo más común fueron desmayos, dolor de cabeza, mareo y náuseas. Bastó con una hora, pasó al aire libre e incluso a personas que solamente estaban al lado. Si a alguien de la mesa le empieza un dolor de cabeza muy fuerte, se marea o se desmaya, sácalo al aire fresco y llama a emergencias. Eso no es "tabaco demasiado fuerte".
 
-## ¿El narguile engancha igual que el cigarrillo?
+**El corazón, con los años.** Durante la sesión suben enseguida el pulso y la tensión, y quienes la fuman con regularidad tienen peor colesterol y peor azúcar en sangre que los no fumadores (Al Ali et al., 2020). La Asociación Americana del Corazón relaciona el uso prolongado con más riesgo de enfermedad coronaria. Falta por saber cuánto: en un análisis pequeño, de tres estudios, quienes pasaban de unas 40 o 50 sesiones al año tenían más o menos el doble de riesgo que quienes fumaban menos (Morovatdar et al., 2021).
 
-El narguile contiene nicotina, y eso basta para generar dependencia. MD Anderson Cancer Center (UT Health, 2024) aclara algo importante: la nicotina en sí es adictiva, pero no es la que causa cáncer, EPOC, infartos o ictus; esos daños vienen del resto de sustancias del humo que acabas de leer arriba.
+**La boquilla.** Compartirla es compartir saliva y todo lo que viaja en ella. Si fumas, usa la tuya.
 
-El problema es que el narguile suele ser la puerta de entrada a otros productos. Un estudio basado en datos de los CDC encontró que los jóvenes que usan narguile tienen más del doble de probabilidades de probar cigarrillos que quienes nunca lo han usado, según HealthyChildren.org. Si ya pasaste del narguile al cigarrillo, al vapeo o a las bolsitas de nicotina, no estás solo: hablamos de este patrón en [I quit cigarettes but started vaping am I still addicted?](/es/blog/i-quit-cigarettes-but-started-vaping-am-i-still-addicted)
+## ¿La shisha sin nicotina es más segura?
 
-## ¿Puedo contagiarme de algo compartiendo narguile?
+En una sola cosa: no tiene nicotina. En un estudio, 31 personas fumaron el mismo sabor con tabaco y sin él. Lo único que cambió claramente fue la nicotina. El alquitrán, el monóxido de carbono y otros tóxicos estaban en las dos (Shihadeh et al., 2012). Al carbón le da igual lo que haya en la cazoleta.
 
-Sí, y es un riesgo que casi nunca se menciona. Compartir la boquilla puede transmitir desde herpes labial y gripe hasta enfermedades más serias como tuberculosis y hepatitis, según HealthyChildren.org.
+Para desengancharte de la nicotina tiene cierta lógica. Como opción sana, ninguna.
 
-El humo tampoco se queda solo en quien fuma. Una declaración científica de la American Heart Association (2018) encontró niveles significativamente más altos de metabolitos de nicotina (cotinina), nitrosaminas cancerígenas y acroleína en la orina de niños que viven en hogares donde se fuma narguile a diario. Es exposición real a humo de segunda mano, no una exageración.
+## ¿Cómo dejar la shisha?
 
-## ¿Cómo dejar el narguile si ya te enganchaste?
+Con apoyo se consigue más que a solas. Una revisión Cochrane (2023) juntó cinco ensayos con 1030 personas: con un buen asesoramiento, la probabilidad de dejarla fue unas tres veces mayor que con poca ayuda o ninguna, aunque todavía hay pocos datos. Lo que ayuda en la práctica:
 
-La buena noticia es que no necesitas una estrategia distinta a la que funciona para cualquier otra forma de nicotina, porque el cuerpo reacciona igual: lo que se retira es la misma molécula, cambie el envase que cambie. Si usas narguile junto con cigarrillos, vapeo o bolsitas, te conviene abordarlo todo a la vez en lugar de ir producto por producto; en [how to quit all nicotine at once multi-product addiction guide](/es/blog/how-to-quit-all-nicotine-at-once-multi-product-addiction-guide) tienes una guía completa para eso.
+1. **Ten claro qué estás dejando.** Si fumas a diario, es nicotina, y los primeros días se parecerán a [una abstinencia normal](/es/blog/nicotine-withdrawal-symptoms-day-by-day-timeline): lo peor en la primera semana, después más llevadero.
+2. **Quédate con la noche y cambia el sitio.** La shisha es sobre todo una costumbre de grupo. Durante el primer mes, queda con la misma gente donde no haya una en la mesa.
+3. **Dilo antes de sentarte.** "Hoy no fumo" es fácil en la puerta y difícil con la manguera en la mano.
+4. **Saca la shisha de casa.** Prepararla lleva un rato, y ese rato juega a tu favor solamente si no hay carbón en el armario.
+5. **No la cambies por un vape.** Es una forma muy fácil de pasar de unas cuantas noches a todo el día. Si ya usas varias cosas, mira [cómo dejar toda la nicotina a la vez](/es/blog/how-to-quit-all-nicotine-at-once-multi-product-addiction-guide).
 
-Las primeras ganas fuertes suelen aparecer en los primeros días y luego van espaciándose, algo que detallamos día por día en [nicotine withdrawal symptoms day by day timeline](/es/blog/nicotine-withdrawal-symptoms-day-by-day-timeline). Entender por qué esas ganas se sienten tan urgentes también ayuda a esperarlas sin ceder: lo explicamos en [why do I always want a cigarette the science of cravings](/es/blog/why-do-i-always-want-a-cigarette-the-science-of-cravings).
+Si fumas a diario, pregunta en la farmacia o a tu médico por la terapia con nicotina. Está mucho más estudiada con cigarrillos que con shisha, así que es un intento razonable, no una promesa.
 
-Y si ya intentaste dejarlo por tu cuenta y no funcionó, no significa que no puedas: significa que te falta la estructura adecuada. En [how to choose a quit-nicotine app, an honest comparison](/es/blog/how-to-choose-a-quit-nicotine-app-an-honest-comparison) comparamos qué herramientas realmente acompañan el proceso en lugar de solo contar los días.
+Lo que más tirará de ti seguramente no será la nicotina, sino el viernes con los amigos. Y eso es bueno, porque un viernes se puede preparar. Empieza por [encontrar tus detonantes](/es/blog/smoking-triggers-how-to-identify-yours-and-break-the-loop).

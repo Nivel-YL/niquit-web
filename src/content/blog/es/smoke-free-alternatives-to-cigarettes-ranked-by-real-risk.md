@@ -1,6 +1,6 @@
 ---
-title: "Alternativas sin humo al cigarrillo: así es el riesgo real de cada una"
-description: "Vapeadores, snus, bolsas de nicotina y tabaco calentado comparados por riesgo real, con datos de la FDA, la OMS, Cochrane y más."
+title: "Alternativas al tabaco sin humo, ordenadas por riesgo real"
+description: "Parches, bolsitas, vapes, snus y tabaco calentado, ordenados según los estudios. Todo es mejor que fumar, pero con grandes diferencias."
 publishDate: 2026-12-07
 lang: es
 draft: true
@@ -8,36 +8,50 @@ heroImage: /images/blog/smoke-free-alternatives-to-cigarettes-ranked-by-real-ris
 cluster: H
 ---
 
-> Vapeadores, snus, bolsas de nicotina y tabaco calentado comparados por riesgo real, con datos de la FDA, la OMS, Cochrane y más.
+Las alternativas al tabaco sin humo tienen una ventaja en común: no se quema nada. El alquitrán y el monóxido de carbono salen de la combustión, y casi todo el daño de fumar viene de los miles de sustancias del humo, no de la nicotina (NHS, el servicio de salud británico). Este es el orden, de menos a más riesgo. Los extremos de la lista están claros. El centro es la mejor estimación posible, y avisamos cuando faltan datos.
 
-Hace seis meses dejaste el cigarrillo y ahora vapeas, o cambiaste a bolsas de nicotina, o pruebas snus porque un amigo te aseguró que era "lo mismo pero sin humo". La pregunta que casi nadie contesta con claridad es cuánto riesgo real reduces con cada alternativa sin humo al cigarrillo, porque no todas valen lo mismo y la diferencia entre ellas puede ser enorme.
+## 1. Parches, chicles y pastillas: el riesgo más bajo que se conoce
 
-La buena noticia, según una revisión de 2024 publicada en PMC/NIH, es que lo que causa las enfermedades asociadas al tabaquismo son los tóxicos generados al quemar el tabaco, no la nicotina en sí misma. Eso cambia por completo cómo hay que ordenar el riesgo. No es lo mismo inhalar humo de combustión que absorber nicotina sin fuego de por medio.
+La terapia con nicotina lleva estudiándose más tiempo que nada de esta lista. Una revisión Cochrane con 133 ensayos y 64 640 personas encontró que aumenta entre un 50 y un 60 % la probabilidad de dejar de fumar, y que los efectos graves son rarísimos. Lo habitual es algo de picor en la piel con el parche o molestias en la boca con el chicle. La dosis se conoce, la nicotina llega despacio y el tratamiento tiene final. Para elegir, lee [parche, chicle o pastilla](/es/blog/patch-gum-or-lozenge-which-nicotine-replacement-actually-works).
 
-## ¿Son los vapeadores menos dañinos que los cigarrillos?
+## 2. ¿Las bolsitas de nicotina son mejores que los cigarrillos?
 
-Sí, pero con matices importantes. Un metaanálisis publicado en Frontiers en 2024 calculó que el riesgo carcinogénico de los cigarrillos convencionales es 3,01 veces mayor que el del tabaco calentado y 6,23 veces mayor que el de los cigarrillos electrónicos. Public Health England mantiene desde hace años su estimación de que vapear conlleva un 95% menos de riesgo que fumar, y el National Academies of Sciences, Engineering, and Medicine concluyó que la evidencia es contundente: cambiar al vapeo reduce la exposición a tóxicos y carcinógenos.
+Que los cigarrillos, muy probablemente sí: no hay humo ni hoja de tabaco. Pero eso es poco pedir, y nadie ha seguido durante décadas a quienes las usan. Una revisión de 2026 en el Journal of Internal Medicine lo dice claro: dan tanta nicotina como el snus o más, y no hay datos a largo plazo sobre el corazón.
 
-La FDA es clara en un punto: para un adulto que ya fuma, sustituir por completo el cigarrillo por el vapeo reduce en general la exposición a muchas sustancias dañinas. La palabra clave es "por completo". El uso dual, es decir, fumar y vapear a la vez, no cuenta como sustitución. Según la FDA, mantener ambos hábitos a largo plazo puede producir daños similares o incluso mayores que fumar solo cigarrillos, y un consenso de expertos publicado en Frontiers in Psychiatry en 2025 lo describe directamente como ineficaz e inútil a largo plazo.
+La potencia cambia mucho las cosas. En un estudio pequeño, con 15 fumadores, una bolsita de 30 mg dio un pico de nicotina más alto que un cigarrillo y aceleró el pulso unos 25 latidos por minuto; el cigarrillo, 27 (Mallock-Ohnesorg et al., 2024). Una bolsita suave y una extrema no son el mismo producto.
 
-Lo que el vapeo no resuelve es la dependencia. Un solo pod de JUUL contiene tanta nicotina como un paquete de 20 cigarrillos, según el CDC, y Science-Based Medicine confirma que un vape pen puede equivaler a esa misma cantidad. Eso explica por qué, según un estudio de PMC de 2025, el consumo diario de vapeadores con concentraciones altas de nicotina se asocia con tos, dificultad para respirar, cambios bucales y dentales, riesgo cardiovascular y síntomas de abstinencia intensos al reducir o dejar el consumo. El CDC señala que dejar de vapear se parece mucho a dejar de fumar, porque ambos implican la misma adicción de fondo. Si quieres entender por qué cuesta tanto, este artículo sobre [por qué los vapeadores desechables son tan difíciles de dejar](/es/blog/why-disposable-vapes-are-so-hard-to-quit) lo explica en detalle.
+## 3. ¿Vapear es menos dañino que fumar?
 
-Un dato curioso de contexto doméstico: en los hogares de usuarios de cigarrillo electrónico, el nivel de nicotina en superficies era 169 veces menor que en los hogares de fumadores tradicionales, según datos recogidos por Britannica en 2024. No es un argumento de seguridad individual, pero sí muestra la diferencia en exposición ambiental.
+Sí, bastante menos, aunque no es inofensivo. Según el NHS, vapear supone una pequeña parte del riesgo de fumar, y los efectos a largo plazo todavía no están claros. Stephens (2017) comparó el potencial cancerígeno de las emisiones: la mayoría de los cigarrillos electrónicos quedó por debajo del 1 % del humo del tabaco. Unos pocos salieron mucho más altos, sobre todo cuando el aparato se calentaba demasiado.
 
-## ¿El snus y las bolsas de nicotina son más seguros para el corazón?
+Seguro que has leído lo de "un 95 % menos dañino". Fue la estimación de un grupo de expertos que Public Health England repitió en 2015. Nadie lo midió, así que tómalo como "mucho menos", no como un dato exacto.
 
-Aquí la respuesta se complica. El snus sueco tiene una larga trayectoria de estudio: según una revisión publicada en PMC en 2020, muestra menor riesgo de algunos cánceres, de enfermedad cardiovascular no fatal y de enfermedad pulmonar comparado con el cigarrillo. Pero una investigación más reciente del Journal of Internal Medicine, prevista para 2026, encontró señales de mortalidad cardiovascular elevada entre usuarios de snus, sobre todo infarto de miocardio fatal e insuficiencia cardíaca.
+También hay pruebas de que ayuda a dejar el tabaco: en la actualización de Cochrane de 2026, con cigarrillos electrónicos con nicotina lo dejó más gente que con parches o chicles. El problema es que muchos se quedan luego en el vape. De eso va [dejé el cigarrillo pero empecé a vapear](/es/blog/i-quit-cigarettes-but-started-vaping-am-i-still-addicted).
 
-La misma fuente aporta un dato que vale la pena entender bien: el perfil de riesgo cardiovascular del snus es muy distinto al del cigarrillo, y el hecho de que fumar tenga un riesgo cardiovascular sustancialmente mayor pese a una entrega de nicotina sistémica comparable sugiere que los productos de combustión son un factor adicional importante, no solo la nicotina. Es la misma lógica de F1 aplicada al corazón: el fuego añade un riesgo que la nicotina sola no explica.
+## 4. ¿El snus es más seguro que el cigarrillo?
 
-Con las bolsas de nicotina el panorama es todavía menos claro, porque faltan datos a largo plazo. Investigaciones clínicas recogidas por Frontiers in Public Health en 2025 muestran que las bolsas de dosis alta pueden provocar respuestas cardiovasculares agudas (frecuencia cardíaca, presión arterial y rigidez arterial) comparables en magnitud a fumar un cigarrillo. El alto potencial adictivo de estas bolsas es, según la misma fuente, un factor que amplifica ese riesgo cardiovascular, en parte porque la nicotina entra directo al torrente sanguíneo por vía oral, sin pasar por los pulmones, lo que puede intensificar el efecto sistémico. El Journal of Internal Medicine también señala que las bolsas entregan niveles de nicotina sistémica comparables o incluso superiores al snus tradicional, pero sin datos de resultado cardiovascular a largo plazo todavía. Si usas bolsas y quieres entender esta diferencia con más detalle, puedes revisar [snus vs bolsas de nicotina, cuál es la diferencia](/es/blog/snus-vs-nicotine-pouches-what-is-the-difference) y [qué son las bolsas de nicotina y si son más seguras que los cigarrillos](/es/blog/what-are-nicotine-pouches-and-are-they-safer-than-cigarettes).
+Más que fumar, sí. Seguro, no. Gracias a Suecia es el tabaco sin humo que más tiempo se ha estudiado:
 
-El tabaco sin humo y el snus comparten además riesgos locales bien documentados por la FDA: llagas bucales, enfermedad de las encías, pérdida de dientes, náuseas, presión arterial alta y, en algunos casos, mayor riesgo de cáncer oral, esofágico y pancreático.
+- En 125 576 trabajadores de la construcción que nunca habían fumado, el snus no se asoció con cáncer de boca ni de pulmón, pero el de páncreas fue más o menos el doble de frecuente entre quienes lo usaban (Luo et al., Lancet, 2007).
+- Los datos conjuntos de 130 361 hombres que nunca fumaron no mostraron más riesgo de un primer infarto (Hansson et al., 2012).
+- Aun así, la revisión de 2026 ve más muertes por causas cardiovasculares, con las señales más claras en infartos mortales e insuficiencia cardíaca.
 
-## ¿Qué tan arriesgado es el reemplazo de nicotina (parches, chicles)?
+Lo ponemos por debajo del vapeo porque es tabaco y ya hay una señal de cáncer en personas. Los cigarrillos electrónicos son demasiado recientes para verla o descartarla. Aquí tienes [en qué se diferencian el snus y las bolsitas](/es/blog/snus-vs-nicotine-pouches-what-is-the-difference).
 
-Comparado con todo lo anterior, la terapia de reemplazo de nicotina medicinal es la opción con menos incógnitas. Sus efectos adversos más comunes, según ensayos clínicos recogidos por la FDA en 2023, son palpitaciones, presión arterial alta, llagas en la boca, irritación de garganta, acidez, náuseas, mareo, vómito y diarrea. Existe riesgo de toxicidad por nicotina, pero los síntomas suelen ser de mínima gravedad. Un dato que respalda su eficacia: en un ensayo Cochrane de 2024, el 18% de los participantes que usaron cigarrillos electrónicos seguían sin fumar a las 52 semanas, frente a un 9,9% en el grupo de reemplazo de nicotina, lo que indica que ambos funcionan, aunque no igual para todos.
+## 5. ¿El tabaco calentado hace menos daño?
 
-## La opción que realmente elimina el riesgo
+Menos que el cigarrillo, más que el resto de la lista. Aparatos como IQOS calientan tabaco de verdad. En la comparación de 2017, las emisiones de un prototipo tenían un potencial cancerígeno al menos diez veces menor que el del humo, pero mayor que el de la mayoría de los cigarrillos electrónicos.
 
-Todo lo anterior sigue siendo una jerarquía de riesgo, no una lista de productos sin consecuencias. La OMS lo resume sin rodeos en su guía de reducción de daños de 2024: dejar por completo todo producto de tabaco y nicotina es lo que más reduce el riesgo, sin excepción. Las alternativas sin humo pueden ser un puente útil si vienes de fumar cigarrillos, pero ninguna de ellas es el destino final, y el uso combinado de varias a la vez solamente retrasa lo inevitable. Si estás lidiando con más de un producto a la vez, esta guía para [dejar toda la nicotina de una vez](/es/blog/how-to-quit-all-nicotine-at-once-multi-product-addiction-guide) puede ayudarte a ordenar por dónde empezar.
+Una revisión Cochrane (2022) encontró menos sustancias tóxicas en el cuerpo de quienes se pasaron del cigarrillo a estos aparatos, y más que en quienes dejaron el tabaco del todo. Y dos detalles importantes: todos esos ensayos los pagaron las tabacaleras, y ninguno comprobó si sirven para dejar de fumar.
+
+## 6. Cigarrillos, solos o combinados
+
+Último puesto, sin rival. Añadir un vape o una bolsita a los cigarrillos no te hace subir en la lista. El NHS lo deja claro: vapear no da todo su beneficio si no dejas de fumar por completo. Bolsitas en la oficina y cigarrillos por la noche sigue siendo fumar. Si es tu caso, empieza por la [guía para dejar varios productos con nicotina](/es/blog/how-to-quit-all-nicotine-at-once-multi-product-addiction-guide).
+
+## Entonces, ¿cuál elegir?
+
+Si fumas, cualquier cambio completo que te aleje del humo es una mejora real. Lo mejor comprobado es la terapia con nicotina, y lo que más funciona es [un parche junto con algo de acción rápida](/es/blog/patch-gum-or-lozenge-which-nicotine-replacement-actually-works). Si eso no te sirvió y con el vape lo consigues, el vape es mejor que el siguiente cigarrillo.
+
+Si no fumas, esto no es un menú. Comparar alternativas tiene sentido al lado de un cigarrillo. Al lado de nada, todas suman riesgo y todas pueden engancharte.
+
+Y si ya hiciste el cambio, falta el paso que nadie anuncia: dejar también el sustituto. Es la única línea de la lista que no lleva signos de interrogación.

@@ -1,6 +1,6 @@
 ---
 title: "Ist Nikotin selbst schädlich? Das sagt die Forschung"
-description: "Nikotin gilt als die böse Substanz hinter Zigaretten, Pouches und Vapes. Aber ist Nikotin selbst schädlich, oder ist es der Rauch, der tötet? Die Forschung gibt klare Antworten."
+description: "Ist Nikotin ohne Rauch schädlich? Was Studien zu Herz, Krebs, Schwangerschaft und Sucht zeigen und wo sich Fachleute offen widersprechen."
 publishDate: 2026-12-07
 lang: de
 draft: true
@@ -8,36 +8,46 @@ heroImage: /images/blog/is-nicotine-itself-bad-for-you-what-the-research-says.sv
 cluster: H
 ---
 
-> Nikotin gilt als die böse Substanz hinter Zigaretten, Pouches und Vapes. Aber ist Nikotin selbst schädlich, oder ist es der Rauch, der tötet? Die Forschung gibt klare Antworten.
+Ist Nikotin schädlich, auch ganz ohne Rauch? Es schadet weit weniger als Rauchen, harmlos ist es aber nicht. Die meisten Krankheiten durch Zigaretten kommen von den anderen Stoffen im Tabakrauch (NHS). Nikotin treibt trotzdem den Puls hoch, gehört nicht in eine Schwangerschaft und kann eines besonders gut: dafür sorgen, dass du wiederkommst. Beim Thema Herz streiten die Fachleute offen, und du solltest beide Seiten kennen.
 
-Du hast vielleicht von der Zigarette auf Pouches oder eine Vape umgestellt und fragst dich jetzt: Was mache ich eigentlich meinem Körper an, wenn kein Rauch mehr im Spiel ist? Ist Nikotin selbst schädlich für dein Herz, dein Gehirn, deinen Körper, oder war es die ganze Zeit nur der Tabakrauch, der das Problem war? Die britische Royal College of Physicians hat dazu eine klare Position: Nikotin selbst berge im Vergleich zu gerauchtem Tabak nur ein geringes Gesundheitsrisiko, auch wenn akute Nikotinaufnahme zu Abhängigkeit, kurzfristig erhöhtem Herzschlag und erhöhtem systolischem Blutdruck führen kann.
+## Erhöht Nikotin Puls und Blutdruck?
 
-## Macht Nikotin das Herz kaputt?
+Ja, innerhalb von Minuten. Nikotin setzt Stresshormone frei, das Herz schlägt schneller, die Gefäße ziehen sich zusammen. In einer Laborstudie mit 15 Rauchern stieg der Puls nach einer Zigarette um etwa 27 Schläge pro Minute, nach einem 30-mg-Pouch, ganz ohne Rauch, um etwa 25 (Mallock-Ohnesorg et al., 2024). Auch die Arterien wurden vorübergehend steifer.
 
-Kurzfristig: ja, messbar. Nikotin aktiviert das sympathische Nervensystem, treibt Herzschlag und Blutdruck nach oben, erzeugt oxidativen Stress und senkt die Verfügbarkeit von Stickstoffmonoxid im Blut, so das European Heart Journal. Konkret heißt das laut dem amerikanischen National Cancer Institute: Der Puls steigt um 10 bis 20 Schläge pro Minute, der Blutdruck um 5 bis 10 mmHg. Das spürst du, wenn du nach einer Pause wieder eine Pouch einlegst oder eine Zigarette anzündest: dieses kurze Kribbeln, der leichte Druck im Kopf.
+Das ist die kurzfristige Wirkung. Schwieriger ist die Frage, was nach Jahren passiert.
 
-Die langfristige Seite sieht anders aus, als viele erwarten. Laut einem Evidence Brief von ASH fehlt bislang stichhaltige Evidenz für dauerhafte Herz-Kreislauf-Schäden allein durch Nikotin. Eine große bevölkerungsbasierte Beobachtungsstudie zu Menschen, die Nikotinersatztherapie nutzten, fand kein erhöhtes Risiko für Herzinfarkt oder Schlaganfall in dieser Gruppe, berichtet ASH. Das ist ein wichtiger Unterschied zu Zigaretten, bei denen Teer, Kohlenmonoxid und tausende weitere Verbrennungsstoffe die eigentliche Langzeitgefahr darstellen.
+## Ist Nikotin auf Dauer schlecht fürs Herz?
 
-Nicht alles ist entwarnend. Eine Arbeit im Global Heart Journal zeigt, dass Nikotin den Glukoseverbrauch im Gehirn senken und die Gefäße versteifen kann, was das Risiko für ischämische Hirnschäden oder Schlaganfälle erhöhen könnte. Nikotin ist also kein harmloses Molekül, nur weil es nicht brennt.
+Hier gehen die Ergebnisse auseinander.
 
-## Schadet Nikotin dem Gehirn?
+**Was beruhigt.** Schwedischer Snus liefert viel Nikotin ohne Rauch. Acht Studien mit zusammen 130.361 Männern, die nie geraucht hatten, zeigten bei Snus-Nutzern nicht mehr erste Herzinfarkte (Hansson et al., 2012). Die Autoren schließen daraus, dass bei Rauchern vor allem andere Stoffe das Herz krank machen.
 
-Bei erwachsenen Gehirnen gibt der aktuelle Forschungsstand hier eher Entwarnung: Laut ASH gibt es keine klaren Hinweise darauf, dass Nikotin die Hirnentwicklung bei Erwachsenen nennenswert beeinträchtigt. Was Nikotin aber zweifelsfrei tut: Es kapert das Belohnungssystem deines Gehirns. Wenn Nikotin an die α4β2-Rezeptoren im Gehirn bindet, steigert es die Feuerrate der Dopamin-Neuronen deutlich und aktiviert das mesolimbische Dopaminsystem, wie eine Arbeit in Frontiers in Neuroscience beschreibt. Genau das ist der Mechanismus, der aus einer Pouch, einer Zigarette oder einem Vape-Zug etwas Wiederholbares macht.
+**Was beunruhigt.** Im Dezember 2025 erschien im European Heart Journal ein Konsenspapier, das Nikotin selbst als direktes Gift für Herz und Gefäße einstuft, mit oder ohne Verbrennung, und die Rede vom "sichereren Nikotin" kritisiert. Eine Übersicht im Journal of Internal Medicine von 2026 fand bei Snus-Nutzern mehr Todesfälle durch Herz-Kreislauf-Erkrankungen und hält Nikotin für die wahrscheinlichste Ursache.
 
-Dopamin, Glutamat und GABA spielen dabei eine zentrale Rolle bei der Entwicklung der Abhängigkeit, und ein Botenstoff namens CRF trägt wesentlich zu den Entzugssymptomen bei, so eine Übersichtsarbeit auf PubMed. Der Rückgang der Belohnungsfunktion im Gehirn während des Entzugs ist laut derselben Quelle einer der Hauptgründe, warum Aufhören so schwerfällt, nicht Willensschwäche. Wie genau sich das Gehirn nach dem Rauchstopp wieder erholt, erklären wir ausführlicher in How nicotine rewires your brain and how long recovery takes.
+Beides kann zum Teil stimmen: Vielleicht löst Nikotin kaum zusätzliche Infarkte aus, macht einen Infarkt aber gefährlicher. Was niemand hat, sind Daten über Jahrzehnte zu Pouches und Vapes. Wenn du herzkrank bist oder hohen Blutdruck hast, sprich mit deiner Ärztin oder deinem Arzt, bevor du Nikotin nimmst, auch bei Pouches.
 
-## Warum ist Nikotin dann trotzdem so schwer loszuwerden?
+Nikotinersatz ist ein eigener Fall. Die Dosis ist niedriger und kommt langsam an. In der Cochrane-Übersicht von 2018 kamen Herzklopfen und Brustschmerzen damit häufiger vor als ohne, insgesamt aber selten. Ernste Zwischenfälle waren extrem selten.
 
-Hier liegt der eigentliche Kern des Problems. Nicht das Herz, nicht die Blutgefäße, sondern die Abhängigkeit selbst. Der US Surgeon General kam bereits in seiner großen Untersuchung zu dem Schluss, dass Nikotin der Stoff im Tabak ist, der für die Entwicklung der Sucht verantwortlich ist. Und diese Abhängigkeit ist nach Erkenntnissen aus der PubMed-Übersichtsarbeit stark erblich bedingt, manche Menschen sind also biologisch anfälliger dafür als andere.
+## Ist Nikotin krebserregend?
 
-Das erklärt auch, warum der Umstieg von Zigaretten auf Pouches oder Vapes oft nicht die Freiheit bringt, die man sich erhofft. Das Nikotin bleibt, und mit ihm die Abhängigkeit. Wenn du dich fragst, ob du eigentlich noch an der Substanz hängst statt am Produkt, 
+Dass Rauchen Krebs verursacht, liegt am Rauch, nicht am Nikotin. Die besten Daten ohne Rauch stammen wieder vom Snus: Bei 125.576 schwedischen Bauarbeitern, die nie geraucht hatten, gab es nicht mehr Mund- oder Lungenkrebs, aber etwa doppelt so oft Bauchspeicheldrüsenkrebs bei Snus-Nutzern (Luo et al., Lancet, 2007). Snus enthält Tabak, deshalb lässt sich das nicht allein dem Nikotin zuschreiben. Für Pouches fehlen Langzeitdaten zu Krebs. Das heißt nicht "nachweislich sicher", das heißt "unbekannt".
 
 ## Ist Nikotin in der Schwangerschaft gefährlich?
 
-Hier ist die Forschung eindeutiger als bei fast jedem anderen Punkt. Nikotinkonsum während der Schwangerschaft steht laut Science Direct in Zusammenhang mit gestörtem fötalen Wachstum und Frühgeburten, weil er die Plazentafunktion und die Durchblutung der Gebärmutter beeinträchtigt. Eine aktuellere Arbeit auf PubMed bestätigt: Nikotin kann die fötale Entwicklung durch direkte toxische und gefäßverengende Effekte stören. Und laut Acta Paediatrica greift Nikotin gezielt in kritische Phasen der fötalen Hirnentwicklung ein und bringt Timing und Funktion der Neuroentwicklung durcheinander. Bei diesem Punkt gibt es in der Forschung kaum Streit: In der Schwangerschaft ist Nikotin, egal aus welcher Quelle, ein echtes Risiko.
+Am besten ist gar kein Nikotin, auch wenn es weniger Daten gibt, als manche Schlagzeile vermuten lässt. Eine Übersicht in Acta Paediatrica von 2026 bringt Nikotin in der Schwangerschaft mit schwächeren Reflexen und schlechterem Gedächtnis beim Nachwuchs in Verbindung. Acht der neun Studien liefen allerdings mit Tieren, und das Forschungsteam fordert selbst mehr Studien mit Menschen.
 
-## Und was ist mit Jugendlichen?
+Rauchen in der Schwangerschaft ist eindeutig schlimmer. Deshalb setzen Ärzte Nikotinersatz ein, wenn es ohne nicht klappt. Eine Cochrane-Übersicht (2020) mit neun Studien fand bei Fehlgeburten, Frühgeburten und Geburtsgewicht keinen Unterschied zu den Kontrollgruppen. Der NHS empfiehlt in der Schwangerschaft zugelassene Mittel wie Pflaster und Kaugummi statt Vapes. Pouches stehen nicht auf dieser Liste. Wenn du schwanger bist und Nikotin nimmst, sprich zuerst mit deiner Ärztin oder Hebamme.
 
-Auch hier ist die Datenlage klar. Laut der American Heart Association und der World Health Organization kann Nikotinkonsum im Jugendalter zu Abhängigkeit führen und das sich noch entwickelnde Gehirn schädigen. Das ist ein Grund, warum Pouches und Einweg-Vapes bei Jugendlichen so problematisch sind, auch wenn sie ohne Tabak und ohne Rauch auskommen. Mehr dazu, was wirklich in einer Pouch steckt, findest du in Was ist eigentlich in einer Nicotine Pouch drin, und warum tabakfrei nicht nikotinfrei bedeutet.
+## Warum ist Nikotin so schwer loszuwerden, wenn es gar nicht so giftig ist?
 
-Die ehrliche Antwort auf die Ausgangsfrage ist also differenziert: Nikotin allein ist nicht das Gift, das viele vermuten, wenn man es mit dem Verbrennungsrauch von Zigaretten vergleicht. Aber es ist alles andere als harmlos: Es treibt Puls und Blutdruck hoch, könnte das Schlaganfallrisiko beeinflussen, und vor allem macht es süchtig, über Generationen hinweg vererbbar und bei Schwangeren und Jugendlichen mit klar belegten Risiken. Wer glaubt, mit dem Umstieg auf ein "sichereres" Produkt sei das Thema erledigt, sollte sich die fünf hartnäckigsten Mythen über das Aufhören mit Rauchen und Nikotin genauer ansehen.
+Weil Sucht und Giftigkeit zwei verschiedene Dinge sind. Nach einem Zug ist Nikotin in 10 bis 20 Sekunden im Gehirn (Benowitz et al., 2009). Mit der Zeit stellt sich das Gehirn auf den Nachschub ein. Bleibt er aus, kommen Reizbarkeit, Unruhe, Konzentrationsprobleme und Verlangen. Mehr dazu in [wie Nikotin dein Gehirn umbaut](/de/blog/how-nicotine-rewires-your-brain-and-how-long-recovery-takes).
+
+Diese Abhängigkeit ist selbst ein Schaden, auch ohne jeden Rauch. Sie kostet Geld, Aufmerksamkeit und Schlaf und bestimmt, wann du Pause machst. Die Verpackung ist ihr egal: [Es geht um das Molekül, nicht um das Produkt](/de/blog/nicotine-addiction-is-not-about-the-product-its-about-the-molecule).
+
+## Was heißt das für dich?
+
+- **Du rauchst.** Der Rauch muss zuerst weg. Pflaster, Kaugummi oder sogar eine Vape senken das Risiko deutlich. Die Reihenfolge findest du in der [Rangliste der rauchfreien Alternativen](/de/blog/smoke-free-alternatives-to-cigarettes-ranked-by-real-risk).
+- **Du nimmst Pouches oder dampfst.** Den größten Teil der Gefahr hast du hinter dir, aber nicht alles, und die Abhängigkeit bleibt. Geh als Erstes von hohen Stärken runter.
+- **Du nimmst nichts.** Gesundheitlich gibt es keinen Grund anzufangen.
+
+Du hörst gerade auf und denkst, mit dem Pflaster vergiftest du dich weiter? Nein. Eine feste Dosis für ein paar Wochen ist ein Hilfsmittel. Sorgen machen sollte dir die Gewohnheit ohne Enddatum.

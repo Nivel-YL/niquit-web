@@ -1,6 +1,6 @@
 ---
-title: "Parche, chicle o pastilla: ¿cuál terapia de reemplazo de nicotina funciona realmente?"
-description: "Parche, chicle o pastilla de nicotina: comparamos la evidencia científica para saber cuál terapia de reemplazo realmente ayuda a dejar de fumar."
+title: "Parche, chicle o pastilla de nicotina: ¿cuál funciona de verdad para dejar de fumar?"
+description: "Por separado, el parche, el chicle y la pastilla de nicotina funcionan casi igual. El parche junto con chicle o pastilla funciona mejor. Dosis y errores."
 publishDate: 2026-12-15
 lang: es
 draft: true
@@ -8,42 +8,56 @@ heroImage: /images/blog/patch-gum-or-lozenge-which-nicotine-replacement-actually
 cluster: G
 ---
 
-> Parche, chicle o pastilla de nicotina: comparamos la evidencia científica para saber cuál terapia de reemplazo realmente ayuda a dejar de fumar.
+Parche, chicle o pastilla de nicotina: por separado funcionan más o menos igual. Lo que marca la diferencia es combinarlos, el parche para todo el día y el chicle o la pastilla para los momentos difíciles. Es el resultado más claro de décadas de investigación, y aun así mucha gente compra una sola cosa y luego se extraña de que no baste.
 
-Estás en la farmacia mirando tres cajas distintas: el parche, el chicle y la pastilla. Todas prometen lo mismo, dejar de fumar, y ninguna etiqueta te dice cuál funciona mejor para tu caso. La terapia de reemplazo de nicotina casi duplica las probabilidades de éxito al dejar de fumar, según una revisión de ensayos clínicos aleatorizados de Nicotinell® de 2007. Pero "casi duplicar" no es lo mismo que "garantizar", y las tres opciones no son intercambiables.
+## ¿Funcionan de verdad los parches y los chicles de nicotina?
 
-La buena noticia es que no tienes que adivinar. Hay décadas de ensayos clínicos comparando estos productos cara a cara. Vamos a ver qué dicen realmente.
+Sí. Una revisión Cochrane (2018) con 133 ensayos y 64 640 personas encontró que la terapia con nicotina aumenta entre un 50 y un 60 % la probabilidad de dejar de fumar, frente a un placebo o a no tomar nada. Por tipos, el aumento fue de un 49 % con el chicle, un 52 % con las pastillas y un 64 % con el parche. Son cifras tan parecidas que la revisión no nombra un ganador.
 
-## ¿Es mejor el parche que el chicle o la pastilla de nicotina?
+Ahora, la parte menos cómoda: más probabilidad no es garantía. En un ensayo con parches de venta sin receta, a los seis meses no fumaba el 8,7 % de quienes llevaban el parche y el 4,3 % de quienes llevaban uno falso (Hays et al., 1999). El doble, y aun así una minoría. Si un parche no te funcionó, le ha pasado a muchísima gente, y no dice nada de tu fuerza de voluntad.
 
-Depende de qué estés midiendo. Un ensayo de Schnoll et al., publicado en Drug and Alcohol Dependence en 2010, encontró una tendencia hacia tasas de abstinencia más altas con el parche transdérmico frente a la pastilla, tanto al final del tratamiento (24,3% frente a 18,7%) como a los 6 meses (15,6% frente a 10,9%). La diferencia no alcanzó significancia estadística, pero la tendencia estuvo ahí en los dos ensayos.
+## ¿Es mejor el parche que el chicle o la pastilla?
 
-El parche tiene algo a su favor que el chicle y la pastilla no tienen: constancia. Libera nicotina de forma continua durante todo el día, sin que tengas que acordarte de usarlo cada dos horas. Eso importa más de lo que parece, porque el olvido es uno de los motivos por los que la gente abandona el tratamiento antes de tiempo.
+No está claro que lo sea. Cuando Cochrane (2023) comparó directamente el parche con las formas rápidas en ocho estudios, los resultados a largo plazo fueron similares. En un ensayo con 642 fumadores, a los seis meses el parche iba un poco por delante de la pastilla, 15,6 % frente a 10,9 %, pero pudo ser casualidad (Schnoll et al., 2010).
 
-Para fumadores muy dependientes, el parche también demostró ser claramente superior al placebo. El ensayo del New England Journal of Medicine de 1991 sobre el parche de nicotina sigue siendo uno de los más citados: la tasa de éxito a las seis semanas fue del 53% con parche de nicotina frente a solamente 17% con parche placebo. Con la medida más exigente (abstinencia continua durante 52 semanas), las cifras fueron 11% frente a 2%. Y un análisis secundario publicado en el Journal of Substance Abuse Treatment confirmó que el parche fue significativamente más efectivo que el placebo específicamente en fumadores de alta dependencia.
+Lo que sí se vio ahí es que tu preferencia cuenta: a quienes querían el parche les fue mejor con el parche. Así que elige según cómo fumas.
+
+- **Parche:** nicotina constante todo el día y te acuerdas de él una vez, pero no sirve para unas ganas repentinas. Va bien si fumas repartido durante el día.
+- **Chicle:** actúa cuando lo necesitas y te ocupa la boca. Hay que aprender la técnica, y con coronas o puentes resulta incómodo.
+- **Pastilla para chupar:** también actúa cuando la necesitas, no se mastica y en una reunión nadie se entera.
 
 ## ¿Qué diferencia hay entre el chicle y la pastilla de nicotina?
 
-Aquí la respuesta tiene un dato que sorprende a mucha gente: la pastilla entrega más nicotina que el chicle, no menos. Según un estudio publicado en Archives of Internal Medicine por Shiffman y colegas en 2002, comparada con chicle de 2 mg o 4 mg, la pastilla de nicotina libera entre un 25% y un 27% más de nicotina, medido por el área bajo la curva. La razón es mecánica: parte de la nicotina del chicle queda atrapada en la goma de mascar y nunca se absorbe, mientras que la pastilla se disuelve por completo y entrega toda su dosis.
+Sobre todo, la comodidad. La pastilla da alrededor de un 25 % más de nicotina que un chicle de la misma dosis, seguramente porque en el chicle siempre se queda una parte (Choi et al., 2003). En el ensayo que los comparó directamente, con 408 personas, a las ocho semanas lo había dejado el 15,1 % con pastillas y el 11,3 % con chicles, una distancia demasiado corta para sacar conclusiones (Pack et al., 2008). Con las pastillas habían engordado menos hasta ese momento, pero a los seis meses ya no había diferencia.
 
- Los autores del estudio en Wisconsin Medical Journal concluyeron que el chicle y la pastilla parecen igual de efectivos en conjunto, así que esa diferencia puntual no debería hacerte descartar el chicle sin más.
+## ¿Se puede usar el parche junto con chicles o pastillas?
 
- Si el miedo a engordar es uno de tus frenos para dejarlo, la pastilla puede ser la opción con menos fricción en ese aspecto concreto.
+Sí, y es la opción con las pruebas más sólidas. En la revisión Cochrane de 2023, 16 estudios con 12 169 personas mostraron que el parche junto con una forma rápida mejora el éxito a largo plazo en torno a un 27 % frente a un solo producto.
 
-Si fumas mucho y de forma muy dependiente, la dosis también importa.  Si vas a usar chicle, no te quedes corto con la dosis solo por comodidad.
+Esta es la gente que seguía sin fumar a los seis meses en dos grandes ensayos de Estados Unidos:
 
-## ¿Funciona mejor combinar parche y chicle o pastilla?
+- **Con asesoramiento (Piper et al., 2009):** 40,1 % con parche y pastilla, 34,4 % con el parche solamente, 33,5 % con la pastilla solamente
+- **En consultas normales (Smith et al., 2009):** 26,9 % con parche y pastilla, 17,7 % con el parche solamente, 19,9 % con la pastilla solamente
 
-Esta es probablemente la pregunta más importante de todas, y la respuesta es bastante clara: sí, combinar funciona mejor que usar un solo producto.
+La idea es sencilla. El parche mantiene a raya la abstinencia todo el día. El chicle o la pastilla se encargan del café, de la llamada, de la discusión. Sigue el prospecto de cada producto, no te pongas dos parches a la vez salvo que te lo diga un médico y, si dudas con las dosis, pregunta en la farmacia.
 
-Una revisión sistemática Cochrane de 2023 encontró que la eficacia aumenta entre un 17% y un 37% cuando se combinan tratamientos, como chicle y pastillas, o parche con una forma de acción rápida.  Una revisión sistemática de Stead y colegas en la Cochrane Database of Systematic Reviews confirmó que significativamente más fumadores lograron dejarlo combinando parche y chicle que usando solo el parche.
+## ¿Qué dosis elegir?
 
-La lógica detrás de esto tiene sentido si piensas en cómo fumas de verdad. El parche cubre el nivel base de nicotina que tu cuerpo espera durante el día. Pero cuando llega un antojo fuerte (después de comer, con el café, en una situación de estrés) necesitas algo de acción rápida que el parche no puede darte. Ahí es donde entra el chicle o la pastilla.
+Con chicles y pastillas, la guía es tu primer cigarrillo del día. Si lo enciendes en los primeros 30 minutos después de despertarte, 4 mg. Si es más tarde, 2 mg (MedlinePlus). No es un detalle: según Cochrane, el chicle de 4 mg funciona mejor que el de 2 mg, y la certeza es alta. El parche de 21 mg también superó al de 14 mg.
 
-## ¿Qué pasa si soy un fumador muy pesado o muy dependiente?
+Si fumas mucho, también merece la pena. En un ensayo con 1818 personas, entre los más dependientes llevaba sin fumar a las seis semanas el 48,7 % con pastillas de 4 mg y el 20,8 % con placebo (Shiffman et al., 2002).
 
-Si fumas 40 cigarrillos al día o más, o si sientes que tu dependencia es alta, la evidencia sigue siendo favorable. Un estudio publicado en el Journal of Substance Abuse Treatment en 2005 encontró que tanto el parche como la pastilla aumentaron significativamente las tasas de abstinencia continua a los 6 meses, incluso en fumadores muy pesados (40 o más cigarrillos diarios) y altamente dependientes. Una revisión sistemática de Cochrane encontró que las probabilidades de dejar de fumar aumentaban aproximadamente entre un 50% y un 70%, lo que representa aproximadamente el doble comparado con placebo, una cifra consistentemente reportada en la literatura académica desde finales de los noventa.
+## ¿Por qué falla tantas veces?
 
-Lo que sí conviene tener presente es que los resultados en la vida real suelen ser más modestos que en los ensayos clínicos, tal como señala la revisión de Cochrane sobre la terapia de reemplazo de nicotina, que advierte que la magnitud de la efectividad real puede ser menor que lo que las estimaciones de los ensayos sugieren. Eso no significa que no funcione, significa que el parche, el chicle o la pastilla son una herramienta, no una solución automática. Funcionan mejor cuando entiendes también qué está pasando con tus antojos y cuánto duran realmente, algo que explicamos con detalle en [cuánto dura realmente un antojo de nicotina](/es/blog/how-long-does-a-nicotine-craving-actually-last).
+Casi siempre por la forma de usarla:
 
-Si todavía no tienes claro cómo armar tu plan de las primeras semanas, te puede servir revisar [una guía de supervivencia para las primeras 72 horas sin nicotina](/es/blog/the-first-72-hours-without-nicotine-a-survival-guide), y si estás evaluando apoyarte también en una app para llevar el seguimiento, aquí tienes [una comparación honesta de apps para dejar la nicotina](/es/blog/how-to-choose-a-quit-nicotine-app-an-honest-comparison).
+- **Masticar el chicle como uno normal.** Mastica hasta notar un hormigueo, déjalo entre la mejilla y la encía, espera cerca de un minuto y repite durante media hora. Si no paras de masticar, te tragas la nicotina y te da hipo.
+- **Quedarse corto.** Durante las primeras seis semanas se aconsejan al menos nueve chicles o nueve pastillas al día (MedlinePlus). Con dos o tres, a menudo no llegas a la dosis que necesitas.
+- **Comer o beber a la vez.** Nada durante los 15 minutos anteriores ni mientras lo usas.
+- **Dejarlo demasiado pronto.** Los chicles y las pastillas están pensados para unas 12 semanas. Parar en la segunda porque ya te encuentras bien es una forma muy común de volver a fumar.
+
+Si estás embarazada, tienes una enfermedad del corazón o has tenido un infarto hace poco, habla antes con un médico.
+
+## Lo que no puede hacer
+
+La terapia con nicotina suaviza la parte física. Con el cigarrillo de después de cenar no puede hacer gran cosa, porque ahí lo que cuenta es la cena. Para esos momentos necesitas otro plan: empieza por [encontrar tus detonantes](/es/blog/smoking-triggers-how-to-identify-yours-and-break-the-loop). Si dudas entre el chicle y las bolsitas, aquí tienes [la comparación](/es/blog/nicotine-gum-versus-pouches-which-one-actually-helps-you-quit). Y si ya probaste todo esto, lee [cómo dejar de fumar cuando nada ha funcionado](/es/blog/how-to-quit-smoking-when-nothing-has-worked-before).

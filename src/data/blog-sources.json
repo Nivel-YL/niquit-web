@@ -747,5 +747,319 @@
       "title": "Nicotine Chemistry, Metabolism, Kinetics and Biomarkers (Benowitz et al., 2009)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2953858/"
     }
+  ],
+  "patch-gum-or-lozenge-which-nicotine-replacement-actually-works": [
+    {
+      "name": "Cochrane",
+      "title": "Nicotine replacement therapy versus control for smoking cessation (Hartmann-Boyce et al., 2018)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29852054/"
+    },
+    {
+      "name": "Cochrane",
+      "title": "Different doses, durations and modes of delivery of nicotine replacement therapy (Theodoulou et al., 2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37335995/"
+    },
+    {
+      "name": "American Journal of Public Health",
+      "title": "Over-the-counter nicotine patch therapy for smoking cessation (Hays et al., 1999)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10553392/"
+    },
+    {
+      "name": "Drug and Alcohol Dependence",
+      "title": "Nicotine patch vs. nicotine lozenge for smoking cessation: an effectiveness trial (Schnoll et al., 2010)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20004065/"
+    },
+    {
+      "name": "WMJ",
+      "title": "A comparison of the nicotine lozenge and nicotine gum: an effectiveness randomized controlled trial (Pack et al., 2008)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18777992/"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "Pharmacokinetics of a nicotine polacrilex lozenge (Choi et al., 2003)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14577980/"
+    },
+    {
+      "name": "Archives of General Psychiatry",
+      "title": "Randomized placebo-controlled trial of 5 smoking cessation pharmacotherapies (Piper et al., 2009)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19884613/"
+    },
+    {
+      "name": "Archives of Internal Medicine",
+      "title": "Comparative effectiveness of 5 smoking cessation pharmacotherapies in primary care clinics (Smith et al., 2009)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20008701/"
+    },
+    {
+      "name": "Archives of Internal Medicine",
+      "title": "Efficacy of a nicotine lozenge for smoking cessation (Shiffman et al., 2002)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12038945/"
+    },
+    {
+      "name": "MedlinePlus",
+      "title": "Nicotine Gum",
+      "url": "https://medlineplus.gov/druginfo/meds/a684056.html"
+    },
+    {
+      "name": "MedlinePlus",
+      "title": "Nicotine Lozenges",
+      "url": "https://medlineplus.gov/druginfo/meds/a606019.html"
+    }
+  ],
+  "vaping-withdrawal-symptoms-and-timeline-what-to-expect": [
+    {
+      "name": "National Cancer Institute",
+      "title": "Handling Nicotine Withdrawal and Triggers When You Decide To Quit Tobacco",
+      "url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/tobacco/withdrawal-fact-sheet"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "Effects of abstinence from tobacco: valid symptoms and time course (Hughes, 2007)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17365764/"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "Withdrawal Symptoms From E-Cigarette Abstinence Among Former Smokers (Hughes et al., 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31352486/"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "Withdrawal Symptoms From E-Cigarette Abstinence Among Adult Never-Smokers (Hughes et al., 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31504882/"
+    },
+    {
+      "name": "BMJ",
+      "title": "Change in mental health after smoking cessation: systematic review and meta-analysis (Taylor et al., 2014)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24524926/"
+    },
+    {
+      "name": "Clinical Pharmacology & Therapeutics",
+      "title": "Time response of cytochrome P450 1A2 activity on cessation of heavy smoking (Faber and Fuhr, 2004)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15289794/"
+    },
+    {
+      "name": "BMJ",
+      "title": "Weight gain in smokers after quitting cigarettes: meta-analysis (Aubin et al., 2012)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22782848/"
+    }
+  ],
+  "smoke-free-alternatives-to-cigarettes-ranked-by-real-risk": [
+    {
+      "name": "NHS",
+      "title": "Vaping to quit smoking",
+      "url": "https://www.nhs.uk/better-health/quit-smoking/ready-to-quit-smoking/vaping-to-quit-smoking/"
+    },
+    {
+      "name": "Cochrane",
+      "title": "Nicotine replacement therapy versus control for smoking cessation (Hartmann-Boyce et al., 2018)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29852054/"
+    },
+    {
+      "name": "Journal of Internal Medicine",
+      "title": "Snus, nicotine pouches and cardiovascular disease (Olsson et al., 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42706592/"
+    },
+    {
+      "name": "Frontiers in Pharmacology",
+      "title": "Small pouches, but high nicotine doses (Mallock-Ohnesorg et al., 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38841367/"
+    },
+    {
+      "name": "Tobacco Control",
+      "title": "Comparing the cancer potencies of emissions from vapourised nicotine products (Stephens, 2017)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28778971/"
+    },
+    {
+      "name": "Cochrane",
+      "title": "Electronic cigarettes for smoking cessation (Lindson et al., 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42642048/"
+    },
+    {
+      "name": "The Lancet",
+      "title": "Oral use of Swedish moist snuff (snus) and risk for cancer of the mouth, lung, and pancreas in male construction workers (Luo et al., 2007)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17498797/"
+    },
+    {
+      "name": "European Journal of Epidemiology",
+      "title": "Use of snus and acute myocardial infarction: pooled analysis of eight prospective studies (Hansson et al., 2012)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22722951/"
+    },
+    {
+      "name": "Cochrane",
+      "title": "Heated tobacco products for smoking cessation and reducing smoking prevalence (Tattan-Birch et al., 2022)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34988969/"
+    }
+  ],
+  "is-nicotine-itself-bad-for-you-what-the-research-says": [
+    {
+      "name": "NHS",
+      "title": "Vaping to quit smoking",
+      "url": "https://www.nhs.uk/better-health/quit-smoking/ready-to-quit-smoking/vaping-to-quit-smoking/"
+    },
+    {
+      "name": "Frontiers in Pharmacology",
+      "title": "Small pouches, but high nicotine doses (Mallock-Ohnesorg et al., 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38841367/"
+    },
+    {
+      "name": "European Journal of Epidemiology",
+      "title": "Use of snus and acute myocardial infarction: pooled analysis of eight prospective studies (Hansson et al., 2012)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22722951/"
+    },
+    {
+      "name": "European Heart Journal",
+      "title": "Nicotine and the cardiovascular system: unmasking a global public health threat (Münzel et al., 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41406987/"
+    },
+    {
+      "name": "Journal of Internal Medicine",
+      "title": "Snus, nicotine pouches and cardiovascular disease (Olsson et al., 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42706592/"
+    },
+    {
+      "name": "Cochrane",
+      "title": "Nicotine replacement therapy versus control for smoking cessation (Hartmann-Boyce et al., 2018)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29852054/"
+    },
+    {
+      "name": "The Lancet",
+      "title": "Oral use of Swedish moist snuff (snus) and risk for cancer of the mouth, lung, and pancreas in male construction workers (Luo et al., 2007)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17498797/"
+    },
+    {
+      "name": "Acta Paediatrica",
+      "title": "Nicotine Exposure During Pregnancy and Postnatal Cognitive Outcomes (Baguckaitė et al., 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42010928/"
+    },
+    {
+      "name": "Cochrane",
+      "title": "Pharmacological interventions for promoting smoking cessation during pregnancy (Claire et al., 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32129504/"
+    },
+    {
+      "name": "Handbook of Experimental Pharmacology",
+      "title": "Nicotine Chemistry, Metabolism, Kinetics and Biomarkers (Benowitz et al., 2009)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2953858/"
+    }
+  ],
+  "how-much-nicotine-is-in-a-vape-compared-to-a-cigarette": [
+    {
+      "name": "Handbook of Experimental Pharmacology",
+      "title": "Nicotine Chemistry, Metabolism, Kinetics and Biomarkers (Benowitz et al., 2009)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2953858/"
+    },
+    {
+      "name": "Tobacco Control",
+      "title": "Nicotine delivery and cigarette equivalents from vaping a JUULpod (Prochaska et al., 2022)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33762429/"
+    },
+    {
+      "name": "Tobacco Control",
+      "title": "JUUL, IQOS and own-brand cigarettes: nicotine delivery (Maloney et al., 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32041833/"
+    },
+    {
+      "name": "Scientific Reports",
+      "title": "Nicotine absorption from electronic cigarette use (Farsalinos et al., 2014)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24569565/"
+    },
+    {
+      "name": "Experimental and Clinical Psychopharmacology",
+      "title": "Electronic cigarette user plasma nicotine concentration and user experience (Hiler et al., 2017)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29048187/"
+    },
+    {
+      "name": "Addiction",
+      "title": "Nicotine delivery, retention and pharmacokinetics from various electronic cigarettes (St. Helen et al., 2016)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26430813/"
+    },
+    {
+      "name": "International Journal of Drug Policy",
+      "title": "Nicotine levels in electronic cigarette refill solutions (Goniewicz et al., 2015)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25724267/"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "Puff topography, device voltage, liquid nicotine concentration and nicotine yield (Talih et al., 2015)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25187061/"
+    }
+  ],
+  "how-long-nicotine-stays-in-your-body-blood-urine-drug-tests-and-how-long-one-pouch-keeps-working": [
+    {
+      "name": "Handbook of Experimental Pharmacology",
+      "title": "Nicotine Chemistry, Metabolism, Kinetics and Biomarkers (Benowitz et al., 2009)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2953858/"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "Factors influencing cotinine half-life during smoking abstinence in African American and Caucasian women (Ahijevych et al., 2002)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12521401/"
+    },
+    {
+      "name": "Cancer Research",
+      "title": "Quantitation of urinary metabolites of a tobacco-specific lung carcinogen after smoking cessation (Hecht et al., 1999)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9973205/"
+    },
+    {
+      "name": "Biomarkers",
+      "title": "Clinical considerations in study designs that use cotinine as a biomarker (Bramer and Kallungal, 2003)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12944172/"
+    },
+    {
+      "name": "Frontiers in Pharmacology",
+      "title": "Small pouches, but high nicotine doses (Mallock-Ohnesorg et al., 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38841367/"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "Pharmacokinetic Comparison of a Novel Non-tobacco-Based Nicotine Pouch (ZYN) With Conventional Swedish Snus and American Moist Snuff (Lunell et al., 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32319528/"
+    }
+  ],
+  "is-hookah-bad-for-you-nicotine-in-hookah-versus-cigarettes-and-how-to-quit": [
+    {
+      "name": "Public Health Reports",
+      "title": "Systematic Review and Meta-Analysis of Inhaled Toxicants from Waterpipe and Cigarette Smoking (Primack et al., 2016)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26843673/"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "Waterpipe smoking and nicotine exposure: a review of the current evidence (Neergaard et al., 2007)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17943617/"
+    },
+    {
+      "name": "NHS",
+      "title": "Paan, bidi and shisha",
+      "url": "https://www.nhs.uk/live-well/quit-smoking/paan-bidi-and-shisha-risks/"
+    },
+    {
+      "name": "JMA Journal",
+      "title": "Behavioral and Environmental Factors of Carbon Monoxide Poisoning due to Waterpipe Smoking (Muraki, 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41958626/"
+    },
+    {
+      "name": "Reviews in Cardiovascular Medicine",
+      "title": "Cardiovascular effects of waterpipe smoking (Al Ali et al., 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33070549/"
+    },
+    {
+      "name": "Circulation",
+      "title": "Water Pipe (Hookah) Smoking and Cardiovascular Disease Risk: AHA Scientific Statement (Bhatnagar et al., 2019)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30845826/"
+    },
+    {
+      "name": "Current Molecular Pharmacology",
+      "title": "Water Pipe Tobacco Smoking and Risk of Coronary Artery Disease (Morovatdar et al., 2021)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33357208/"
+    },
+    {
+      "name": "Food and Chemical Toxicology",
+      "title": "Tobacco-based and tobacco-free waterpipe products: toxicant yields (Shihadeh et al., 2012)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22406330/"
+    },
+    {
+      "name": "Cochrane",
+      "title": "Interventions for waterpipe smoking cessation (Asfar et al., 2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37286509/"
+    }
   ]
 }

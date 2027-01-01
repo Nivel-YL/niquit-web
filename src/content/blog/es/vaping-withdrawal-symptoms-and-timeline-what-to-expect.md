@@ -1,6 +1,6 @@
 ---
 title: "Síntomas de abstinencia del vapeo: qué esperar día a día"
-description: "Ansiedad, irritabilidad, antojos intensos. Te explicamos los síntomas de abstinencia del vapeo, cuánto duran y qué pasa en tu cerebro mientras tu cuerpo se reajusta."
+description: "La abstinencia del vapeo es peor los tres primeros días y suele pasar en 2 a 4 semanas. Síntomas, cómo evoluciona y cuándo pedir ayuda."
 publishDate: 2026-12-21
 lang: es
 draft: true
@@ -8,38 +8,67 @@ heroImage: /images/blog/vaping-withdrawal-symptoms-and-timeline-what-to-expect.s
 cluster: B
 ---
 
-> Ansiedad, irritabilidad, antojos intensos. Te explicamos los síntomas de abstinencia del vapeo, cuánto duran y qué pasa en tu cerebro mientras tu cuerpo se reajusta.
+Los síntomas de abstinencia del vapeo empiezan a las pocas horas, suelen ser peores los tres primeros días y se van casi todos en dos a cuatro semanas. Lo típico son las ganas de vapear, la irritabilidad, la ansiedad, la falta de concentración, dormir mal y tener más hambre. Es desagradable, para la mayoría no es peligroso, y te puedes preparar.
 
-Dejaste el vape hace seis horas y ya no puedes concentrarte en nada. Te sientes irritable sin motivo aparente, un poco triste, y solamente piensas en una cosa. Esto no es falta de voluntad: son los síntomas de abstinencia del vapeo, una respuesta química predecible que tu cerebro produce cuando deja de recibir nicotina. Y tiene un calendario bastante concreto.
+## ¿Cuáles son los síntomas al dejar de vapear?
 
-Según el protocolo de ensayo clínico NCT05367492 del NIH (2020), los síntomas de abstinencia aparecen a las pocas horas de dejar la nicotina, alcanzan su pico entre las 24 y las 48 horas, y pueden extenderse hasta cuatro semanas. Dentro de esa ventana hay de todo: ansiedad, inquietud, enfado, irritabilidad, tristeza, dificultad para concentrarte, más hambre de lo habitual, problemas para dormir y, por supuesto, el antojo constante de nicotina.
+Los mismos que con el cigarrillo, porque la sustancia es la misma. El Instituto Nacional del Cáncer de Estados Unidos (NCI) menciona:
+
+- ganas fuertes de nicotina
+- irritabilidad, enfado, frustración
+- ansiedad, inquietud, ánimo bajo
+- dificultad para concentrarse
+- problemas para dormir
+- más hambre de lo normal
+
+Hay quien tiene también sueños muy vivos, mareo, tos o estreñimiento (Hughes, 2007). Casi nadie los tiene todos a la vez y con toda su fuerza.
+
+Durante mucho tiempo estas listas salían de estudios con fumadores. En 2020 por fin se estudió a vapeadores: 109 exfumadores que vapeaban a diario lo dejaron seis días. Aumentaron todos los síntomas típicos, algo más suaves que al dejar el cigarrillo, y más o menos la mitad aguantó la semana entera. Un estudio más pequeño, con 30 vapeadores que nunca habían fumado, encontró los mismos síntomas en versión leve.
 
 ## ¿Cuánto duran los síntomas de abstinencia del vapeo?
 
-La buena noticia, si se puede llamar así, es que no es un camino sin final. El mismo protocolo del NIH señala que la mayoría de los síntomas remiten en una o dos semanas, y que nunca son peligrosos desde el punto de vista médico, aunque se sientan fatal. El pico está entre el primer y el segundo día, así que si llevas 36 horas sin vapear y sientes que es el peor momento de tu vida, probablemente estés justo en la cresta de la ola. Después, baja.
+Un calendario aproximado, según el NCI y esos estudios:
 
-Eso no significa que el día 10 o el día 20 vaya a ser perfecto. Hay personas a las que algún síntoma, normalmente el antojo puntual o el sueño irregular, les dura más de dos semanas. Pero la intensidad general cae de forma consistente a partir del tercer o cuarto día. Si quieres ver esto desglosado hora por hora y día por día, tenemos una guía completa en [las primeras 72 horas sin nicotina](/es/blog/the-first-72-hours-without-nicotine-a-survival-guide), y otra específica sobre [por qué el tercer día suele ser el peor](/es/blog/the-worst-days-of-nicotine-withdrawal-and-why-day-three-is-different).
+**Primeras horas.** Las primeras ganas pueden llegar una o dos horas después de la última calada. Es antes de lo que casi todos esperan, y no quiere decir que lo estés haciendo mal.
 
-## ¿Por qué me siento tan ansioso y de mal humor sin el vape?
+**Días 1 a 3.** Lo más duro. Las ganas vienen a menudo, duermes a ratos y te molesta cualquier cosa. La nicotina casi ha desaparecido de la sangre después del primer día.
 
-Aquí es donde entra la parte química, y entenderla ayuda a que los síntomas dejen de sentirse como un fracaso personal.
+**Días 4 a 7.** Sigue costando, pero los ratos tranquilos entre ola y ola se alargan.
 
-La nicotina se une a receptores nicotínicos del cerebro que, a su vez, provocan un aumento de dopamina, según explica un estudio publicado en PMC3188825 (NIH/NLM). Con el uso repetido, tu cerebro se acostumbra a ese flujo extra de dopamina y deja de producir tanta por su cuenta. Cuando quitas la nicotina, la transmisión dopaminérgica cae, y esa caída se correlaciona directamente con los síntomas físicos y emocionales de la abstinencia, según el mismo estudio.
+**Semanas 2 a 4.** Bajan la irritabilidad y la inquietud, y vuelve la concentración. Las ganas duran menos y van ligadas a momentos concretos: el coche, el descanso, la primera copa.
 
-Estudios preclínicos citados en el protocolo NCT01511614 del NIH (2011) muestran algo parecido: la abstinencia aguda de nicotina reduce la liberación de dopamina en el núcleo accumbens, una zona clave del circuito de recompensa, y además eleva el umbral de recompensa cerebral. En palabras simples: necesitas más estímulo para sentir lo mismo de placer que antes sentías con facilidad. Una investigación publicada en el Journal of Neuroscience (2025) añade que esos niveles reducidos de dopamina en el núcleo accumbens elevan el umbral de recompensa y contribuyen a síntomas parecidos a la depresión durante la abstinencia crónica.
+**Después de un mes.** Casi todo lo físico ha pasado. Alguna vez pueden volver las ganas, semanas o meses después y sin venir a cuento. Se pasan igual que las demás.
 
-Hay un segundo sistema implicado. Según PMC2946180 (NIH/NLM), tanto la baja actividad del sistema dopaminérgico como la activación del sistema CRF (el que regula la respuesta al estrés) parecen mediar los síntomas de abstinencia que, con frecuencia, llevan a la recaída. Es decir, no solo te falta el "subidón", también tu sistema de estrés está más activo de lo normal. Por eso la ansiedad y la irritabilidad van de la mano en esos primeros días. Si esta parte te preocupa en particular, tenemos un artículo dedicado a [qué es normal y qué no en la ansiedad al dejar la nicotina](/es/blog/quitting-nicotine-and-anxiety-what-is-normal-and-what-to-do).
+Si ya lo intentaste y recaíste, mira [si las ganas de vapear desaparecen algún día](/es/blog/do-vape-cravings-ever-actually-go-away).
+
+## ¿Por qué tienes tanta ansiedad y mal humor sin el vape?
+
+Tu cerebro se acostumbró a recibir nicotina muchas veces al día. Cuando deja de llegar, necesita un tiempo para reajustarse. Mientras tanto, todo parece un poco más ruidoso de la cuenta.
+
+Y aquí hay una trampa. Durante meses una calada te calmaba, así que parece evidente que el vape te quitaba la ansiedad. En buena parte, lo que te quitaba era la abstinencia de la calada anterior. En 26 estudios con fumadores, quienes llevaban al menos seis semanas sin fumar tenían menos ansiedad, depresión y estrés que quienes seguían fumando (Taylor et al., BMJ, 2014). Eran fumadores y no vapeadores, pero la nicotina es la misma. Hay más en [dejar la nicotina y la ansiedad](/es/blog/quitting-nicotine-and-anxiety-what-is-normal-and-what-to-do).
+
+## ¿Por qué duermes mal al dejar de vapear?
+
+Dormir a ratos y tener sueños raros está entre las quejas más comunes, y suele mejorar en unas semanas. Dos cosas ayudan rápido: saca el vape del dormitorio y toma menos café. Al dejar de fumar, el cuerpo elimina la cafeína más despacio y la misma taza hace más efecto. Eso es cosa del humo; si nunca has fumado, la razón es más simple: el café y el mal sueño no se llevan bien. Lo contamos en [nicotina y sueño](/es/blog/nicotine-and-sleep-night-sweats-insomnia-vivid-dreams).
 
 ## ¿Es normal subir de peso al dejar el vapeo?
 
-Sí, y es más común de lo que crees. El protocolo NCT05367492 del NIH reporta un aumento de peso promedio de entre 3 y 5 kilos tras dejar la nicotina. Esto pasa por dos razones: la nicotina suprime el apetito, así que al quitarla comes más, y además el metabolismo se ajusta ligeramente. No es una señal de que algo vaya mal contigo, es parte del mismo reajuste químico que produce los demás síntomas.
+Puede que subas un poco. En fumadores la media es de 4 a 5 kg en un año, con diferencias enormes: un 16 % adelgazó y un 13 % engordó más de 10 kg (Aubin et al., BMJ, 2012). Para quienes vapean no hay datos igual de buenos a largo plazo. En el estudio de seis días, el peso subió ligeramente durante la primera semana.
 
-Si te preocupa este punto específico, vale la pena planificarlo con antelación: tener snacks saludables a mano, mantener alguna rutina de movimiento, y sobre todo no juzgarte por ello durante las primeras semanas.
+El hambre es real, aunque en parte son la mano y la boca buscando qué hacer. Comer a tus horas funciona mejor que la fuerza de voluntad. Y la dieta puede esperar a que pase el primer mes.
 
-## Lo que esto significa para tu día a día
+## ¿Es peligrosa la abstinencia?
 
-Entender el mecanismo no elimina la molestia, pero cambia cómo la interpretas. Cuando sepas que ese antojo a las 48 horas es literalmente el pico químico previsto por la ciencia, y no una señal de que "no tienes suficiente fuerza de voluntad", es más fácil aguantar hasta que pase. Y va a pasar: el propio cuerpo de investigación lo confirma, no es solo optimismo.
+Para la mayoría, no. No se parece a la del alcohol, que puede poner en riesgo la vida. Lo que hay que tomarse en serio es el ánimo. Si lo ves todo sin salida, si la tristeza no se va después de unas semanas o si piensas en hacerte daño, contacta enseguida con un médico o con un teléfono de ayuda. Y si tomas medicación para la salud mental, avisa a tu médico de que lo estás dejando, porque a veces hay que ajustar la dosis.
 
-Si vienes del cigarrillo tradicional y pasaste al vapeo pensando que sería más fácil de dejar, quizás te interese leer por qué, en muchos casos, [los vapes desechables son incluso más difíciles de abandonar](/es/blog/why-disposable-vapes-are-so-hard-to-quit) que el tabaco. Y si todavía dudas si tu relación con el vapeo cuenta como adicción real, este artículo sobre [las señales de adicción al vapeo](/es/blog/are-you-addicted-to-vaping-signs-and-science) puede darte claridad antes de empezar.
+El dolor en el pecho, los desmayos o la falta de aire no son síntomas normales de abstinencia. Pide atención médica.
 
-Para una guía completa de cómo encarar el proceso de dejarlo, paso a paso y sin promesas vacías, tenemos [una guía realista para dejar de vapear](/es/blog/how-to-quit-vaping-a-realistic-step-by-step-guide) que complementa justo lo que acabas de leer aquí.
+## ¿Qué ayuda la primera semana?
+
+1. **Deshazte del aparato.** Guardarlo en un cajón no cuenta. Las ganas se llevan mejor cuando el vape no está en la habitación de al lado.
+2. **Espera a que pase la ola.** Las ganas suben, llegan al máximo y bajan. Con diez minutos haciendo otra cosa suele bastar. Aquí tienes [qué hacer en su lugar](/es/blog/what-to-do-instead-of-smoking-6-replacements-that-work).
+3. **Piensa en la terapia con nicotina.** Si vapeas nada más despertarte, un parche o un chicle suavizan lo peor. [Cuál funciona](/es/blog/patch-gum-or-lozenge-which-nicotine-replacement-actually-works) lo explicamos aparte, y en la farmacia te ayudan con la dosis.
+4. **Díselo a alguien.** Basta con que sepa que hasta la semana que viene puedes saltar por cualquier cosa.
+5. **Elige bien la fecha.** Que los tres primeros días no caigan en un examen ni en una boda.
+
+El plan completo está en [cómo dejar de vapear paso a paso](/es/blog/how-to-quit-vaping-a-realistic-step-by-step-guide). Los tres primeros días son los que más cuestan. Mejor pasarlos una sola vez.

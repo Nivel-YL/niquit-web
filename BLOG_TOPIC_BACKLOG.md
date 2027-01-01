@@ -559,42 +559,92 @@ topics:
   cluster: C
   status: skipped
   published: {}
-- id: F-07
-  title_en: How long nicotine stays in your body (blood, urine, drug tests), and how
-    long one pouch keeps working
-  cluster: F
-  status: drafted
+- id: G-06
+  title_en: Patch, gum or lozenge, which nicotine replacement actually works
+  cluster: G
+  status: approved
+  published: {}
+- id: B-06
+  title_en: Vaping withdrawal symptoms and timeline, what to expect
+  cluster: B
+  status: approved
   published: {}
 - id: H-04
   title_en: Smoke-free alternatives to cigarettes ranked by real risk
   cluster: H
-  status: drafted
+  status: approved
   published: {}
 - id: H-05
   title_en: Is nicotine itself bad for you? What the research says
   cluster: H
-  status: drafted
+  status: approved
   published: {}
-- id: G-06
-  title_en: Patch, gum or lozenge, which nicotine replacement actually works
-  cluster: G
-  status: drafted
+- id: B-07
+  title_en: How much nicotine is in a vape compared to a cigarette
+  cluster: B
+  status: approved
+  published: {}
+- id: F-07
+  title_en: How long nicotine stays in your body (blood, urine, drug tests), and how
+    long one pouch keeps working
+  cluster: F
+  status: approved
   published: {}
 - id: D-05
   title_en: Is hookah bad for you? Nicotine in hookah versus cigarettes, and how to
     quit
   cluster: D
-  status: drafted
+  status: approved
   published: {}
-- id: B-07
-  title_en: How much nicotine is in a vape compared to a cigarette
-  cluster: B
-  status: drafted
+- id: A-19
+  title_en: ZYN vs Velo, which is stronger and what actually differs
+  cluster: A
+  status: pending
   published: {}
-- id: B-06
-  title_en: Vaping withdrawal symptoms and timeline, what to expect
-  cluster: B
-  status: drafted
+- id: A-20
+  title_en: Can you swallow ZYN spit, and what happens if you swallow a pouch
+  cluster: A
+  status: pending
+  published: {}
+- id: F-08
+  title_en: Nicotine sickness, what too much nicotine feels like and what to do
+  cluster: F
+  status: pending
+  published: {}
+- id: A-21
+  title_en: What snus does to your body, effects and risks
+  cluster: A
+  status: pending
+  published: {}
+- id: A-22
+  title_en: ZYN hiccups, sore throat and upset stomach, why it happens
+  cluster: A
+  status: pending
+  published: {}
+- id: A-23
+  title_en: Do caffeine pouches damage your gums?
+  cluster: A
+  status: pending
+  published: {}
+- id: F-09
+  title_en: Weight gain after quitting nicotine, how much and how to limit it
+  cluster: F
+  status: pending
+  published: {}
+- id: F-10
+  title_en: Headache after quitting nicotine, how long it lasts
+  cluster: F
+  status: pending
+  published: {}
+- id: F-11
+  title_en: Why you are so tired after quitting nicotine
+  cluster: F
+  status: pending
+  published: {}
+- id: F-12
+  title_en: Does nicotine raise your blood pressure?
+  cluster: F
+  status: pending
   published: {}
 BACKLOG-->
 

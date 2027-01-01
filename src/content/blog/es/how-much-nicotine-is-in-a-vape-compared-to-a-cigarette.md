@@ -1,6 +1,6 @@
 ---
 title: "¿Cuánta nicotina tiene un vape comparado con un cigarrillo?"
-description: "Comparamos cuánta nicotina libera un vape frente a un cigarrillo: dosis, absorción y por qué la etiqueta del líquido no siempre dice la verdad."
+description: "Un cigarrillo le da a tu cuerpo entre 1 y 1,5 mg de nicotina; un pod fuerte puede equivaler a una cajetilla. Cómo calcular la que te da tu vape."
 publishDate: 2026-12-15
 lang: es
 draft: true
@@ -8,42 +8,60 @@ heroImage: /images/blog/how-much-nicotine-is-in-a-vape-compared-to-a-cigarette.s
 cluster: B
 ---
 
-> Comparamos cuánta nicotina libera un vape frente a un cigarrillo: dosis, absorción y por qué la etiqueta del líquido no siempre dice la verdad.
+Cuánta nicotina tiene un vape comparado con un cigarrillo depende de dos cosas: lo fuerte que es el líquido y cuánto gastas. Un cigarrillo le da a tu cuerpo entre 1 y 1,5 mg de nicotina. Un pod fuerte, en total, puede acercarse a una cajetilla. La diferencia es que el cigarrillo se acaba y el vape no.
 
-Un solo cartucho de JUUL, con 59 mg de nicotina por mililitro, equivale en dosis a fumarse unos 18 cigarrillos si lo usas con regularidad, según un estudio de 2024 publicado en ACS Chemical Research and Toxicology. Esa cifra sorprende a mucha gente que cambió el cigarrillo por el vape pensando que así metía menos nicotina en el cuerpo. La realidad es más complicada, y depende del dispositivo, del líquido y de cómo lo uses.
+## ¿Cuánta nicotina tiene un cigarrillo?
 
-No hay una respuesta única a cuánta nicotina tiene un vape comparado con un cigarrillo, porque un vape no es un producto estandarizado como lo es un cigarrillo de fábrica. Un Marlboro siempre te da más o menos lo mismo. Un vape puede darte una quinta parte de esa dosis o el doble, según la concentración del líquido y cuántas caladas des.
-
-## ¿Un vape libera más nicotina que un cigarrillo?
-
-En los primeros minutos de uso, normalmente no. Un estudio publicado en Nature en 2014 encontró que los cigarrillos electrónicos entregan entre un tercio y un cuarto de la nicotina que entrega un cigarrillo de tabaco tras cinco minutos de uso. Otro estudio de 2015 (PubMed/NIH) confirmó algo parecido: incluso en vapeadores experimentados, los niveles de nicotina en sangre a los cinco minutos seguían siendo más bajos que después de fumar un solo cigarrillo.
-
-La explicación está en la velocidad de absorción. Un cigarrillo manda nicotina al cerebro casi de inmediato: según un estudio de 1999 (PubMed/NIH), fumar produce concentraciones arteriales de nicotina de unos 49 ng/ml a los cuatro minutos. El vapeo, en cambio, absorbe la nicotina sobre todo por la mucosa de la boca, un proceso más lento. Un estudio publicado en Journal of Psychopharmacology (Springer, 2016) lo midió directamente: un solo cigarrillo genera concentraciones de nicotina en plasma de entre 15 y 20 ng/ml, mientras que una hora de vapeo libre llegó hasta 14-16 ng/ml. Parecido, pero repartido en más tiempo y más caladas.
+El tabaco de un cigarrillo contiene entre 10 y 14 mg de nicotina, pero a la sangre llegan entre 1 y 1,5 mg (Benowitz et al., 2009). El resto se quema, se va con el humo o se queda en la colilla. Para comparar bien hay que contar lo que se absorbe: en 20 cigarrillos, unos 20 o 30 mg.
 
 ## ¿Cuánta nicotina hay realmente en el líquido de un vape?
 
-Aquí está el problema de fondo: la etiqueta miente más de lo que crees. Un informe de 2018 de las National Academies of Sciences, Engineering, and Medicine encontró que la concentración de nicotina en líquidos usados por vapeadores experimentados iba de 9 a 24 mg/ml, con un promedio de 17.6 mg/ml.
+La cuenta sale de la etiqueta. Multiplica la concentración por el volumen:
 
-Pero el número en la botella no siempre coincide con lo que hay dentro. Un estudio de 2018 (PubMed/NIH) analizó líquidos etiquetados como 18 mg/ml y encontró niveles reales de entre 11.6 y 27.4 mg/ml: algunas muestras tenían hasta un 35% menos nicotina de lo anunciado, y otras hasta un 52% más. Todavía más llamativo: en líquidos etiquetados como "0 mg/ml", sin nicotina, el mismo estudio detectó nicotina en el 91.4% de las muestras, con rangos de hasta 23.9 mg/ml. Si pensabas que tu vape "sin nicotina" te estaba sacando del enganche, probablemente no era así.
+- 2 ml a 20 mg/ml, el máximo legal en la Unión Europea: 40 mg en el líquido
+- 2 ml a 50 mg/ml, habitual en Estados Unidos: 100 mg
+- 10 ml a 6 mg/ml, un frasco para recargar: 60 mg
 
-Si ya pasaste por las pouches de nicotina y te preguntas cómo se comparan con el vapeo, hay un análisis similar en [cuánta nicotina tiene realmente una pouch comparada con un cigarrillo](/es/blog/how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette).
+Eso es lo que hay en el líquido, no en ti. Una parte se queda en el aparato y otra la vuelves a soltar al aire.
 
-## ¿Por qué algunos vapes dan más nicotina que un cigarrillo?
+El ejemplo mejor estudiado es el pod de JUUL. Laboratorios independientes encontraron entre 39 y 48 mg de nicotina en el líquido. En 200 caladas pasan al vapor entre 14 y 33 mg, según el estudio, lo que los autores traducen en 13 a 30 cigarrillos. Cuando un grupo de fumadores se pasó a JUUL durante cinco días, un pod equivalió a unos 18 (Prochaska et al., 2022). "Más o menos una cajetilla, con mucha variación" es un buen resumen.
 
-La potencia del líquido lo cambia todo. Un estudio de 2017 (PubMed/NIH) calculó que un cigarrillo libera entre 1.54 y 2.0 mg de nicotina en una fumada completa. Con líquidos de concentración media (6 a 14 mg/ml), diez caladas de vape entregan solo entre 0.21 y 0.42 mg, bastante menos que un cigarrillo. Pero con líquidos de alta concentración, 37 mg/ml o más, diez caladas pueden entregar hasta 2.5 mg, una dosis comparable o superior a la de un cigarrillo entero.
+Si la etiqueta pone un porcentaje, multiplícalo por diez: un 2 % son unos 20 mg/ml, y un 5 %, unos 50 mg/ml.
 
-Un estudio de 2016 (PubMed/NIH) lo confirmó con un cartucho de 36 mg/ml: diez caladas igualaban o superaban la dosis de nicotina de diez caladas de un cigarrillo convencional. Y en un estudio de 2016 (PubMed/NIH), vapeadores experimentados que usaron su propio dispositivo durante 90 minutos, con un líquido promedio de 9.4 mg/ml, llegaron a picos de 12.8 ng/ml en sangre, una cifra comparable a la de fumar un cigarrillo.
+## ¿Un vape da más nicotina que un cigarrillo?
 
-Es decir: los pods desechables modernos, muchos con concentraciones altas tipo sales de nicotina, pueden estar metiéndote tanta o más nicotina que el cigarrillo que dejaste. Esto explica en parte por qué [los vapes desechables son tan difíciles de dejar](/es/blog/why-disposable-vapes-are-so-hard-to-quit).
+De una sentada, normalmente menos. A lo largo del día, es fácil que sea más.
 
-## ¿El cuerpo absorbe igual la nicotina de un vape que la de un cigarrillo?
+En un estudio de laboratorio con 10 caladas de cada producto, la nicotina en sangre subió a unos 20 ng/ml con su cigarrillo habitual y a unos 10 con JUUL (Maloney et al., 2020). Los aparatos antiguos con líquido más flojo daban todavía menos: a los cinco minutos, entre un tercio y un cuarto de un cigarrillo (Farsalinos et al., 2014).
 
-No del todo, y esto importa para entender la adicción. Aunque la dosis total pueda ser similar, un estudio de 2024 publicado en The Lancet sobre absorción de nicotina de segunda mano encontró que los vapeadores retienen más del 99% de la nicotina que inhalan, un porcentaje muy alto que sugiere una eficiencia de absorción notable pese a la entrada más lenta.
+La práctica lo cambia todo. Con el mismo aparato y el mismo líquido, los vapeadores habituales llegaron a 17,9 ng/ml en 10 caladas y los novatos se quedaron en 6,9 (Hiler et al., 2017). Sin darte cuenta, vas dando caladas más largas. Por eso un vape que la primera semana te parecía flojo puede igualar a un cigarrillo unos meses después, con el mismo número en la etiqueta.
 
-Un estudio de 2019 (PubMed/NIH) añade otro matiz: los niveles de nicotina en el vapor del vape suelen ser iguales o menores que en el humo del cigarrillo, pero la nicotirina (un subproducto) aparece en concentraciones mucho más altas por unidad de nicotina emitida. Por otro lado, los sistemas de tabaco calentado como IQOS quedan por debajo de ambos: un estudio de 2022 (PubMed/NIH) encontró que IQOS entrega cerca de la mitad de nicotina que un cigarrillo en 30 minutos, y en uso libre tras abstinencia nocturna, menos nicotina que tanto el cigarrillo como el JUUL.
+## ¿Por qué un cigarrillo pega más fuerte?
 
-## Lo que esto significa si estás intentando dejarlo
+Por la velocidad y la dosis. En los dos casos la nicotina entra por los pulmones, así que ambos actúan en minutos. Después de vapear, el máximo en sangre llega a los 2 o 5 minutos, y el cuerpo retiene cerca del 94 % de la nicotina que inhala (St. Helen et al., 2016). Pero un cigarrillo lleva más nicotina en cada calada, la subida es más brusca y, cuanto más brusca, más se nota.
 
-Si cambiaste el cigarrillo por el vape pensando en reducir nicotina, puede que no lo estés logrando, sobre todo si usas pods de alta concentración o líquidos etiquetados de forma poco fiable. La velocidad de absorción es distinta, pero la dosis total y la dependencia que genera pueden ser iguales o peores.
+Por eso mucha gente que se cambia acaba vapeando casi sin parar: compensa con frecuencia lo que le falta de fuerza.
 
-Si te preguntas si tu vapeo actual cuenta como una adicción real, hay señales concretas que lo indican en [¿Estás enganchado al vapeo? Señales y ciencia](/es/blog/are-you-addicted-to-vaping-signs-and-science). Y si ya decidiste dejarlo, la guía paso a paso en [cómo dejar de vapear: una guía realista](/es/blog/how-to-quit-vaping-a-realistic-step-by-step-guide) te explica por dónde empezar sin depender de adivinar cuánta nicotina te estás metiendo.
+## ¿Te puedes fiar de la etiqueta?
+
+En general sí, pero no del todo. Al analizar 91 líquidos de Estados Unidos, Corea del Sur y Polonia, cerca de uno de cada cinco se desviaba más de un 20 % de lo que decía, y algunos "sin nicotina" tenían restos (Goniewicz et al., 2015). En la Unión Europea el etiquetado ha mejorado desde que las normas son más estrictas.
+
+El aparato importa tanto como el número. En pruebas de laboratorio, la nicotina que salía variaba más de 50 veces según la potencia, el líquido y la duración de la calada (Talih et al., 2015). Subir los vatios es subir la dosis.
+
+## ¿Cómo calculas la tuya?
+
+Olvídate de las caladas y cuenta el líquido. Durante una semana normal, apunta cuántos pods o mililitros gastas. Después:
+
+1. Mililitros al día × mg/ml = miligramos de nicotina en el líquido al día.
+2. Quédate con la mitad, más o menos. Es una estimación prudente de lo que pasa al vapor.
+3. Divide entre 1 y 1,5 y tendrás una cifra aproximada de cigarrillos.
+
+Un ejemplo: un pod de 2 ml a 20 mg/ml te dura dos días. Son 20 mg al día en el líquido, unos 10 en el vapor, o sea, entre 7 y 10 cigarrillos. No es un análisis de laboratorio, pero es mejor que ir a ojo.
+
+## Qué significa esto si quieres dejarlo
+
+El vape no tiene un final natural. Un cigarrillo se acaba en unos minutos, la cajetilla se vacía y para fumar hay que salir a la calle. El vape está siempre en la mano, y eso explica en buena parte [por qué cuesta tanto dejar los vapes desechables](/es/blog/why-disposable-vapes-are-so-hard-to-quit).
+
+Si prefieres bajar poco a poco, empieza por la concentración y vigila los mililitros, porque con un líquido más flojo mucha gente vapea más. Si el consumo sube, no has bajado nada. Si prefieres cortar de golpe, aquí tienes [un plan realista para dejar de vapear](/es/blog/how-to-quit-vaping-a-realistic-step-by-step-guide) y [cómo es la abstinencia del vapeo](/es/blog/vaping-withdrawal-symptoms-and-timeline-what-to-expect).
+
+Y no saques de la comparación con la cajetilla que vapear es tan peligroso como fumar. En nicotina puede igualarla. El alquitrán y el monóxido de carbono del tabaco quemado no los lleva.

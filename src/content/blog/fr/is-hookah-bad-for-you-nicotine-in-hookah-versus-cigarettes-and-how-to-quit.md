@@ -1,6 +1,6 @@
 ---
-title: "La chicha est-elle mauvaise pour la santé ? Nicotine, comparaison avec la cigarette et comment arrêter"
-description: "La chicha est-elle vraiment moins nocive que la cigarette ? Comparaison de la nicotine, des risques réels et des pistes concrètes pour arrêter."
+title: "La chicha est-elle mauvaise pour la santé ? Chicha ou cigarette, nicotine et comment arrêter"
+description: "La chicha est-elle dangereuse ? Une séance, c'est bien plus de fumée qu'une cigarette, avec du monoxyde de carbone. Nicotine, risques et arrêt."
 publishDate: 2026-12-15
 lang: fr
 draft: true
@@ -8,50 +8,53 @@ heroImage: /images/blog/is-hookah-bad-for-you-nicotine-in-hookah-versus-cigarett
 cluster: D
 ---
 
-> La chicha est-elle vraiment moins nocive que la cigarette ? Comparaison de la nicotine, des risques réels et des pistes concrètes pour arrêter.
+La chicha est-elle mauvaise pour la santé ? Oui. L'eau refroidit la fumée, elle ne la nettoie pas. En une séance, tes poumons reçoivent beaucoup plus de fumée qu'avec une cigarette, avec de la nicotine, du goudron et du monoxyde de carbone. Pour autant, une chicha ne « vaut » pas cent cigarettes, et ce chiffre qu'on entend partout mérite une explication.
 
-Tu passes une soirée entre amis, une chicha au centre de la table, et quelqu'un lance : "au moins c'est filtré par l'eau, c'est moins grave que la cigarette." C'est l'idée reçue la plus répandue sur le narguilé. Mais la question de savoir si la chicha est mauvaise pour la santé mérite une réponse précise, et les chiffres disponibles changent complètement l'image qu'on s'en fait.
+## La chicha est-elle pire que la cigarette ?
 
-## La chicha contient-elle vraiment plus de nicotine qu'une cigarette ?
+Une séance contre une cigarette, oui. Une analyse de 17 études arrive à environ 74 litres de fumée par séance, contre 0,6 litre pour une cigarette (Primack et al., 2016). Il y a aussi plus de nicotine, plus de goudron et plus de monoxyde de carbone.
 
-L'eau ne filtre quasiment rien. Selon HealthyChildren.org, le site de l'Académie américaine de pédiatrie, plus de 95% de la nicotine présente dans la fumée reste disponible malgré le passage dans la chambre d'eau. Autrement dit, le fameux filtre liquide est surtout un argument marketing.
+C'est de là que vient « une chicha, c'est 100 cigarettes » : 74 divisé par 0,6, ça fait un peu plus de cent. Mais on compare un volume de fumée, pas les dégâts ni la nicotine. La fumée de chicha est moins dense, et personne n'en fume vingt par jour.
 
-Les études qui chiffrent précisément l'écart varient, mais toutes vont dans le même sens.  D'autres mesures, rapportées par Drozdogan en 2026, parlent d'environ 11 fois plus de monoxyde de carbone, 25 fois plus de goudron et 2,3 fois plus de nicotine sur une session comparée à une cigarette. MedicineNet avance de son côté des chiffres encore plus élevés : jusqu'à 36 fois plus de goudron, 15 fois plus de monoxyde de carbone et 70% de nicotine en plus par rapport à une seule cigarette.
+Tout dépend donc de la fréquence. Une fois par mois, l'exposition est plus faible qu'avec un paquet par jour. Tous les soirs, c'est une autre histoire, et la nicotine le montre bien.
 
-Les chiffres diffèrent selon la méthode de mesure, mais aucune de ces études ne va dans le sens de "la chicha, c'est plus léger."
+## Combien de nicotine dans une chicha par rapport à une cigarette ?
 
-## Une session de chicha équivaut à combien de cigarettes ?
+Des chercheurs ont mesuré ce qui arrive vraiment dans le corps. D'après une synthèse de six études (Neergaard et al., 2007) :
 
-C'est la question que tout le monde pose, et la réponse est brutale. Toujours selon HealthyChildren.org, une seule session de narguilé équivaut à fumer 100 cigarettes ou plus. Ce chiffre s'explique en partie par la durée : une session dure souvent 45 minutes à une heure, parfois plus, contre quelques minutes pour une cigarette.
+- une seule séance, chez quelqu'un qui ne fume pas la chicha tous les jours, apporte autant de nicotine qu'environ 2 cigarettes dans la journée
+- la chicha quotidienne équivaut à environ 10 cigarettes par jour
 
-L'Organisation mondiale de la santé, citée par MedicineNet, souligne que la session de chicha expose le fumeur à de la fumée sur une période bien plus longue que la cigarette, ce qui peut augmenter l'exposition aux mêmes toxines et cancérigènes. Et comme la fumée de chicha est refroidie par l'eau, elle est plus facile à inhaler profondément. Selon une analyse publiée dans Environmental Health and Preventive Medicine (Springer) en 2019, ce refroidissement facilite une inhalation plus profonde, ce qui peut aggraver les effets secondaires.
+Dix par jour, c'est un vrai tabagisme. C'est pour ça que des gens qui n'ont jamais touché une cigarette deviennent irritables et nerveux quand ils sautent leur chicha. La quantité exacte varie beaucoup selon le tabac, le foyer, le charbon et la durée.
+
+## L'eau filtre-t-elle la fumée ?
+
+Pas assez pour que ça compte. Selon le NHS, la fumée de chicha contient, comme celle de la cigarette, des quantités importantes de substances cancérogènes et des gaz toxiques comme le monoxyde de carbone. Ce que l'eau change, c'est la sensation : une fumée fraîche et douce s'inhale plus profondément et plus longtemps. Elle paraît inoffensive, et tu en prends davantage.
 
 ## Quels sont les risques pour le cœur et les poumons ?
 
-La même revue de 2019 dans Environmental Health and Preventive Medicine a calculé un risque accru de maladie cardiaque chez les fumeurs de chicha, avec un rapport de cotes de 1,67 (intervalle de confiance à 95% entre 1,25 et 2,24). Les effets immédiats incluent une hausse de la tension artérielle systolique et moyenne, ainsi qu'une accélération du rythme cardiaque.
+**Le monoxyde de carbone, dès ce soir.** Le charbon brûle tout du long et dégage du monoxyde de carbone, qui prend la place de l'oxygène dans le sang. Une synthèse de 2026 a réuni 68 cas d'intoxication aiguë après une chicha. Les signes les plus fréquents : malaise avec perte de connaissance, mal de tête, vertiges, nausées. Une heure a parfois suffi, y compris en terrasse, et même chez des gens simplement assis à côté. Si quelqu'un à table a un violent mal de tête, se sent partir ou s'évanouit, sortez à l'air libre et appelez les secours. Ce n'est pas « du tabac trop fort ».
 
-Du côté des poumons, la Cleveland Clinic note en 2025 que les arômes à base d'huile utilisés dans le tabac à chicha sont particulièrement inflammatoires et abîment les petites voies respiratoires. Les éléments chauffants contiennent des résistances métalliques qui peuvent libérer des ions de métaux lourds, provoquant inflammation et dommages pulmonaires substantiels.
+**Le cœur, avec les années.** Pendant la séance, le pouls et la tension montent tout de suite, et les habitués ont un cholestérol et une glycémie moins bons que les non-fumeurs (Al Ali et al., 2020). L'American Heart Association associe l'usage prolongé à un risque plus élevé de maladie coronarienne. Reste à savoir de combien : dans une petite analyse de trois études, au-delà de 40 à 50 séances par an, le risque était à peu près le double de celui des fumeurs plus occasionnels (Morovatdar et al., 2021).
 
-La liste des substances toxiques présentes dans la fumée reste longue : monoxyde de carbone, arsenic, sélénium, mercure, plomb, benzène, à des niveaux qui peuvent devenir dangereux en une seule session, toujours selon HealthyChildren.org. Des cas d'intoxication au monoxyde de carbone liés à la chicha ont d'ailleurs été documentés dans la revue Environmental Health and Preventive Medicine. Une étude publiée sur PubMed Central en 2019 résume bien la situation : les fumeurs de chicha sont exposés à beaucoup des mêmes composés toxiques que les fumeurs de cigarettes, mais à des niveaux nettement plus élevés, ce qui peut entraîner des effets sur la santé plus sévères.
+**L'embout.** Le partager, c'est partager la salive et tout ce qu'elle transporte. Si tu fumes, prends le tien.
 
 ## La chicha sans nicotine, c'est sans danger ?
 
-Pas vraiment. Même les versions "sans nicotine" produisent des substances nocives à la combustion, selon la plateforme santé Apollo247 en 2025. Le charbon qui chauffe le tabac génère du monoxyde de carbone et des particules indépendamment de la présence de nicotine.
+Il y a un seul avantage : pas de nicotine. Dans une étude, 31 personnes ont fumé le même goût avec et sans tabac. La seule différence nette, c'était la nicotine. Le goudron, le monoxyde de carbone et d'autres toxiques étaient là dans les deux cas (Shihadeh et al., 2012). Le charbon se moque de ce qu'il y a dans le foyer.
 
-Le MD Anderson Cancer Center apporte une précision utile en 2024 : la nicotine crée une dépendance, mais ce n'est pas elle qui provoque directement le cancer, la BPCO, les crises cardiaques ou les AVC. Ce sont les autres substances de la combustion, le goudron, le monoxyde de carbone, les métaux lourds, qui font l'essentiel des dégâts physiques. La nicotine, elle, s'attaque surtout au cerveau : c'est elle qui installe l'habitude et la rend si difficile à lâcher. Ce mécanisme est détaillé dans notre article sur [la dépendance à la nicotine, qui ne dépend pas du produit mais de la molécule](/fr/blog/nicotine-addiction-is-not-about-the-product-its-about-the-molecule).
-
-## La chicha partagée, un risque en plus ?
-
-Partager l'embout avec plusieurs personnes pose un problème que la cigarette n'a pas vraiment : la transmission de maladies infectieuses. Selon HealthyChildren.org, des infections allant de l'herpès labial à la grippe peuvent se transmettre ainsi, et des liens ont été établis avec des maladies plus graves comme la tuberculose et l'hépatite.
-
-L'exposition secondaire n'épargne pas non plus les proches. Une déclaration scientifique de l'American Heart Association, publiée en 2018, a mesuré des niveaux significativement plus élevés de cotinine (le marqueur de la nicotine dans l'organisme), de nitrosamines cancérigènes spécifiques au tabac et d'acroléine dans les urines d'enfants vivant dans des foyers où la chicha est fumée quotidiennement.
+Pour se défaire de la nicotine, ça a une certaine logique. Comme choix santé, non.
 
 ## Comment arrêter la chicha ?
 
-La bonne nouvelle, c'est que la dépendance à la chicha fonctionne exactement comme n'importe quelle dépendance à la nicotine, que ce soit la cigarette, la vape ou les sachets de nicotine. Le cerveau ne fait pas la différence entre les produits, il réagit à la molécule. C'est pour ça que passer de la chicha à la vape, ou inversement, ne règle rien sur le fond : on reste piégé dans le même circuit de récompense.
+Avec du soutien, ça marche mieux que tout seul. Une revue Cochrane (2023) a réuni cinq essais et 1 030 personnes : avec un vrai accompagnement, les chances de décrocher étaient environ trois fois plus élevées qu'avec peu ou pas d'aide, même si les données restent limitées. Ce qui aide concrètement :
 
-Si tu fumes la chicha surtout en contexte social, identifier les situations qui déclenchent l'envie change beaucoup de choses. Notre guide sur [les déclencheurs du tabagisme et comment casser la boucle](/fr/blog/smoking-triggers-how-to-identify-yours-and-break-the-loop) peut t'aider à repérer les moments où la pression sociale pèse plus que l'envie réelle.
+1. **Sache ce que tu arrêtes.** Si tu fumes tous les jours, c'est de la nicotine, et les premiers jours ressembleront à [un sevrage classique](/fr/blog/nicotine-withdrawal-symptoms-day-by-day-timeline) : le plus dur la première semaine, plus facile ensuite.
+2. **Garde la soirée, change d'endroit.** La chicha est surtout une habitude de groupe. Le premier mois, retrouve les mêmes amis là où il n'y en a pas sur la table.
+3. **Dis-le avant de t'asseoir.** « Ce soir je ne fume pas », c'est facile à l'entrée et difficile avec le tuyau dans la main.
+4. **Sors la chicha de chez toi.** La préparer prend du temps, et ce temps joue pour toi seulement s'il n'y a pas de charbon dans le placard.
+5. **Ne la remplace pas par une vape.** On passe vite de quelques soirées à toute la journée. Si tu consommes déjà plusieurs produits, regarde [comment arrêter toute la nicotine d'un coup](/fr/blog/how-to-quit-all-nicotine-at-once-multi-product-addiction-guide).
 
-Si la chicha s'ajoute à d'autres sources de nicotine (cigarettes, vape, pouches), le défi est différent : il faut traiter la dépendance dans son ensemble plutôt que produit par produit. Notre article sur [comment arrêter toute nicotine d'un coup](/fr/blog/how-to-quit-all-nicotine-at-once-multi-product-addiction-guide) détaille une approche pour ce genre de situation. Et si tu te reconnais dans l'histoire de quelqu'un qui a arrêté un produit pour tomber dans un autre, l'article [j'ai arrêté la cigarette mais j'ai commencé la vape, suis-je toujours dépendant ?](/fr/blog/i-quit-cigarettes-but-started-vaping-am-i-still-addicted) parle exactement de ce piège.
+Si tu fumes tous les jours, parle des substituts nicotiniques à ton pharmacien ou à ton médecin. Ils sont bien mieux étudiés pour la cigarette que pour la chicha : c'est un essai raisonnable, pas une promesse.
 
-Les premiers jours sans nicotine ressemblent à ce qu'on vit en arrêtant la cigarette ou la vape : irritabilité, envies soudaines, difficulté de concentration. Savoir combien de temps dure une envie aide à tenir le coup au bon moment, et c'est ce que détaille notre article sur [la durée réelle d'une envie de nicotine](/fr/blog/how-long-does-a-nicotine-craving-actually-last).
+Ce qui t'attirera le plus, ce ne sera sans doute pas la nicotine, mais le vendredi avec les amis. Et c'est plutôt une bonne nouvelle, parce qu'un vendredi, ça se prépare. Commence par [repérer tes déclencheurs](/fr/blog/smoking-triggers-how-to-identify-yours-and-break-the-loop).

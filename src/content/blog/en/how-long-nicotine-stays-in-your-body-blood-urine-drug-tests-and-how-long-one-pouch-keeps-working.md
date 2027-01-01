@@ -1,6 +1,6 @@
 ---
-title: "How Long Does Nicotine Stay In Your Body? Blood, Urine, and Pouch Duration Explained"
-description: "Nicotine clears your blood in hours but cotinine stays in urine for days to weeks and hair for months, depending on how often you use it and your metabolism."
+title: "How Long Does Nicotine Stay in Your System? Blood, Urine, Hair, and How Long One Pouch Lasts"
+description: "Nicotine leaves your blood within hours, cotinine stays for days, and hair keeps a record for months. What tests look for and how long one pouch works."
 publishDate: 2026-12-07
 lang: en
 draft: true
@@ -8,38 +8,52 @@ heroImage: /images/blog/how-long-nicotine-stays-in-your-body-blood-urine-drug-te
 cluster: F
 ---
 
-You popped your last pouch three days ago and you're wondering if a drug test will still catch it. Or maybe you're mid-quit and trying to figure out why the "hit" from a pouch fades in twenty minutes while the nicotine itself seems to stick around much longer. Both questions come back to the same thing: how long nicotine stays in your body depends on what you're measuring, and blood, urine, and "feeling normal again" are three completely different clocks.
+Nicotine itself leaves your blood fast: about half of it is gone every two hours. What stays in your system longer is cotinine, the substance your liver turns nicotine into, and that is what almost every nicotine test looks for. So there are two different answers: how long you feel a pouch, and how long a lab can see it.
 
 ## How long does nicotine stay in your blood?
 
-Nicotine itself clears out of your bloodstream fast. Your liver breaks it down quickly, generally within a couple of hours, which is exactly why cravings come back so often during a quit attempt, you're not imagining the dip. This short half-life is also why people who use pouches, vapes, or cigarettes find themselves reaching for another one every hour or two. The body processes nicotine and wants more almost as soon as the last dose is gone.
+The half-life of nicotine in blood averages about 2 hours, according to the big review of nicotine metabolism by Benowitz and colleagues (2009). Two hours after your last pouch or cigarette half is left, after four hours a quarter, after eight hours only a trace. When researchers track the last small amounts through urine, a slower tail shows up, with a half-life of around 11 hours, because nicotine seeps back out of body tissues.
 
-But blood tests rarely look for nicotine directly, because it disappears too fast to be a reliable marker. They look for cotinine instead, a byproduct your liver creates while breaking nicotine down. Cotinine sticks around much longer than nicotine does, which is what makes it useful for testing, and what makes the question "how long does nicotine stay in my system" more complicated than it sounds.
+Cotinine is slower. Its level falls with an average half-life of about 16 hours, so it stays fairly steady through the day in someone who uses nicotine regularly. The same review notes that a cotinine result reflects roughly the past 3 to 4 days, not your whole history.
 
 ## How long does nicotine show up in a urine test?
 
-This is where the numbers get messy, because it genuinely depends on how often you use nicotine, how much, and how your individual metabolism handles it. For someone who uses nicotine occasionally, cotinine in urine tends to clear within a handful of days. For a daily, heavy user, labs sometimes find traces for two to three weeks after the last use. That's a wide range, and it's wide for a reason: a person who used one pouch last weekend clears cotinine much faster than someone who's been using a tin a day for years, because there's simply less of it built up in their system to begin with.
+For most people, days. In a study by Hecht and colleagues (1999), one week after quitting, cotinine in urine was down to about 1 percent of the smoking level. Whether 1 percent counts as "negative" depends on where you started and on the cut-off the lab uses.
 
-If you've recently cut back using a method like tapering, the detection window shrinks along with your daily intake. If you quit cold turkey after a long daily habit, expect the window to sit on the longer end.
+Some people take longer. Ahijevych and colleagues (2002) followed 32 women through six days without smoking, and three of them still had more than 14 ng/ml of cotinine in their blood after 136 hours, almost six days. Researchers who need volunteers with no nicotine in their system play it safe: a review of cotinine testing (Bramer, 2003) recommends at least 14 days without smoking.
+
+What makes it slower:
+
+- heavy daily use, because you start from a higher level
+- your genes: the liver enzyme CYP2A6 works at very different speeds in different people
+- kidney disease, which slows the removal of both nicotine and cotinine
+
+Drinking a lot of water dilutes a sample. It does not make your liver work faster.
+
+One thing people miss: patches, gum, lozenges and pouches all contain nicotine, so they all produce cotinine. A cotinine test cannot tell a pouch from a cigarette. If you are on nicotine replacement and have a test coming up, say so beforehand.
+
+## Does nicotine show up on a drug test?
+
+A standard drug screen looks for drugs such as cannabis, opioids or amphetamines, not for nicotine. Nicotine testing is ordered separately, usually as a cotinine test: by some insurers, before some operations, in some jobs. If you are not sure what a test covers, ask whoever ordered it.
 
 ## Does nicotine show up in a hair test?
 
-Hair testing is the outlier here. Hair grows slowly and traps chemical traces as it grows, so some labs report finding cotinine in hair for up to three months after last use, sometimes longer in heavy, long-term users. It's a much longer window than blood or urine, but hair testing for nicotine specifically is far less common than for other substances, mostly used in research settings rather than routine screening.
+Yes, and for much longer. Nicotine and cotinine are built into hair as it grows, and hair grows about 1 cm a month, so a 3 cm piece covers roughly three months (Benowitz et al., 2009). Hair tests are mostly a research tool. For everyday checks labs use urine, saliva or blood.
 
-## So how long does one nicotine pouch actually "work"?
+## How long does one nicotine pouch last?
 
-Here's the part that trips people up. A pouch sitting under your lip for twenty minutes isn't releasing nicotine at a steady rate the whole time, and it isn't gone from your body the second you spit it out.
+In your mouth: usually 5 to 20 minutes. That was the preferred time in a German survey quoted by Mallock-Ohnesorg and colleagues (2024), and the stronger the pouch, the sooner people took it out.
 
-Most people pull a pouch after fifteen to twenty minutes because that's when the tingling, the flavor, and the obvious "hit" start fading. That doesn't mean the nicotine stopped working. It means absorption through your gums has slowed down, not that your body has cleared it. The nicotine that's already in your bloodstream keeps circulating and keeps your receptors occupied for a while after the pouch is out of your mouth, which is part of why some people can go an hour or more between pouches while others feel the itch again in thirty minutes. Dose, tolerance, and how deep your addiction has gotten all play a role, something we break down in detail in how nicotine rewires your brain and how long recovery takes (/blog/how-nicotine-rewires-your-brain-and-how-long-recovery-takes).
+In your body: the level climbs while the pouch is in, peaks around the time you take it out, then starts halving about every two hours. You also never get the full number on the can. When Lunell and colleagues (2020) tested ZYN, a 3 mg pouch released about 1.5 mg and a 6 mg pouch about 3.5 mg, and that was over a full hour in the mouth. More on this in [what the mg numbers on a pouch mean](/blog/nicotine-pouch-strengths-explained-what-the-mg-numbers-mean-and-how-many-a-day-is-too-many).
 
-## Why does the "pouch high" fade faster than the nicotine itself?
+## Why do you want another pouch so soon?
 
-This mismatch, the hit fading in twenty minutes while nicotine lingers in your system for hours, is exactly what keeps people using more pouches than they mean to. Your brain adapts to nicotine fast. The initial sensation you chase gets weaker each time, even while nicotine levels in your blood are still elevated. So you reach for another pouch not because your body is truly "out," but because the dopamine spike from the first one has worn off. If you want the specifics on dosing per pouch versus other products, we've laid it out in how much nicotine is actually in a pouch compared to a cigarette (/blog/how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette).
+Because your brain reacts to the rise, not to the leftover. An hour after a pouch there is still plenty of nicotine in your blood, but the climb is over and the level is sliding. If you use nicotine every day, that slide is what you feel as restlessness and "I need one". You are not out of nicotine. You are just on the way down.
 
-## Does this matter if you're trying to quit?
+This is also why the gaps shrink over time. The more often you top up, the more normal a high level becomes. If you recognise that, [am I actually addicted to nicotine](/blog/am-i-actually-addicted-to-nicotine-signs-beyond-the-obvious) goes through the less obvious signs.
 
-Knowing the clock helps in a very practical way: cravings that hit thirty minutes after your last pouch aren't your body "needing" nicotine again, they're your brain chasing a sensation that nicotine itself can't fully recreate on repeat use. That gap between physical need and psychological habit is worth understanding on its own, and we go deeper on it in physical dependence versus psychological habit, how long each really lasts (/blog/physical-dependence-versus-psychological-habit-how-long-each-really-lasts).
+## What this means if you are quitting
 
-It also explains why switching brands or pouch strengths rarely fixes a craving problem. If you're thinking about cutting back gradually instead of quitting outright, tapering off nicotine pouches, does cutting down actually work (/blog/tapering-off-nicotine-pouches-does-cutting-down-actually-work) walks through what actually happens when you try to stretch the time between pouches.
+The chemistry is quicker than it feels. Within a day almost all the nicotine is out, and within a week or two so is almost all the cotinine. Cravings outlast both, because they come from habit and from a brain that is still adjusting. The [day-by-day withdrawal timeline](/blog/nicotine-withdrawal-symptoms-day-by-day-timeline) shows how that usually goes, and [how long a craving lasts](/blog/how-long-does-a-nicotine-craving-actually-last) covers the individual waves.
 
-If you're staring down a drug test, the honest answer is that ranges vary enough, by use frequency, metabolism, and test sensitivity, that nobody can promise you an exact day count. What you can control is the trend: every day without a pouch is a day closer to zero, in blood, in urine, and eventually in hair. If the bigger goal is getting off nicotine for good rather than passing one test, that's a longer and more useful project, and the day by day version of it is in the ZYN and Velo withdrawal timeline, what actually happens day by day (/blog/zyn-and-velo-withdrawal-timeline-what-actually-happens-day-by-day).
+So a craving on day ten does not mean there is nicotine left to clear. That part of the job is already finished.

@@ -1,6 +1,6 @@
 ---
 title: "How Much Nicotine Is in a Vape Compared to a Cigarette?"
-description: "A single JUUL pod is labeled at 59 mg of nicotine per mL, roughly 5% by weight."
+description: "One cigarette gives your body about 1 to 1.5 mg of nicotine. A strong vape pod can match a whole pack. How to work out what your own vape gives you."
 publishDate: 2026-12-15
 lang: en
 draft: true
@@ -8,40 +8,60 @@ heroImage: /images/blog/how-much-nicotine-is-in-a-vape-compared-to-a-cigarette.s
 cluster: B
 ---
 
-A single JUUL pod is labeled at 59 mg of nicotine per mL, roughly 5% by weight. According to a 2024 study in ACS Chemical Research and Toxicology, that pod delivers a nicotine dose to a regular user equivalent to smoking around 18 cigarettes. That's nearly a full pack, sitting in something the size of a USB stick. So when people ask how much nicotine is in a vape compared to a cigarette, the honest answer is: it depends entirely on which vape, which liquid, and how you use it, but the ceiling is much higher than most people assume.
+How much nicotine is in a vape compared to a cigarette depends on two things: the strength of the liquid and how much of it you get through. One cigarette gives your body about 1 to 1.5 mg of nicotine. One strong pod can add up to roughly a pack. The difference is that a cigarette ends by itself and a vape does not.
+
+## How much nicotine is in one cigarette?
+
+The tobacco in one cigarette holds about 10 to 14 mg of nicotine, but only 1 to 1.5 mg reaches your bloodstream (Benowitz et al., 2009). The rest burns, drifts away or stays in the butt. So when a pack is compared with a vape, the honest number is the absorbed one: about 20 to 30 mg for 20 cigarettes.
+
+## How much nicotine is in a vape pod or e-liquid?
+
+Do the maths with the label. Multiply the strength by the volume:
+
+- 2 ml at 20 mg/ml, the legal maximum in the EU: 40 mg in the liquid
+- 2 ml at 50 mg/ml, common in the US: 100 mg
+- 10 ml at 6 mg/ml, a bottle for a refillable device: 60 mg
+
+That is what is in the liquid, not in you. Some stays in the device and some is breathed out.
+
+The best-studied example is the JUUL pod. Independent labs found 39 to 48 mg of nicotine in the liquid. Depending on the study, 200 puffs put 14 to 33 mg of that into the vapour, which the authors translate to 13 to 30 cigarettes. When smokers switched to JUUL for five days, one pod worked out at about 18 cigarettes (Prochaska et al., 2022). "About a pack, with a lot of variation" is a fair summary.
+
+If the label shows a percentage, multiply by ten: 2 percent is about 20 mg/ml, 5 percent is about 50 mg/ml.
 
 ## Does vaping give you more nicotine than smoking?
 
-Not necessarily, and definitely not instantly. A 2014 study published in Nature found that e-cigarettes deliver only one-third to one-fourth the amount of nicotine after 5 minutes of use compared to a single tobacco cigarette. Even experienced vapers, according to a 2015 study on PubMed, showed lower plasma nicotine at the 5-minute mark than smokers got from one cigarette.
+Per session, usually less. Per day, it can easily be more.
 
-The gap narrows over a longer session, though. Research published in the Journal of Psychopharmacology (Springer, 2016) found that a cigarette produces plasma nicotine concentrations of 15 to 20 ng/mL, while an hour of ad-lib vaping generated up to 14 to 16 ng/mL. So a quick vape hit is weaker than a quick cigarette drag, but an hour of steady puffing can get you close to the same total nicotine load, sometimes higher depending on the device.
+In a lab study where people took 10 puffs of each, blood nicotine rose to about 20 ng/ml with their own cigarette and about 10 ng/ml with a JUUL (Maloney et al., 2020). Older devices with weaker liquid did even less: a third to a quarter of a cigarette after five minutes (Farsalinos et al., 2014).
 
-## Why does a cigarette hit faster than a vape?
+Experience changes the picture. With the same device and the same liquid, regular vapers got 17.9 ng/ml from 10 puffs and beginners only 6.9 (Hiler et al., 2017). You learn to take longer puffs without noticing. So a vape that felt weak in the first week can match a cigarette a few months later, with nothing changed on the label.
 
-This comes down to where the nicotine gets absorbed. Cigarette smoke reaches the lungs and bloodstream almost instantly, producing arterial nicotine concentrations of about 49 ng/mL after just 4 minutes, according to a 1999 study on PubMed. Vaping absorbs nicotine mainly through the mucosa in your mouth, which is a slower route (PubMed, 1999).
+## Why does a cigarette hit harder than a vape?
 
-That's part of why vaping can feel less satisfying in the first few puffs, even if the device is loaded with plenty of nicotine. Your brain is waiting for a spike that takes longer to arrive. If you've ever wondered why quitting a vape feels different from quitting cigarettes, this timing mismatch is a piece of it. We go deeper into that comparison in [Vaping vs smoking which is harder to quit?](/blog/vaping-vs-smoking-which-is-harder-to-quit)
+Speed and dose. Both send nicotine through the lungs, so both work within minutes. After an e-cigarette session, blood levels peak 2 to 5 minutes later, and the body keeps about 94 percent of the nicotine inhaled (St. Helen et al., 2016). A cigarette simply packs more into fewer puffs, so the rise is steeper, and the steeper the rise, the stronger the hit.
 
-One thing vapers don't fully appreciate: almost none of the nicotine you inhale gets wasted. A 2024 study in The Lancet found that vapers retain more than 99% of the nicotine they inhale. Nothing is "lost" in a puff the way people sometimes assume.
+That is why some people who switch vape almost constantly. They are making up in frequency what they miss in force.
 
-## How much nicotine is actually in e-liquid?
+## Can you trust the nicotine number on the label?
 
-Here's where things get messy. The National Academies of Sciences, Engineering, and Medicine reported in 2018 that nicotine concentrations in e-liquids used in clinical studies ranged from 9 to 24 mg/mL, averaging 17.6 mg/mL. But the label on the bottle and what's actually inside don't always match.
+Mostly, but not completely. Researchers who tested 91 liquids from the US, South Korea and Poland found that about one in five was more than 20 percent off the stated strength, and some "nicotine-free" ones contained traces (Goniewicz et al., 2015). Labelling has improved in the EU since the rules got stricter.
 
-A 2018 study on PubMed tested e-liquids labeled at 18 mg/mL and found actual concentrations ranging from 11.6 to 27.4 mg/mL, meaning some bottles had 35% less nicotine than advertised and others had 52% more. Even stranger: liquids labeled "0 mg/mL" nicotine-free still contained measurable nicotine in 91.4% of tested samples, with levels up to 23.9 mg/mL. If you've switched to a "nicotine-free" vape thinking you're free of it, that label may not be telling you the truth.
+The device matters at least as much as the number. In lab tests the same amount of puffing gave more than 50 times as much nicotine at one combination of power, liquid and puff length as at another (Talih et al., 2015). Turning up the wattage is turning up the dose.
 
-## Is a high-strength vape the same as a cigarette?
+## How do you work out your own intake?
 
-It can be, or worse. A single cigarette delivers 1.54 to 2.0 mg of nicotine in its smoke, according to a 2017 PubMed study. The same research found that e-liquids at 6 to 14 mg/mL deliver only 0.21 to 0.42 mg per 10 puffs, far less than a cigarette. But liquids at 37 mg/mL or higher deliver around 2.5 mg per 10 puffs, which lands right in cigarette territory.
+Forget puffs, count liquid. For one normal week, note how many pods or millilitres you finish. Then:
 
-A 2016 study published in Tobacco Control found that 10 puffs from a 36 mg/mL cartridge, used with a 3.3-volt battery, delivered a nicotine dose that matched or exceeded 10 puffs from a regular cigarette. And in a 2016 PubMed study tracking experienced vapers using their own devices (averaging 9.4 mg/mL liquid) over a 90-minute ad-lib session, peak plasma nicotine reached 12.8 ng/mL, comparable to what a cigarette produces.
+1. Millilitres per day × mg/ml = milligrams of nicotine in the liquid per day.
+2. Take roughly half of that as a cautious estimate of what reaches the vapour.
+3. Divide by 1 to 1.5 to get a rough number of cigarettes.
 
-So the strength number on the bottle matters more than most people think. A 3mg disposable and a 50mg disposable are not the same habit, even if they look identical in your hand. For comparison, heated tobacco products like IQOS sit on the lower end: a 2022 PubMed study found IQOS delivers about half the nicotine of a cigarette over 30 minutes, and less than both cigarettes and JUUL when used freely after overnight abstinence.
+Example: a 2 ml pod of 20 mg/ml that lasts two days is 20 mg of liquid nicotine a day, around 10 mg in the vapour, or something like 7 to 10 cigarettes. It is an estimate, not a lab result, but it beats guessing.
 
-## What this actually means if you're trying to quit
+## What this means if you want to quit
 
-None of this is really about chemistry trivia. It matters because a lot of people switch from cigarettes to vaping assuming they're cutting their nicotine intake, and depending on the device and liquid strength, they might be doing the opposite. A pack-a-day smoker who moves to a 5% disposable isn't necessarily "downgrading," they may be taking in more nicotine, just spread across more puffs throughout the day.
+A vape has no natural stop. A cigarette is over in minutes, a pack runs out, and you have to go outside. A vape sits in your hand, and that is a big part of [why disposable vapes are so hard to quit](/blog/why-disposable-vapes-are-so-hard-to-quit).
 
-If you're trying to figure out where you actually stand, it helps to look at your real daily intake rather than the marketing numbers on the box. For a closer look at how vaping dependence builds and why it can grab hold faster than people expect, see [How fast can vaping become an addiction?](/blog/how-fast-can-vaping-become-an-addiction) And if you've already made the switch and aren't sure it's helping, [I quit cigarettes but started vaping am I still addicted?](/blog/i-quit-cigarettes-but-started-vaping-am-i-still-addicted) walks through exactly that situation.
+If you want to step down, cut the milligrams first and watch the millilitres, because people often vape more when the liquid gets weaker. If total volume goes up, the step was not a step. If you would rather stop in one go, here is [a realistic plan for quitting vaping](/blog/how-to-quit-vaping-a-realistic-step-by-step-guide) and [what vaping withdrawal feels like](/blog/vaping-withdrawal-symptoms-and-timeline-what-to-expect).
 
-If you're ready to deal with the nicotine itself rather than just swapping delivery methods, a realistic plan matters more than willpower alone. [How to quit vaping a realistic step-by-step guide](/blog/how-to-quit-vaping-a-realistic-step-by-step-guide) is a solid place to start.
+And do not use the pack comparison to decide a vape is as dangerous as smoking. It carries as much nicotine. It does not carry the tar and carbon monoxide of burning tobacco.
