@@ -3,7 +3,7 @@
     "de": "Bist du süchtig nach Vapes? Die wichtigsten Anzeichen"
   },
   "how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette": {
-    "de": "Wie viel Nikotin hat eine Zigarette? Zigarette vs. Pouch",
+    "de": "Wie viel Nikotin hat eine Zigarette? mg pro Stück",
     "es": "¿Cuánta nicotina tiene una bolsa frente a un cigarrillo?",
     "fr": "Combien de nicotine dans un sachet, comparé à une cigarette ?",
     "en": "How Much Nicotine Is in a Cigarette? Cigarette vs Pouch"
@@ -42,7 +42,8 @@
     "de": "Nikotinentzug: Symptome und Dauer, Tag für Tag"
   },
   "pouch-brands-compared-what-actually-differs-between-zyn-velo-pablo-and-the-rest": {
-    "en": "ZYN vs Velo: What Actually Differs Between Pouch Brands"
+    "en": "ZYN vs Velo: What Actually Differs Between Pouch Brands",
+    "es": "Velo, ZYN y Pablo: efectos, fuerza y diferencias"
   },
   "quitting-nicotine-and-anxiety-what-is-normal-and-what-to-do": {
     "fr": "Arrêter la nicotine et l'anxiété : ce qui est normal"
@@ -124,5 +125,20 @@
     "de": "Ist Shisha schädlich? Vergleich mit Zigaretten",
     "es": "¿La shisha es mala? Nicotina, riesgos y cómo dejarla",
     "fr": "Chicha ou cigarette : quels risques, combien de nicotine ?"
+  },
+  "zyn-and-velo-withdrawal-timeline-what-actually-happens-day-by-day": {
+    "en": "ZYN Withdrawal Timeline: Day by Day to Week 4"
+  },
+  "why-nicotine-pouches-hurt-your-gums-and-what-that-tells-you": {
+    "en": "Are Nicotine Pouches Bad for Your Gums? The Evidence"
+  },
+  "the-worst-days-of-nicotine-withdrawal-and-why-day-three-is-different": {
+    "en": "When Is Nicotine Withdrawal the Worst? Day by Day"
+  },
+  "quitting-snus-the-withdrawal-timeline-and-how-it-differs-from-pouches": {
+    "ru": "Как бросить снюс: сколько длится ломка, что помогает"
+  },
+  "what-to-do-instead-of-smoking-6-replacements-that-work": {
+    "es": "Alternativas al cigarrillo: 6 que ayudan a dejarlo"
   }
 }

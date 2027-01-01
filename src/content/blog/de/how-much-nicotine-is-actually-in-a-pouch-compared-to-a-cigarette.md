@@ -1,52 +1,66 @@
 ---
 title: "Wie viel Nikotin hat eine Zigarette? Vergleich mit dem Nikotinbeutel"
-description: "Eine Zigarette enthält 10 bis 14 mg Nikotin, aufgenommen werden davon etwa 1 bis 1,5 mg. So schneidet der Nikotinbeutel im Vergleich ab."
+description: "Eine Zigarette enthält 10 bis 14 mg Nikotin, im Körper landen etwa 1 bis 1,5 mg. Dazu die Werte pro Schachtel und der Vergleich mit Nikotinbeuteln."
 publishDate: 2026-10-06
-updatedDate: 2026-12-01
+updatedDate: 2027-01-01
 lang: de
 draft: false
 heroImage: /images/blog/how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette.svg
 cluster: A
 ---
 
-> Eine Zigarette enthält 10 bis 14 mg Nikotin, aufgenommen werden davon etwa 1 bis 1,5 mg. So schneidet der Nikotinbeutel im Vergleich ab.
+Eine Zigarette enthält 10 bis 14 mg Nikotin. Davon kommen beim Rauchen etwa 1 bis 1,5 mg im Körper an (Benowitz et al., 2009).
 
-Kurz gesagt: Eine Zigarette enthält im Schnitt 10 bis 14 Milligramm Nikotin, aufgenommen werden davon etwa 1 bis 1,5 Milligramm. Bei einer Packung mit 20 Zigaretten sind das rund 20 bis 30 Milligramm am Tag.
+Die wichtigsten Werte auf einen Blick:
 
-Du hast dir gerade einen Pouch unter die Lippe gelegt und fragst dich, ob das jetzt so viel Nikotin ist wie eine Zigarette oder weniger. Die ehrliche Antwort: kommt drauf an, welcher Pouch und welche Zigarette. Es gibt aber handfeste Zahlen dazu, wie viel Nikotin in einem Pouch im Vergleich zu einer Zigarette tatsächlich steckt, und die überraschen die meisten Leute.
+- **Nikotin in einer Zigarette:** 10 bis 14 mg
+- **Davon aufgenommen:** etwa 1 bis 1,5 mg
+- **Nikotin in einer Schachtel mit 20 Stück:** 200 bis 280 mg
+- **Aufgenommen bei einer Schachtel am Tag:** etwa 20 bis 30 mg
+- **Ein Nikotinbeutel:** in einer Laborstudie im Schnitt 6,4 mg (Page et al., 2026), je nach Marke aber auch ein Vielfaches davon
 
-## Wie viel Nikotin hat eine Zigarette wirklich?
+## Warum stand auf der Schachtel nur 1 mg oder weniger?
 
-Eine durchschnittliche Zigarette enthält laut einer pharmakologischen Übersichtsarbeit von Neal Benowitz und Kollegen (veröffentlicht in PMC) 10 bis 14 Milligramm Nikotin. Klingt nach viel, aber du nimmst davon längst nicht alles auf. Laut derselben Arbeit landen im Schnitt nur etwa 1 bis 1,5 Milligramm pro Zigarette im Körper, der Rest verbrennt oder verpufft im Rauch. Hochgerechnet auf eine Packung mit 20 Zigaretten kommst du auf etwa 20 bis 30 Milligramm Nikotin am Tag.
+Weil dort etwas anderes gemessen wurde. Die Zahl auf der Packung sagte, wie viel Nikotin eine Maschine beim genormten Abrauchen im Rauch findet. In der EU darf dieser Wert höchstens 1 mg pro Zigarette betragen. Wie viel Nikotin im Tabak steckt, verrät er nicht.
+
+Heute findest du diese Angabe auf EU-Packungen nicht mehr. In der Tabakrichtlinie von 2014 steht auch, warum: Die Werte haben Raucher glauben lassen, manche Zigaretten seien weniger schädlich als andere.
+
+## Haben leichte Zigaretten weniger Nikotin?
+
+Im Maschinentest ja, beim Rauchen kaum. Wer weniger Nikotin pro Zug bekommt, zieht meist tiefer oder öfter oder raucht die Zigarette weiter herunter. Der Körper holt sich, was er gewohnt ist. Deshalb können zwei Menschen aus derselben Zigarette ganz unterschiedlich viel Nikotin aufnehmen.
 
 ## Wie viel Nikotin ist in einem Nikotinbeutel?
 
-Bei Pouches ist die Sache komplizierter, weil es nicht "den einen" Pouch gibt. Eine 2025 in Nicotine & Tobacco Research veröffentlichte Untersuchung fand heraus, dass tabakfreie Pouches im Schnitt rund 50 Prozent weniger Nikotin enthalten als Pouches mit Tabakanteil, 6,4 ± 3,5 Milligramm gegenüber 12,3 ± 8,2 Milligramm pro Beutel. Das ist eine riesige Spanne. Ein einzelner starker Pouch kann also durchaus mehr Nikotin enthalten als eine ganze Zigarette, während ein schwacher Pouch weit darunter bleibt.
+Das hängt stark von der Marke ab. Forschende des Bundesinstituts für Risikobewertung haben Beutel aus dem Handel untersucht und zwischen 1,79 und 47,5 mg Nikotin pro Beutel gefunden. Bei 29 Produkten fehlte eine klare Angabe zum Nikotingehalt (Mallock et al., 2024).
 
-Was genau in so einem Beutel steckt und woraus er besteht, haben wir in [What are nicotine pouches and are they safer than cigarettes?](/de/blog/what-are-nicotine-pouches-and-are-they-safer-than-cigarettes) genauer aufgeschlüsselt.
+Auch vom Beutel kommt nicht alles an. In einer Studie mit ZYN lösten sich aus einem 3-mg-Beutel rund 1,5 mg und aus einem 6-mg-Beutel rund 3,5 mg (Lunell et al., 2020). Ein Teil davon wird verschluckt und wirkt dann schwächer.
 
-## Nimmt der Körper bei einem Pouch mehr Nikotin auf als bei einer Zigarette?
+Was die Zahlen auf der Dose bedeuten, steht in [Nikotinbeutel-Stärken erklärt](/de/blog/nicotine-pouch-strengths-explained-what-the-mg-numbers-mean-and-how-many-a-day-is-too-many).
 
-Hier zeigt sich, warum die reine Milligrammzahl auf der Packung wenig aussagt. Eine Metaanalyse von drei klinischen Studien, veröffentlicht in einem systematischen Review auf ScienceDirect (2025), fand, dass 4-mg-Pouches im Schnitt 91,73 Prozent der Gesamtnikotinaufnahme einer Zigarette erreichen. Ein Pouch mit vergleichsweise wenig Nikotin auf dem Papier kommt in der Wirkung also ziemlich nah an eine Zigarette heran.
+## Nikotinbeutel oder Zigarette: Was gibt mehr Nikotin ab?
 
-Aber die Dosis entscheidet. Laut demselben systematischen Review liegen Pouches mit 4 Milligramm oder weniger deutlich unter der Nikotinaufnahme einer Zigarette, während Pouches mit mehr als 8 Milligramm eine deutlich höhere Gesamtaufnahme und höhere Spitzenkonzentrationen erreichen als eine Zigarette. Ein starker Pouch kann dir am Ende also mehr Nikotin liefern, als du beim Rauchen einer Zigarette bekommen würdest.
+Eine Auswertung von sieben Studien aus dem Jahr 2025 hat genau das verglichen (Heshmati et al., 2025). Gemessen wurde, wie viel Nikotin insgesamt ins Blut gelangt:
 
-## Warum wirkt ein Pouch langsamer als eine Zigarette?
+- **Beutel mit 1,5 bis 2 mg:** weniger als eine Zigarette
+- **Beutel mit 3,5 bis 4 mg:** ähnlich viel, bei 4 mg rund 92 Prozent
+- **Beutel ab 8 mg:** mehr als eine Zigarette
 
-Der größte Unterschied liegt gar nicht in der Menge, sondern im Tempo. Beim Rauchen erreicht das Nikotin sein Maximum im Blut nach 5 bis 8 Minuten, so die ScienceDirect-Metaanalyse aus 2025. Bei Pouches dauert das deutlich länger, zwischen 20 und 65 Minuten.
+Ein einzelner starker Beutel kann also mehr Nikotin liefern als die Zigarette, die er ersetzen soll.
 
-Eine randomisierte kontrollierte Studie in der Zeitschrift Psychopharmacology aus 2022 hat das direkt gemessen: Der Spitzenwert im Blutplasma lag bei einer Zigarette bei 11,6 ng/ml nach 8,6 Minuten. Bei zwei getesteten Pouch-Produkten dagegen nur bei 5,2 und 7,9 ng/ml, dafür erst nach 26 beziehungsweise 22 Minuten, wie eine 2022 in Psychopharmacology veröffentlichte randomisierte klinische Studie zeigte.
+## Warum fühlt sich ein Nikotinbeutel anders an als eine Zigarette?
 
-Für dein Suchtverhalten heißt das: Die Zigarette gibt dir den schnellen Kick, den dein Gehirn bei einer Nikotinabhängigkeit sucht. Der Pouch zieht sich hin, was erklärt, warum viele Leute ihn länger im Mund behalten oder mehrere hintereinander nehmen. Trotzdem ist laut demselben Review die Gesamtdauer, über die das Nikotin im Körper wirkt, gemessen an der Eliminationshalbwertszeit, bei beiden Produkten ähnlich. Nur der Weg dahin unterscheidet sich massiv.
+Wegen des Tempos. Nach einer Zigarette ist der Höchstwert im Blut in 5 bis 8 Minuten erreicht, nach einem Beutel erst in 20 bis 65 Minuten (Heshmati et al., 2025). Der schnelle Kick fehlt, dafür hält die Wirkung länger an.
 
-## Macht die Nikotinform in Pouches einen Unterschied?
+In einer Studie mit 24 Tabakkonsumenten lag die Spitze nach einer Zigarette bei 11,6 ng/ml. Mit einem 10-mg-Beutel waren es 7,9 ng/ml, und das erst nach 22 Minuten (Chapman et al., 2022). Wer in dieser Zeit ungeduldig den nächsten Beutel einlegt, ist schnell bei einer höheren Tagesdosis als früher mit Zigaretten.
 
-Ein weiterer Faktor ist die chemische Form des Nikotins. Tabakfreie Pouches enthalten laut einer 2025 in Nicotine & Tobacco Research veröffentlichten Untersuchung deutlich häufiger freies Nikotin, sogenanntes Freebase-Nikotin, im Schnitt 63,4 Prozent gegenüber 47,2 Prozent bei Pouches mit Tabakanteil. Freies Nikotin wird von der Mundschleimhaut leichter aufgenommen, was die Wirkung intensiver machen kann, auch wenn die absolute Menge auf der Packung niedriger aussieht als bei einem tabakhaltigen Beutel.
+## Wie viele Nikotinbeutel entsprechen einer Schachtel Zigaretten?
 
-Wie sich das konkret von klassischem Snus unterscheidet, liest du in [Snus vs nicotine pouches what is the difference?](/de/blog/snus-vs-nicotine-pouches-what-is-the-difference).
+Eine feste Umrechnung gibt es nicht, aber eine grobe Orientierung: Ein 4-mg-Beutel liefert etwa so viel Nikotin wie eine Zigarette. Zehn solcher Beutel am Tag entsprechen also ungefähr einer halben Schachtel. Bei Beuteln ab 8 mg sind es schon weniger.
 
-## Was bedeutet das, wenn du von Zigaretten auf Pouches umgestiegen bist?
+Zähl einen Tag lang mit. Viele merken erst dann, wie viel sie wirklich nehmen.
 
-Die Zahlen zeigen: ein Wechsel allein bringt wenig, wenn du einfach zu einem starken Pouch greifst. Ein 8-mg- oder 10-mg-Pouch kann dir am Ende mehr Nikotin liefern als die Zigarette, die du ersetzen wolltest, nur langsamer und unauffälliger. Kein Aschgeruch, kein sichtbarer Rauch, aber unter Umständen mehr Wirkstoff pro Beutel.
+## Was heißt das, wenn du weniger Nikotin willst?
 
-Wer wirklich runter will, kommt an der Dosis nicht vorbei, nicht am Produkt selbst. Ein Wechsel von Zigaretten zu einem 4-mg-Pouch kann eine echte Reduktion bedeuten, ein Wechsel zu einem hochdosierten Pouch dagegen nicht. Wenn du merkst, dass du trotz Pouches genauso abhängig bist wie vorher oder sogar mehr davon brauchst, lohnt sich ein Blick in [Nicotine pouch side effects what no one tells you](/de/blog/nicotine-pouch-side-effects-what-no-one-tells-you) oder direkt in unsere Anleitung [How to quit nicotine pouches (ZYN, On!, Velo)](/de/blog/how-to-quit-nicotine-pouches-zyn-on-velo).
+Der Wechsel von der Zigarette zum Beutel erspart dir den Rauch, und das ist ein echter Unterschied. Die Abhängigkeit vom Nikotin bleibt. Runter kommst du nur über die Menge: schwächere Beutel, weniger am Tag, längere Pausen. Oder du hörst ganz auf.
+
+Wie das geht, steht in [Nikotinbeutel aufhören](/de/blog/how-to-quit-nicotine-pouches-zyn-on-velo). Womit du dabei rechnen musst, zeigt der Überblick über den [Nikotinentzug Tag für Tag](/de/blog/nicotine-withdrawal-symptoms-day-by-day-timeline). Und wenn du wissen willst, was sonst noch im Beutel steckt, lies [Nikotinbeutel: Was steckt drin?](/de/blog/what-are-nicotine-pouches-and-are-they-safer-than-cigarettes)

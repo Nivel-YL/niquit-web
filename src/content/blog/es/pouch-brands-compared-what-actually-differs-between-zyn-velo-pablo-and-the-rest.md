@@ -1,45 +1,71 @@
 ---
-title: "Bolsas de nicotina: qué diferencia realmente a ZYN, Velo, Pablo y las demás marcas"
-description: "Comparamos ZYN, Velo, Pablo y otras marcas de bolsas de nicotina: qué cambia de verdad y por qué eso casi nunca importa si quieres dejarlo."
+title: "Velo, ZYN y Pablo: efectos, fuerza en mg y diferencias reales"
+description: "Qué efectos tienen las bolsas de nicotina Velo, ZYN y Pablo, cuántos mg lleva cada una y en qué se diferencian de verdad. Con datos, sin publicidad."
 publishDate: 2026-10-16
+updatedDate: 2027-01-01
 lang: es
 draft: false
 heroImage: /images/blog/pouch-brands-compared-what-actually-differs-between-zyn-velo-pablo-and-the-rest.svg
 cluster: A
 ---
 
-> Comparamos ZYN, Velo, Pablo y otras marcas de bolsas de nicotina: qué cambia de verdad y por qué eso casi nunca importa si quieres dejarlo.
+Velo, ZYN y Pablo son bolsas de nicotina sin hoja de tabaco. El efecto es el mismo en todas, porque todas llevan nicotina. Lo que cambia de verdad es la cantidad: en un análisis de laboratorio había desde 1,79 hasta 47,5 mg por bolsa (Mallock et al., 2024). Por eso importa más el número de la lata que la marca.
 
-Entras a cualquier foro o grupo de Reddit sobre bolsas de nicotina y ves el mismo debate cada semana: que si ZYN pica menos, que si Velo dura más, que si Pablo es "más fuerte de verdad". La comparativa de marcas de bolsas de nicotina se ha convertido casi en un deporte, con gente defendiendo su marca como si fuera un equipo de fútbol. Pero cuando rascas un poco bajo la superficie, las diferencias reales entre marcas son mucho más pequeñas de lo que el marketing quiere hacerte creer.
+## ¿Qué es Velo y cómo funciona?
 
-## ¿En qué se diferencian ZYN y Velo de verdad?
+Velo es una marca de bolsitas blancas que se colocan entre el labio y la encía. Dentro hay nicotina, un relleno de fibra vegetal, aromas, edulcorantes y sustancias que suben el pH. No se mastica ni se traga.
 
-Una de las pocas diferencias documentadas tiene que ver con el origen de la nicotina: ZYN utiliza nicotina derivada de la planta del tabaco, mientras que VELO Plus utiliza nicotina sintética, aunque las bolsas estándar de VELO también utilizan nicotina derivada del tabaco. Suena a un dato importante, y las marcas lo usan en su publicidad para diferenciarse. Pero para tu cerebro, la molécula que llega a tus receptores es exactamente la misma. No hay una "nicotina buena" y una "nicotina mala" según su origen. Si quieres entender por qué eso es así a nivel químico, ya lo explicamos en [qué es exactamente lo que hay dentro de una bolsa de nicotina](/es/blog/what-are-nicotine-pouches-and-are-they-safer-than-cigarettes).
+La nicotina pasa a la sangre a través de la encía. Con una bolsa, el pico llega entre los 20 y los 65 minutos; con un cigarrillo, entre los 5 y los 8 (Heshmati et al., 2025). ZYN, Pablo y On! funcionan igual.
 
-El resto de "diferencias" entre marcas (formato de la bolsa, sabor, textura, tiempo de liberación percibido) son variaciones de presentación, no cambios en el mecanismo de adicción. Cambian la experiencia sensorial, no lo que le pasa a tu sistema nervioso.
+## ¿Qué efectos tiene la nicotina de Velo?
 
-## ¿Importa la marca si quiero dejar de usarlas?
+Los mismos que la de cualquier otra marca:
 
-No, y esto es lo que casi nadie te dice cuando estás intentando dejarlo. Da igual si tu bolsa es ZYN, Velo, Pablo, On! o cualquier otra: el proceso de dependencia funciona igual porque el ingrediente activo es idéntico en su efecto. Cambiar de marca buscando "algo más suave" es una de las trampas más comunes cuando alguien intenta reducir el consumo, y ya lo tratamos a fondo en [cómo dejar las bolsas de nicotina (ZYN, On!, Velo)](/es/blog/how-to-quit-nicotine-pouches-zyn-on-velo).
+- **En el corazón:** el pulso y la tensión suben durante un rato. En un estudio con 15 fumadores, una bolsa de 30 mg aceleró el pulso unos 25 latidos por minuto, casi como un cigarrillo (Mallock-Ohnesorg et al., 2024).
+- **En la boca:** escozor, sequedad, encía irritada. En un estudio sueco, el 79 % de los usuarios de bolsas tenía alguna lesión visible en la boca (Daneshian et al., 2026).
+- **En el estómago:** hipo, náuseas o mareo, sobre todo si la bolsa es fuerte o no tienes costumbre.
+- **En el cerebro:** alivio que dura poco y ganas de repetir. La nicotina crea dependencia.
 
-Lo que sí cambia entre marcas es la concentración de nicotina por bolsa, que varía mucho más entre productos de la misma marca (versión fuerte vs. suave) que entre marcas distintas con la misma etiqueta de intensidad. Por eso comparar "ZYN contra Pablo" tiene poco sentido si no comparas también los miligramos exactos que llevas usando.
+Si tienes náuseas, sudor frío o el corazón acelerado, saca la bolsa de la boca. Si vomitas, te desmayas o te cuesta respirar, busca atención médica urgente. Hay más detalles en [efectos secundarios de las bolsitas de nicotina](/es/blog/nicotine-pouch-side-effects-what-no-one-tells-you).
 
-## ¿Son unas marcas más seguras que otras?
+## ¿Qué fortalezas tienen ZYN, Velo y On!?
 
-Aquí es donde el marketing se pone más creativo, y donde hay menos evidencia real detrás de las afirmaciones. Lo que sí sabemos, según la FDA, es que las bolsas de nicotina como categoría contienen niveles más bajos de la mayoría de los componentes nocivos y potencialmente nocivos en comparación con otros productos de tabaco oral y sin combustión. Un estudio publicado en Internal and Emergency Medicine (Springer) confirmó que las bolsas de nicotina se sitúan en el extremo más bajo del espectro de riesgo por toxicidad, con sustancias como las nitrosaminas específicas del tabaco prácticamente indetectables o presentes en niveles insignificantes, muy por debajo de lo que se encuentra en el snus o en los cigarrillos combustibles.
+Depende del país. Estas son las que la FDA ha autorizado en Estados Unidos:
 
-Eso aplica a la categoría entera, no a una marca en particular. No existe evidencia científica independiente que diga que ZYN es "más segura" que Pablo o viceversa. Si una marca lo afirma, es publicidad, no ciencia. Si te interesa profundizar en cómo se comparan las bolsas con el snus tradicional, tenemos un artículo entero sobre [snus vs bolsas de nicotina: cuál es la diferencia](/es/blog/snus-vs-nicotine-pouches-what-is-the-difference).
+- **ZYN:** 3 y 6 mg. La gama ZYN Ultra tiene 9 y 11 mg.
+- **Velo Mini:** 4 mg.
+- **On!:** 2 y 4 mg. On! Plus tiene 6 y 9 mg.
 
-## ¿Por qué cambiar de marca no me ayuda a dejarlo?
+En Europa y América Latina las versiones y los nombres cambian, así que mira siempre la lata.
 
-Esto es lo más importante de todo el artículo, y suele ser lo primero que se pasa por alto. Cuando alguien empieza a sentirse mal usando su marca habitual (irritación en las encías, ansiedad entre bolsa y bolsa, necesidad de subir la dosis) la reacción natural es probar otra marca pensando que el problema es el producto. Pero el problema casi nunca es el producto: es la nicotina en sí.
+**Pablo** juega en otra liga: se vende como marca extrafuerte y no está en la lista de la FDA. Fíjate en la unidad. Algunas latas indican los mg por gramo y otras los mg por bolsa, y no es lo mismo. Una bolsa de 0,6 g con 20 mg por gramo lleva 12 mg.
 
-Los síntomas de abstinencia (irritabilidad, dificultad para concentrarte, inquietud, ánimo bajo, ansiedad, más apetito y ganas constantes) aparecen igual sin importar qué logo tenga la lata (UC Health, 2026). Cambiar de ZYN a Velo o de Velo a Pablo no reduce esos síntomas porque no atacan la causa: siguen alimentando el mismo receptor de nicotina en tu cerebro. Es el mismo circuito que explicamos en [por qué la nicotina te reescribe el cerebro y cuánto tarda en recuperarse](/es/blog/how-nicotine-rewires-your-brain-and-how-long-recovery-takes).
+En [qué significan los mg de las bolsitas](/es/blog/nicotine-pouch-strengths-explained-what-the-mg-numbers-mean-and-how-many-a-day-is-too-many) tienes la explicación completa.
 
-Vale la pena recordar también algo que muchas veces se asume sin comprobarlo: las bolsas de nicotina no están aprobadas por la FDA como producto de reemplazo de nicotina para dejar de fumar (NBC News/FDA, 2026). Es decir, no existe respaldo oficial de que pasar del cigarrillo a una bolsa, sea cual sea la marca, forme parte de un plan de cesación reconocido.
+## ¿En qué se diferencian ZYN y Velo?
 
-## Lo que sí conviene saber sobre el mercado
+En poca cosa: el sabor, la humedad, el tamaño de la bolsa y los mg disponibles. Una bolsa húmeda suelta el sabor antes y una seca tarda más, pero eso no la hace más suave.
 
-ZYN concentra alrededor del 66% del mercado, llegó a enviar 794 millones de latas en 2025 según reportes de Philip Morris International, y fue la primera gran marca en recibir la autorización PMTA de la FDA para 20 productos (CNN, 2026). Eso explica por qué es la marca más comentada, no porque sea inherentemente distinta a nivel de dependencia, sino porque es la más consumida y la que más presencia tiene en publicidad y redes.
+Tampoco importa mucho de dónde sale la nicotina. ZYN usa nicotina extraída del tabaco y otras marcas la usan sintética. En las dos, lo que llega al cerebro es nicotina.
 
-Si estás en ese punto en el que ya no te importa qué marca usas, sino cómo dejarlas todas, ese es un cambio de enfoque útil. La pregunta que de verdad importa no es "¿qué marca es mejor?" sino "¿cuánta nicotina llevo metiendo en mi cuerpo cada día y qué necesito para bajarla?". Ahí sí tiene sentido revisar cuánto nicotina hay realmente en una bolsa comparada con un cigarrillo, y usar esa cifra como punto de partida real, en lugar de comparar sabores o packaging.
+¿Contiene tabaco ZYN? No lleva hoja de tabaco, pero su nicotina sí procede de la planta.
+
+## ¿Hay una marca más segura que las demás?
+
+No hay estudios independientes que lo demuestren. Sin humo, las bolsas exponen a muchas menos sustancias tóxicas que los cigarrillos. Pero «menos» no es «ninguna»: en el análisis alemán, 26 productos contenían nitrosaminas del tabaco, unas sustancias cancerígenas, en cantidades muy pequeñas (Mallock et al., 2024).
+
+Una bolsa de 4 mg da casi tanta nicotina en total como un cigarrillo, y una de 8 mg o más lo supera (Heshmati et al., 2025). Con las marcas extrafuertes, el riesgo inmediato es pasarse de dosis.
+
+Guarda las latas lejos de niños y mascotas. Una sola bolsa puede intoxicar a un niño pequeño.
+
+## ¿Es mejor una bolsa de nicotina, el snus o el vaper?
+
+- **Frente al snus:** el snus lleva tabaco y las bolsas no. La dosis de nicotina puede ser parecida. Lo comparamos en [snus y bolsas de nicotina](/es/blog/snus-vs-nicotine-pouches-what-is-the-difference).
+- **Frente al vaper:** con la bolsa no inhalas nada, así que los pulmones quedan fuera. La dependencia sigue ahí.
+- **Frente al chicle de nicotina:** el chicle es un medicamento, con dosis controlada y estudios que muestran que ayuda a dejar de fumar. Las bolsas no están aprobadas para eso. Aquí tienes [la comparación](/es/blog/nicotine-gum-versus-pouches-which-one-actually-helps-you-quit).
+
+## ¿Cambiar de marca ayuda a dejarlo?
+
+Por sí solo, no. Si pasas de Velo a ZYN con los mismos mg, tu cerebro recibe lo mismo. Lo que sí puede ayudar es bajar la cantidad de forma planificada: menos mg por bolsa, menos bolsas al día y una fecha para terminar.
+
+Empieza por contar cuántas usas hoy y multiplica por los mg. Ese número te dirá más que cualquier comparación de marcas. Después, sigue los pasos de [cómo dejar las bolsas de nicotina](/es/blog/how-to-quit-nicotine-pouches-zyn-on-velo).

@@ -200,9 +200,39 @@
   ],
   "how-much-nicotine-is-actually-in-a-pouch-compared-to-a-cigarette": [
     {
-      "name": "NIH / PubMed Central",
+      "name": "Handbook of Experimental Pharmacology",
       "title": "Nicotine Chemistry, Metabolism, Kinetics and Biomarkers (Benowitz et al., 2009)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2953858/"
+    },
+    {
+      "name": "EUR-Lex",
+      "title": "Tobacco Products Directive 2014/40/EU",
+      "url": "https://eur-lex.europa.eu/eli/dir/2014/40/oj"
+    },
+    {
+      "name": "Tobacco Control",
+      "title": "Levels of nicotine and tobacco-specific nitrosamines in oral nicotine pouches (Mallock et al., 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38378209/"
+    },
+    {
+      "name": "Drug and Alcohol Dependence Reports",
+      "title": "Nicotine pouch pharmacokinetics compared to smoked tobacco: systematic review and meta-analysis (Heshmati et al., 2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12617622/"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "Pharmacokinetic Comparison of a Novel Non-tobacco-Based Nicotine Pouch (ZYN) With Conventional Swedish Snus and American Moist Snuff (Lunell et al., 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32319528/"
+    },
+    {
+      "name": "Psychopharmacology",
+      "title": "Pharmacokinetic, pharmacodynamic and safety profiles of tobacco-free oral nicotine pouches relative to cigarettes (Chapman et al., 2022)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35732751/"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "Comparison of Nicotine and Selected Flavoring Contents Between Tobacco-Free and Tobacco-Containing Oral Pouches (Page et al., 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40383714/"
     }
   ],
   "how-nicotine-rewires-your-brain-and-how-long-recovery-takes": [
@@ -486,8 +516,48 @@
   "the-worst-days-of-nicotine-withdrawal-and-why-day-three-is-different": [
     {
       "name": "Cleveland Clinic",
-      "title": "Nicotine Withdrawal: Symptoms, Timeline and Coping",
+      "title": "Nicotine Withdrawal: Symptoms, Treatment & Side Effects",
       "url": "https://my.clevelandclinic.org/health/diseases/21587-nicotine-withdrawal"
+    },
+    {
+      "name": "National Cancer Institute",
+      "title": "Handling Nicotine Withdrawal and Triggers When You Decide To Quit Tobacco",
+      "url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/tobacco/withdrawal-fact-sheet"
+    },
+    {
+      "name": "American Lung Association",
+      "title": "What to Expect When You Quit",
+      "url": "https://www.lung.org/quit-smoking/i-want-to-quit/what-to-expect"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "Effects of abstinence from tobacco: valid symptoms and time course (Hughes, 2007)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17365764/"
+    },
+    {
+      "name": "Handbook of Experimental Pharmacology",
+      "title": "Nicotine Chemistry, Metabolism, Kinetics and Biomarkers (Benowitz et al., 2009)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2953858/"
+    },
+    {
+      "name": "Archives of General Psychiatry",
+      "title": "Nicotinic acetylcholine receptor availability during acute and prolonged abstinence from tobacco smoking (Cosgrove et al., 2009)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19487632/"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "The heritability of failed smoking cessation and nicotine withdrawal in twins (Xian et al., 2003)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12745498/"
+    },
+    {
+      "name": "Psychopharmacology",
+      "title": "The acute effects of exercise on cigarette cravings, withdrawal symptoms, affect, and smoking behaviour (Roberts et al., 2012)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22585034/"
+    },
+    {
+      "name": "Addiction",
+      "title": "Shape of the relapse curve and long-term abstinence among untreated smokers (Hughes et al., 2004)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14678060/"
     }
   ],
   "vaping-vs-smoking-which-is-harder-to-quit": [
@@ -590,6 +660,46 @@
   "what-to-do-instead-of-smoking-6-replacements-that-work": [
     {
       "name": "Cochrane",
+      "title": "Pharmacological and electronic cigarette interventions for smoking cessation in adults: component network meta-analyses (Lindson et al., 2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37696529/"
+    },
+    {
+      "name": "Cochrane",
+      "title": "Different doses, durations and modes of delivery of nicotine replacement therapy (Theodoulou et al., 2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37335995/"
+    },
+    {
+      "name": "Cochrane",
+      "title": "Electronic cigarettes for smoking cessation (Lindson et al., 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42642048/"
+    },
+    {
+      "name": "NHS",
+      "title": "Vaping to quit smoking",
+      "url": "https://www.nhs.uk/better-health/quit-smoking/ready-to-quit-smoking/vaping-to-quit-smoking/"
+    },
+    {
+      "name": "Psychopharmacology",
+      "title": "The acute effects of exercise on cigarette cravings, withdrawal symptoms, affect, and smoking behaviour (Roberts et al., 2012)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22585034/"
+    },
+    {
+      "name": "American Lung Association",
+      "title": "What to Expect When You Quit",
+      "url": "https://www.lung.org/quit-smoking/i-want-to-quit/what-to-expect"
+    },
+    {
+      "name": "Cleveland Clinic",
+      "title": "Nicotine Withdrawal: Symptoms, Treatment & Side Effects",
+      "url": "https://my.clevelandclinic.org/health/diseases/21587-nicotine-withdrawal"
+    },
+    {
+      "name": "Cochrane",
+      "title": "Oral nicotine pouches for cessation or reduction of use of other tobacco or nicotine products (Hartmann-Boyce et al., 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41130602/"
+    },
+    {
+      "name": "Cochrane",
       "title": "Can nicotine replacement therapy (NRT) help people quit smoking?",
       "url": "https://www.cochrane.org/evidence/CD000146_can-nicotine-replacement-therapy-nrt-help-people-quit-smoking"
     },
@@ -667,6 +777,51 @@
   ],
   "why-nicotine-pouches-hurt-your-gums-and-what-that-tells-you": [
     {
+      "name": "Oral Diseases",
+      "title": "Oral Lesions and Dental Status in Individuals Using Oral Tobacco-Free Nicotine Pouches (Daneshian et al., 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42384425/"
+    },
+    {
+      "name": "BMC Oral Health",
+      "title": "What is the impact of nicotine pouches on oral health: a systematic review (Rungraungrayabkul et al., 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39097712/"
+    },
+    {
+      "name": "BMC Oral Health",
+      "title": "Localized gingival recession and leukoplakia associated with nicotine pouch use: two clinical case reports (Alkhatib, 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41310598/"
+    },
+    {
+      "name": "Acta Odontologica Scandinavica",
+      "title": "Swedish smokeless tobacco and its impact on oral health: a systematic review (Bankvall and Jontell, 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41649495/"
+    },
+    {
+      "name": "JDR Clinical & Translational Research",
+      "title": "Oral Nicotine Pouch Use and Associations with Periodontal Status and Salivary Microbiome Dysbiosis (Chaffee et al., 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42578434/"
+    },
+    {
+      "name": "American Journal of Preventive Medicine",
+      "title": "Effect of Smoking on Periodontitis: A Systematic Review and Meta-regression (Leite et al., 2018)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29656920/"
+    },
+    {
+      "name": "Journal of Clinical Periodontology",
+      "title": "Gingival bleeding on probing increases after quitting smoking (Nair et al., 2003)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12716336/"
+    },
+    {
+      "name": "Tobacco Control",
+      "title": "Levels of nicotine and tobacco-specific nitrosamines in oral nicotine pouches (Mallock et al., 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38378209/"
+    },
+    {
+      "name": "Clinical Oral Investigations",
+      "title": "Oral health effects of nicotine pouches in snus users (Alizadehgharib et al., 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42631755/"
+    },
+    {
       "name": "University of Utah Health",
       "title": "The Known and Unknown Health Risks of Oral Nicotine Pouches",
       "url": "https://healthcare.utah.edu/healthfeed/2026/07/known-and-unknown-health-risks-of-oral-nicotine-pouches"
@@ -733,19 +888,39 @@
       "url": "https://www.lung.org/quit-smoking/i-want-to-quit/what-to-expect"
     },
     {
-      "name": "Truth Initiative",
-      "title": "What to know about quitting Zyn",
-      "url": "https://truthinitiative.org/research-resources/emerging-tobacco-products/what-know-about-quitting-zyn"
-    },
-    {
       "name": "Nicotine & Tobacco Research",
       "title": "Effects of abstinence from tobacco: valid symptoms and time course (Hughes, 2007)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17365764/"
     },
     {
-      "name": "NIH / PubMed Central",
+      "name": "Addiction",
+      "title": "Shape of the relapse curve and long-term abstinence among untreated smokers (Hughes et al., 2004)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14678060/"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "Pharmacokinetic Comparison of a Novel Non-tobacco-Based Nicotine Pouch (ZYN) With Conventional Swedish Snus and American Moist Snuff (Lunell et al., 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32319528/"
+    },
+    {
+      "name": "Handbook of Experimental Pharmacology",
       "title": "Nicotine Chemistry, Metabolism, Kinetics and Biomarkers (Benowitz et al., 2009)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2953858/"
+    },
+    {
+      "name": "Cochrane",
+      "title": "Interventions for smokeless tobacco use cessation (Livingstone-Banks et al., 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40232040/"
+    },
+    {
+      "name": "Archives of General Psychiatry",
+      "title": "Nicotinic acetylcholine receptor availability during acute and prolonged abstinence from tobacco smoking (Cosgrove et al., 2009)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19487632/"
+    },
+    {
+      "name": "Truth Initiative",
+      "title": "What to know about quitting Zyn",
+      "url": "https://truthinitiative.org/research-resources/emerging-tobacco-products/what-know-about-quitting-zyn"
     }
   ],
   "patch-gum-or-lozenge-which-nicotine-replacement-actually-works": [
@@ -1060,6 +1235,85 @@
       "name": "Cochrane",
       "title": "Interventions for waterpipe smoking cessation (Asfar et al., 2023)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/37286509/"
+    }
+  ],
+  "quitting-snus-the-withdrawal-timeline-and-how-it-differs-from-pouches": [
+    {
+      "name": "Cochrane",
+      "title": "Interventions for smokeless tobacco use cessation (Livingstone-Banks et al., 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40232040/"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "Effects of abstinence from tobacco: valid symptoms and time course (Hughes, 2007)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17365764/"
+    },
+    {
+      "name": "American Lung Association",
+      "title": "What to Expect When You Quit",
+      "url": "https://www.lung.org/quit-smoking/i-want-to-quit/what-to-expect"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "A randomized clinical trial of nicotine lozenge for smokeless tobacco use (Ebbert et al., 2009)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19880578/"
+    },
+    {
+      "name": "Addiction",
+      "title": "Symptoms of nicotine dependence in a cohort of Swedish youths (Post et al., 2010)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20148785/"
+    },
+    {
+      "name": "Nicotine & Tobacco Research",
+      "title": "Pharmacokinetic Comparison of a Novel Non-tobacco-Based Nicotine Pouch (ZYN) With Conventional Swedish Snus and American Moist Snuff (Lunell et al., 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32319528/"
+    },
+    {
+      "name": "Handbook of Experimental Pharmacology",
+      "title": "Nicotine Chemistry, Metabolism, Kinetics and Biomarkers (Benowitz et al., 2009)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2953858/"
+    },
+    {
+      "name": "Psychopharmacology",
+      "title": "The acute effects of exercise on cigarette cravings, withdrawal symptoms, affect, and smoking behaviour (Roberts et al., 2012)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22585034/"
+    },
+    {
+      "name": "Cochrane",
+      "title": "Oral nicotine pouches for cessation or reduction of use of other tobacco or nicotine products (Hartmann-Boyce et al., 2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41130602/"
+    },
+    {
+      "name": "European Journal of Oral Sciences",
+      "title": "The effect of a non-tobacco-based nicotine pouch on mucosal lesions caused by Swedish smokeless tobacco (Alizadehgharib et al., 2022)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35853092/"
+    }
+  ],
+  "pouch-brands-compared-what-actually-differs-between-zyn-velo-pablo-and-the-rest": [
+    {
+      "name": "Tobacco Control",
+      "title": "Levels of nicotine and tobacco-specific nitrosamines in oral nicotine pouches (Mallock et al., 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38378209/"
+    },
+    {
+      "name": "Drug and Alcohol Dependence Reports",
+      "title": "Nicotine pouch pharmacokinetics compared to smoked tobacco: systematic review and meta-analysis (Heshmati et al., 2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12617622/"
+    },
+    {
+      "name": "Frontiers in Pharmacology",
+      "title": "Small pouches, but high nicotine doses (Mallock-Ohnesorg et al., 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38841367/"
+    },
+    {
+      "name": "Oral Diseases",
+      "title": "Oral Lesions and Dental Status in Individuals Using Oral Tobacco-Free Nicotine Pouches (Daneshian et al., 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42384425/"
+    },
+    {
+      "name": "FDA",
+      "title": "Nicotine Pouch Products Authorized by the FDA",
+      "url": "https://www.fda.gov/tobacco-products/market-and-distribute-tobacco-product/nicotine-pouch-products-authorized-fda"
     }
   ]
 }

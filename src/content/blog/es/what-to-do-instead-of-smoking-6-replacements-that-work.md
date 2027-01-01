@@ -1,57 +1,75 @@
 ---
-title: "Qué hacer en lugar de fumar: 6 alternativas que sí funcionan"
-description: "Descubre 6 alternativas reales para dejar de fumar, respaldadas por evidencia científica, más allá de la fuerza de voluntad."
+title: "Alternativas al cigarrillo: 6 opciones que ayudan a dejar de fumar"
+description: "Las alternativas al cigarrillo con más pruebas: vareniclina, citisina, vaper con nicotina y parche con chicle. Cuánto ayuda cada una y qué hacer con las ganas."
 publishDate: 2026-09-11
+updatedDate: 2027-01-01
 lang: es
 draft: false
 heroImage: /images/blog/what-to-do-instead-of-smoking-6-replacements-that-work.svg
 cluster: G
 ---
 
-> Descubre 6 alternativas reales para dejar de fumar, respaldadas por evidencia científica, más allá de la fuerza de voluntad.
+Las alternativas al cigarrillo que mejor funcionan para dejar de fumar son la vareniclina, la citisina y el vaper con nicotina. Les sigue de cerca el parche combinado con chicle o comprimidos. Así lo muestra una revisión de Cochrane con más de 300 ensayos y 157.000 personas (Lindson et al., 2023).
 
-Son las nueve de la noche, acabas de cenar y tu mano ya busca el paquete de cigarrillos sin que lo hayas decidido conscientemente. Ese gesto automático es el verdadero enemigo cuando intentas dejar de fumar, no la nicotina en sí. Por eso la pregunta no debería ser "¿cómo dejo de fumar?" sino "¿qué hago en lugar de fumar en ese momento exacto?". Aquí van seis alternativas que cuentan con respaldo real, no solo buenas intenciones.
+Esto es lo que añade cada opción. Son personas más que lo consiguen, de cada 100 que lo intentan, frente a no usar nada:
 
-## ¿Qué puedo usar para reemplazar el cigarrillo?
+- **Vareniclina:** unas 8 más
+- **Vaper con nicotina:** unas 8 más
+- **Citisina:** unas 7 más
+- **Chicle, comprimidos o aerosol de nicotina:** unas 3 más
+- **Bupropión:** unas 3 más
+- **Parche solo:** unas 2 más
 
-La terapia de reemplazo de nicotina (TRN) es la opción más estudiada y sigue siendo un punto de partida sólido. Según Cochrane (2017), la TRN aumenta las probabilidades de dejar de fumar entre un 50% y un 60% comparado con no usar nada. 
+Parecen números pequeños porque dejarlo es difícil. Aun así, con las mejores opciones las probabilidades se duplican.
 
-Lo interesante es que no todas las formas rinden igual. Usar solamente un parche te da, según Cochrane (2023), unas 9 probabilidades de éxito por cada 100 personas. Pero si combinas el parche con un chicle, esa cifra sube a 12 de cada 100. Y si vas un paso más allá y combinas una forma de acción rápida (como el chicle) con el parche de liberación lenta, Cochrane (2023) reporta un 27% más de éxito a largo plazo comparado con usar una sola forma. La lógica es simple: el parche cubre la base constante de nicotina en tu cuerpo, y el chicle o el aerosol te salva en el momento exacto del antojo.
+## 1. Parche más chicle o comprimidos de nicotina
 
-Eso sí, no es magia sin efectos secundarios. Cochrane (2017) señala que los parches pueden irritar la piel y los chicles o comprimidos pueden irritar la boca. Y algo que tranquiliza a mucha gente: no hay evidencia de que la TRN aumente el riesgo de infarto, según ese mismo informe.
+Es la alternativa más fácil para empezar, porque en muchos países se compra sin receta. El parche da una base constante de nicotina y el chicle responde cuando llegan las ganas. Juntos funcionan mejor que uno solo: un 27 % más de éxito a largo plazo (Theodoulou et al., 2023).
 
-Si vienes de los pouches de nicotina y estás valorando si cambiar a TRN tiene sentido para ti, en [cómo dejar los pouches de nicotina (ZYN, On!, Velo)](/es/blog/how-to-quit-nicotine-pouches-zyn-on-velo) profundizamos en ese proceso.
+El parche puede irritar la piel, y el chicle, la boca. Pregunta en la farmacia qué dosis te toca según lo que fumas. Quedarse corto es un error habitual.
 
-## ¿Hay medicamentos que ayuden más que los parches?
+## 2. Vareniclina o citisina
 
-Sí, y los datos son claros. Según Cochrane (2023), los cigarrillos electrónicos con nicotina, la vareniclina y la citisina son actualmente las opciones más efectivas para dejar de fumar a largo plazo, entendiendo esto como pasar al menos seis meses sin fumar.
+Son pastillas sin nicotina. Actúan sobre los mismos receptores del cerebro, así que las ganas bajan y fumar resulta menos placentero. Según el país, hace falta receta, y no siempre están las dos disponibles. Tu médico te dirá si son adecuadas para ti.
 
-Un estudio retrospectivo de un programa de cesación de tabaquismo realizado entre 2010 y 2013 encontró tasas de abstinencia continua de 52,8% para la TRN, 32,5% para la vareniclina y 23% para el bupropión. Son cifras que vale la pena conocer si tu médico te propone alguna de estas opciones, porque no todas parten del mismo punto.
+## 3. Vaper con nicotina
 
-Lo que ninguna pastilla ni parche resuelve por sí solo es la parte mental. La Cleveland Clinic (2026) es clara en esto: la TRN no cubre el aspecto emocional, mental ni social de dejar de fumar. Puedes tener el nivel de nicotina en sangre perfectamente controlado y aun así sentir el vacío de no tener nada que hacer con las manos durante la pausa del café.
+Ayuda a dejar de fumar más que los parches y los chicles (Lindson et al., 2026). Es mucho menos dañino que el cigarrillo, pero no es inofensivo, y crea dependencia. Solo tiene sentido si sustituye por completo al tabaco. Si no fumas, no empieces.
 
-## ¿Qué hago con las manos y la boca cuando dejo de fumar?
+Pon también una fecha para dejar el vaper. Mucha gente se queda en él durante años.
 
-Aquí es donde entra la parte que ningún parche soluciona: el hábito físico. Fumar no es solo nicotina, es un ritual completo: sacar el paquete, encenderlo, la primera calada, el gesto repetido cientos de veces al día. Cuando ese ritual desaparece de golpe, el cuerpo lo nota casi tanto como la falta de nicotina.
+## 4. Algo para la boca y las manos
 
-Algunas personas encuentran alivio en sustitutos orales simples: palillos de canela, semillas de girasol, chicle sin nicotina, incluso una pajita de silicona para masticar. No hay una fórmula única, pero el principio es el mismo que con la TRN de acción rápida: darle a tu boca y a tus manos algo que hacer en el momento exacto del antojo, que suele durar solo unos minutos.
+Una parte de fumar es puro gesto. Cuando falta, se nota. Prueba con chicle sin azúcar, palitos de zanahoria, semillas de girasol, un palillo o agua fría con pajita. Para las manos sirven un bolígrafo, una pelota antiestrés o las llaves.
 
-## ¿El ejercicio realmente ayuda a dejar de fumar?
+Esto no quita la abstinencia. Te ayuda a pasar las ganas, que suelen durar entre 3 y 5 minutos (American Lung Association).
 
-Mover el cuerpo cuando llega el antojo es una de las estrategias que más gente reporta como útil, aunque conviene ser honesto: no tenemos aquí una cifra específica y verificada que citar. Lo que sí sabemos con certeza, gracias a la Cleveland Clinic (2026), es que los síntomas de abstinencia como la inquietud, el aumento del apetito, la irritabilidad y los antojos intensos suelen alcanzar su punto máximo entre el segundo y el tercer día tras dejar de fumar. Ese es precisamente el momento en que salir a caminar diez minutos o hacer unas sentadillas puede cortar el pico de ansiedad, aunque sea temporalmente.
+## 5. Movimiento cuando llegan las ganas
 
-Si sientes que la ansiedad se dispara justo en esos días, en [abstinencia de nicotina y ansiedad: qué es normal y qué hacer](/es/blog/quitting-nicotine-and-anxiety-what-is-normal-and-what-to-do) encontrarás una guía más detallada sobre qué esperar.
+Un rato corto de ejercicio reduce las ganas de fumar hasta 30 minutos después (Roberts et al., 2012). Sirve caminar a paso rápido, subir escaleras o hacer unas sentadillas. Es gratis y lo puedes repetir las veces que haga falta.
 
-## ¿Y si lo que necesito es apoyo, no solo un sustituto?
+Te vendrá bien sobre todo el segundo y el tercer día, cuando la abstinencia llega a su punto más alto (Cleveland Clinic).
 
-Este es el punto que casi nadie menciona al hablar de "reemplazos": el apoyo conductual no es un extra, es parte del tratamiento. Según Cochrane (2023), combinar vareniclina, citisina o cigarrillos electrónicos de nicotina con apoyo conductual da las mejores probabilidades de éxito, superiores a usar cualquiera de esos métodos en solitario.
+## 6. Apoyo de una persona o un programa
 
-Un estudio de Tobacco Prevention & Control (2025) refuerza esto: combinar la TRN con llamadas de un coach o plataformas web interactivas mejora las tasas de éxito frente a usar solo la TRN. Un estudio publicado en PLOS ONE (2017) encontró que cuando la motivación de un paciente pasaba de insuficiente a moderada (según el test de Richmond), la frecuencia de abstinencia se duplicaba.
+Un profesional sanitario, una línea para dejar de fumar o un grupo suman a cualquiera de las opciones anteriores. Un medicamento no te ayuda a decidir qué haces en una fiesta o después de una discusión. Una persona, sí.
 
-Traducido: no necesitas sentirte "listo al 100%" para empezar. Basta con pasar de "no lo estoy considerando" a "lo estoy pensando" para que tus probabilidades mejoren de forma medible.
+Pregunta en tu centro de salud. En muchos países este servicio es gratuito.
 
-## Combinar reemplazos, no elegir uno solo
+## ¿Cuál es la mejor alternativa al cigarrillo para ti?
 
-La conclusión que se repite en casi todos estos datos es que ningún reemplazo aislado hace todo el trabajo. El parche cubre la nicotina base, el chicle cubre el antojo puntual, el ejercicio corta el pico de ansiedad de los primeros días, y el apoyo conductual sostiene la motivación cuando la fuerza de voluntad empieza a fallar sola. Cochrane (2017) también aclara algo útil: la TRN funciona con o sin asesoramiento adicional y no necesita receta médica, así que puedes empezar a combinar hoy mismo sin esperar una cita.
+- **Fumas nada más levantarte o más de medio paquete al día:** pregunta por la vareniclina, la citisina o el parche con chicle.
+- **Lo que más echas de menos es el gesto:** chicle de nicotina o vaper, con una fecha para dejarlo.
+- **Fumas poco y en momentos concretos:** empieza por [identificar tus detonantes](/es/blog/smoking-triggers-how-to-identify-yours-and-break-the-loop) y cambia esas rutinas.
+- **Estás embarazada, tienes una enfermedad del corazón o tomas medicación:** habla antes con tu médico.
 
-Si ya intentaste dejarlo antes y no funcionó, no significa que el problema seas tú: probablemente faltaba combinar las piezas correctas. En [cómo dejar de fumar cuando nada ha funcionado antes](/es/blog/how-to-quit-smoking-when-nothing-has-worked-before) exploramos justamente ese escenario.
+## ¿Qué alternativas no recomendamos?
+
+- **Cigarrillos light.** La gente compensa con caladas más profundas y el humo sigue siendo humo.
+- **Shisha o puros.** También son tabaco quemado.
+- **Bolsas de nicotina para dejar de fumar.** Evitan el humo, pero mantienen la dependencia. Cochrane encontró solo cuatro estudios pequeños sobre ellas en 2025, así que no se sabe si ayudan. Si ya las usas, aquí tienes [cómo dejarlas](/es/blog/how-to-quit-nicotine-pouches-zyn-on-velo).
+- **Cigarrillos de hierbas.** No llevan nicotina, pero al quemarse producen alquitrán y monóxido de carbono.
+
+## ¿Y si ya lo has intentado todo?
+
+Casi nadie lo consigue a la primera. Muchas veces faltaba combinar: un medicamento para la abstinencia, algo para el gesto y alguien que te apoye. En [cómo dejar de fumar cuando nada ha funcionado](/es/blog/how-to-quit-smoking-when-nothing-has-worked-before) te ayudamos a preparar el siguiente intento.
